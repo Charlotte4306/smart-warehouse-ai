@@ -1,51 +1,18 @@
-"""SMART WAREHOUSE AI CHALLENGE — STUDENT SUBMISSION
-
-Submit this file only. You may use ANY AI algorithm or combination of algorithms.
-Do not change the public class and method names below.
-
-Interface:
-    agent = Agent()
-    agent.reset(obs)          # called at the beginning of EVERY evaluation episode
-    action = agent.act(obs)   # called each turn; must return one of ACTIONS
-
-Actions: 'UP', 'RIGHT', 'DOWN', 'LEFT'. Standard library is sufficient.
-Do not alter core/ or use unknown future random outcomes or evaluation seeds.
-
-Observation keys (documented by core/environment.py):
-  grid, position, carrying, pickup, goal, step, steps_remaining,
-  slip_probability, rewards, actions, map_name
-
-IMPORTANT: Evaluation creates a NEW Agent for each episode. If you need training,
-perform it inside your agent (e.g. in __init__/reset) using permitted information,
-without inspecting future random draws or altering evaluation environments.
 """
+Tác tử AI cho bài toán Smart Warehouse (Người 1 - A* Baseline).
 
-ACTIONS = ('UP', 'RIGHT', 'DOWN', 'LEFT')
-
-
-class Agent:
-    """Replace the placeholder logic with your team's chosen AI solution."""
-
-    def __init__(self):
-        # TODO: Initialize your model, policy, or search data structures.
-        pass
-
-    def reset(self, obs):
-        """Initialize the agent for a new episode (obs: dict)."""
-        # TODO: Inspect the map, initialize state, and optionally plan/train.
-        # Do not assume a fixed map, starting position, or random seed.
-        self.last_observation = obs
-
-    def act(self, obs):
-        """Choose the next action based on the CURRENT observation.
-
-        Return exactly one of: UP, RIGHT, DOWN, LEFT.
-        The environment will apply the slip probability automatically.
-        """
-        # TODO: Replace the placeholder with your team's algorithm.
-        return 'UP'
-
-    # Add your helper functions/classes in this file as needed.
+Phương pháp:
+- Sử dụng thuật toán tìm kiếm heuristic A* với khoảng cách Manhattan
+  (chấp nhận được và nhất quán trên lưới 4 hướng có chi phí mỗi bước bằng 1)
+  để tìm đường đi ngắn nhất cho từng chặng:
+    + Chặng 1 (carrying = False): từ vị trí hiện tại đến điểm nhận hàng P.
+    + Chặng 2 (carrying = True): từ vị trí hiện tại đến điểm giao hàng G.
+- Xử lý môi trường ngẫu nhiên (trượt):
+    + Lưu đường đi dự kiến và vị trí kỳ vọng ở bước tiếp theo.
+    + Ở mỗi bước `act(obs)`, nếu robot bị trượt lệch khỏi ô dự kiến, va tường
+      đứng tại chỗ, hoặc vừa nhận hàng xong (đổi mục tiêu sang G), tác tử sẽ
+      gọi lại A* để cập nhật kế hoạch mới từ vị trí thực tế.
+"""
 
 import heapq
 from typing import Any, Dict, List, Optional, Tuple
@@ -120,6 +87,11 @@ class Agent:
         pos: Coord = (int(obs["position"][0]), int(obs["position"][1]))
         carrying = bool(obs.get("carrying", False))
         target = self.goal if carrying else self.pickup
+
+        # Kiểm tra xem có cần lập lại kế hoạch hay không:
+        # 1. Đổi mục tiêu (vừa nhận hàng tại P -> chuyển sang đi tới G)
+        # 2. Chưa có đường đi hoặc đã hết đường đi hiện tại
+        # 3. Robot bị trượt hoặc va tường nên vị trí thực tế khác ô dự kiến
         need_replan = (
             target != self.current_target
             or not self.current_path
@@ -140,7 +112,103 @@ class Agent:
         delta = (next_pos[0] - pos[0], next_pos[1] - pos[1])
         return DELTA_TO_ACTION.get(delta, self._fallback_action(pos))
 
+    # ------------------------------------------------------------------
+    # Thuật toán tìm đường A* và các hàm hỗ trợ
+    # ------------------------------------------------------------------
+
     @staticmethod
     def manhattan(a: Coord, b: Coord) -> int:
-        """Heuristic khoảng cách Manhattan giữa hai ô trên
+        """Heuristic khoảng cách Manhattan giữa hai ô trên lưới."""
+        return abs(a[0] - b[0]) + abs(a[1] - b[1])
 
+    def is_walkable(self, r: int, c: int) -> bool:
+        """Kiểm tra ô (r, c) nằm trong bản đồ và không phải vật cản '#'."""
+        return 0 <= r < self.height and 0 <= c < self.width and self.grid[r][c] != "#"
+
+    def neighbors(self, pos: Coord) -> List[Coord]:
+        """Trả về danh sách các ô kề hợp lệ theo thứ tự UP, RIGHT, DOWN, LEFT."""
+        r, c = pos
+        result: List[Coord] = []
+        for action in ACTIONS:
+            dr, dc = DELTAS[action]
+            nr, nc = r + dr, c + dc
+            if self.is_walkable(nr, nc):
+                result.append((nr, nc))
+        return result
+
+    def astar(self, start: Coord, goal: Coord) -> List[Coord]:
+        """
+        Tìm đường đi ngắn nhất từ `start` đến `goal` bằng thuật toán A*.
+        Trả về danh sách tọa độ [start, ..., goal], hoặc [] nếu không có đường.
+        """
+        if start == goal:
+            return [start]
+
+        # Hàng đợi ưu tiên lưu (f_score, h_score, tie_breaker, coord)
+        # Ưu tiên h nhỏ hơn khi f bằng nhau để mở rộng ít nút hơn
+        open_heap: List[Tuple[int, int, int, Coord]] = []
+        start_h = self.manhattan(start, goal)
+        counter = 0
+        heapq.heappush(open_heap, (start_h, start_h, counter, start))
+
+        came_from: Dict[Coord, Coord] = {}
+        g_score: Dict[Coord, int] = {start: 0}
+        closed = set()
+
+        while open_heap:
+            _, _, _, current = heapq.heappop(open_heap)
+            if current in closed:
+                continue
+
+            if current == goal:
+                return self._reconstruct_path(came_from, current)
+
+            closed.add(current)
+            curr_g = g_score[current]
+
+            for nxt in self.neighbors(current):
+                if nxt in closed:
+                    continue
+                tentative_g = curr_g + 1
+                if tentative_g < g_score.get(nxt, 10**9):
+                    came_from[nxt] = current
+                    g_score[nxt] = tentative_g
+                    h_val = self.manhattan(nxt, goal)
+                    f_val = tentative_g + h_val
+                    counter += 1
+                    heapq.heappush(open_heap, (f_val, h_val, counter, nxt))
+
+        return []
+
+    def _plan_path(self, start: Coord, target: Coord, count_as_replan: bool) -> None:
+        """Gọi A* lập đường đi mới và lưu lại làm kế hoạch hiện tại."""
+        if count_as_replan:
+            self.replan_count += 1
+        self.current_target = target
+        self.current_path = self.astar(start, target)
+        self.path_index = 0
+
+    @staticmethod
+    def _reconstruct_path(came_from: Dict[Coord, Coord], current: Coord) -> List[Coord]:
+        path = [current]
+        while current in came_from:
+            current = came_from[current]
+            path.append(current)
+        path.reverse()
+        return path
+
+    def _fallback_action(self, pos: Coord) -> str:
+        """Chọn một hành động hợp lệ không đâm tường nếu không có kế hoạch."""
+        r, c = pos
+        for action in ACTIONS:
+            dr, dc = DELTAS[action]
+            if self.is_walkable(r + dr, c + dc):
+                return action
+        return "UP"
+
+    def _find_cell(self, symbol: str) -> Coord:
+        for r, row in enumerate(self.grid):
+            for c, ch in enumerate(row):
+                if ch == symbol:
+                    return (r, c)
+        raise ValueError(f"Không tìm thấy ký hiệu '{symbol}' trên bản đồ.")

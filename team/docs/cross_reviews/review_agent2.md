@@ -78,3 +78,16 @@ Chạy từ thư mục gốc có file `evaluate.py`.
 ```powershell
 python -m unittest team.tests.test_vi_by_member1 -v
 python -m unittest discover -s team/tests -v
+```
+
+Đánh giá trên ba bản đồ gốc và lưu kết quả chạy lại của Member 1:
+
+```powershell
+python evaluate.py --agent team/agents/agent2.py --seeds 10 --slip 0.2 --output team/results/agent2/member1_eval_slip02.json
+```
+
+Chạy lại bản đồ `10_near_timeout` ở ba mức slip:
+
+```powershell
+python -m team.scripts.evaluate_custom --agent team/agents/agent2.py --maps 10_near_timeout --slips 0 0.2 0.4 --seeds 1 --output team/results/agent2/member1_near_timeout.json
+```

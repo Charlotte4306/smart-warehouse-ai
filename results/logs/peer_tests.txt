@@ -1,0 +1,38 @@
+3.14.2 (tags/v3.14.2:df79316, Dec  5 2025, 17:18:21) [MSC v.1944 64 bit (AMD64)]
+python -m unittest team.tests.test_astar_by_member3 team.tests.test_vi_by_member1 team.tests.test_pi_by_member2 -v
+test_delivery_on_reference_seeds (team.tests.test_astar_by_member3.AStarPeerReviewTests.test_delivery_on_reference_seeds) ... ok
+test_goal_before_pickup_and_delivery_on_last_step (team.tests.test_astar_by_member3.AStarPeerReviewTests.test_goal_before_pickup_and_delivery_on_last_step) ... ok
+test_optimal_delivery_without_slip (team.tests.test_astar_by_member3.AStarPeerReviewTests.test_optimal_delivery_without_slip) ... ok
+test_recover_after_sideways_slip (team.tests.test_astar_by_member3.AStarPeerReviewTests.test_recover_after_sideways_slip) ... ok
+test_retry_after_slip_into_boundary (team.tests.test_astar_by_member3.AStarPeerReviewTests.test_retry_after_slip_into_boundary) ... ok
+test_shortest_valid_paths_to_both_targets (team.tests.test_astar_by_member3.AStarPeerReviewTests.test_shortest_valid_paths_to_both_targets) ... ok
+test_unreachable_pickup (team.tests.test_astar_by_member3.AStarPeerReviewTests.test_unreachable_pickup) ... ok
+test_act_preserves_policy_and_indices (team.tests.test_vi_by_member1.Agent2PeerReviewTests.test_act_preserves_policy_and_indices)
+Gọi act() trong quá trình đánh giá không được làm thay đổi bảng chính sách đã tính. ... ok
+test_chooses_perpendicular_direction_when_slip_is_one (team.tests.test_vi_by_member1.Agent2PeerReviewTests.test_chooses_perpendicular_direction_when_slip_is_one)
+Khi slip=1.0, robot không thể đi thẳng nên phải chọn hướng vuông góc (RIGHT hoặc LEFT). ... ok
+test_delivers_on_final_step (team.tests.test_vi_by_member1.Agent2PeerReviewTests.test_delivers_on_final_step)
+Đang mang hàng cạnh đích G=(7,6) và chỉ còn 1 bước thì phải chọn DOWN để giao hàng. ... ok
+test_generalizes_to_custom_obstacle_board (team.tests.test_vi_by_member1.Agent2PeerReviewTests.test_generalizes_to_custom_obstacle_board)
+Kiểm tra tổng quát hóa trên bản đồ vật cản 5x5 tự tạo khi slip=0. ... ok
+test_model_consistent_with_engine_one_step (team.tests.test_vi_by_member1.Agent2PeerReviewTests.test_model_consistent_with_engine_one_step)
+Tập trạng thái và quyết định bước cuối của Agent 2 phải khớp kỳ vọng từ engine. ... ok
+test_near_timeout_board_is_solvable_without_slip (team.tests.test_vi_by_member1.Agent2PeerReviewTests.test_near_timeout_board_is_solvable_without_slip)
+Nếu nhánh đã có bản đồ 10_near_timeout.txt thì Agent 2 phải giải được trong <= 100 bước. ... ok
+test_official_runner_repeats_stochastic_trace (team.tests.test_vi_by_member1.Agent2PeerReviewTests.test_official_runner_repeats_stochastic_trace)
+Chạy qua runner chính thức trên cả 3 bản đồ gốc với slip=0.2 phải tái lập giống hệt nhau. ... ok
+test_passing_goal_without_cargo_does_not_end_episode (team.tests.test_vi_by_member1.Agent2PeerReviewTests.test_passing_goal_without_cargo_does_not_end_episode)
+Hành lang S -> G -> P -> G: đi qua G lúc chưa có hàng không được dừng sớm. ... ok
+test_reset_discards_states_from_previous_board (team.tests.test_vi_by_member1.Agent2PeerReviewTests.test_reset_discards_states_from_previous_board)
+Gọi reset() trên bản đồ mới phải loại bỏ hoàn toàn trạng thái từ bản đồ cũ. ... ok
+test_act_preserves_q_and_training_rng (team.tests.test_pi_by_member2.Agent3PeerReviewTests.test_act_preserves_q_and_training_rng) ... ok
+test_near_timeout_board_is_solvable_without_slip (team.tests.test_pi_by_member2.Agent3PeerReviewTests.test_near_timeout_board_is_solvable_without_slip) ... ok
+test_official_runner_repeats_stochastic_trace (team.tests.test_pi_by_member2.Agent3PeerReviewTests.test_official_runner_repeats_stochastic_trace) ... ok
+test_passing_goal_without_cargo_does_not_end_episode (team.tests.test_pi_by_member2.Agent3PeerReviewTests.test_passing_goal_without_cargo_does_not_end_episode) ... ok
+test_reset_discards_states_from_previous_board (team.tests.test_pi_by_member2.Agent3PeerReviewTests.test_reset_discards_states_from_previous_board) ... ok
+test_training_rollouts_respect_one_step_budget (team.tests.test_pi_by_member2.Agent3PeerReviewTests.test_training_rollouts_respect_one_step_budget) ... ok
+
+----------------------------------------------------------------------
+Ran 22 tests in 3.554s
+
+OK

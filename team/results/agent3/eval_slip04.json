@@ -7,15 +7,15 @@
   ],
   "slip_probability": 0.4,
   "success_rate": 1.0,
-  "mean_reward": 7.923,
-  "mean_steps": 29.1,
-  "mean_steps_successful": 29.1,
+  "mean_reward": 7.837,
+  "mean_steps": 29.63,
+  "mean_steps_successful": 29.63,
   "results": [
     {
       "map": "warehouse_a",
       "seed": 0,
       "success": true,
-      "steps": 36,
+      "steps": 41,
       "total_reward": 7.7,
       "trajectory": []
     },
@@ -23,48 +23,48 @@
       "map": "warehouse_a",
       "seed": 1,
       "success": true,
-      "steps": 25,
-      "total_reward": 7.3,
+      "steps": 22,
+      "total_reward": 9.1,
       "trajectory": []
     },
     {
       "map": "warehouse_a",
       "seed": 2,
       "success": true,
-      "steps": 29,
-      "total_reward": 9.9,
+      "steps": 28,
+      "total_reward": 8.5,
       "trajectory": []
     },
     {
       "map": "warehouse_a",
       "seed": 3,
       "success": true,
-      "steps": 38,
-      "total_reward": 6.5,
+      "steps": 24,
+      "total_reward": 8.9,
       "trajectory": []
     },
     {
       "map": "warehouse_a",
       "seed": 4,
       "success": true,
-      "steps": 15,
-      "total_reward": 11.3,
+      "steps": 21,
+      "total_reward": 9.7,
       "trajectory": []
     },
     {
       "map": "warehouse_a",
       "seed": 5,
       "success": true,
-      "steps": 27,
-      "total_reward": 8.1,
+      "steps": 44,
+      "total_reward": 4.9,
       "trajectory": []
     },
     {
       "map": "warehouse_a",
       "seed": 6,
       "success": true,
-      "steps": 40,
-      "total_reward": 7.3,
+      "steps": 46,
+      "total_reward": 5.7,
       "trajectory": []
     },
     {
@@ -87,16 +87,16 @@
       "map": "warehouse_a",
       "seed": 9,
       "success": true,
-      "steps": 19,
-      "total_reward": 10.9,
+      "steps": 25,
+      "total_reward": 10.3,
       "trajectory": []
     },
     {
       "map": "warehouse_b",
       "seed": 0,
       "success": true,
-      "steps": 44,
-      "total_reward": 6.2,
+      "steps": 38,
+      "total_reward": 5.8,
       "trajectory": []
     },
     {
@@ -144,7 +144,7 @@
       "seed": 6,
       "success": true,
       "steps": 50,
-      "total_reward": 3.6,
+      "total_reward": 4.6,
       "trajectory": []
     },
     {
@@ -200,7 +200,7 @@
       "seed": 3,
       "success": true,
       "steps": 39,
-      "total_reward": 5.55,
+      "total_reward": 6.55,
       "trajectory": []
     },
     {

@@ -119,8 +119,8 @@
       "map": "warehouse_b",
       "seed": 3,
       "success": true,
-      "steps": 23,
-      "total_reward": 11.8,
+      "steps": 21,
+      "total_reward": 12.0,
       "trajectory": []
     },
     {
@@ -128,15 +128,15 @@
       "seed": 4,
       "success": true,
       "steps": 22,
-      "total_reward": 10.4,
+      "total_reward": 9.4,
       "trajectory": []
     },
     {
       "map": "warehouse_b",
       "seed": 5,
       "success": true,
-      "steps": 23,
-      "total_reward": 10.8,
+      "steps": 24,
+      "total_reward": 11.2,
       "trajectory": []
     },
     {
@@ -151,8 +151,8 @@
       "map": "warehouse_b",
       "seed": 7,
       "success": true,
-      "steps": 16,
-      "total_reward": 12.0,
+      "steps": 17,
+      "total_reward": 12.4,
       "trajectory": []
     },
     {

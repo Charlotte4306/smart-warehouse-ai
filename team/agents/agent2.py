@@ -24,7 +24,7 @@ ACTIONS = ('UP', 'RIGHT', 'DOWN', 'LEFT')
 
 
 class Agent:
-    """Replace the placeholder logic with your team's chosen AI solution."""
+    """Finite-horizon value iteration using the environment's rewards."""
 
     def __init__(self):
         self.indices = {}
@@ -41,7 +41,6 @@ class Agent:
         rewards = obs['rewards']
         deltas = ((-1, 0), (0, 1), (1, 0), (0, -1))
         probabilities = (1.0 - slip, slip / 2.0, slip / 2.0)
-        delivery_bonus = 100.0
 
         def manhattan(position, target):
             return abs(position[0] - target[0]) + abs(position[1] - target[1])
@@ -105,10 +104,7 @@ class Agent:
                     for offset, p in zip((0, -1, 1), probabilities)
                     if p > 0.0
                 ]
-                immediate = sum(
-                    p * (reward + delivery_bonus * delivered)
-                    for p, _, reward, delivered in outcomes
-                )
+                immediate = sum(p * reward for p, _, reward, _ in outcomes)
                 successors = [
                     (p, successor)
                     for p, successor, _, delivered in outcomes

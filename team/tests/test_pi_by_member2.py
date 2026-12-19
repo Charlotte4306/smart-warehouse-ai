@@ -25,7 +25,12 @@ class Agent3PeerReviewTests(unittest.TestCase):
 
         self.assertEqual(agent.training_stats['episodes'], 16)
         self.assertEqual(agent.training_stats['steps'], 16)
-        self.assertEqual(agent.training_stats['successful_episodes'], 0)
+        # Exploring Starts có thể giao trong một bước từ gần G.
+        # Khi đánh giá từ S, một bước vẫn không đủ để giao trên SPG.
+        _, _, done, info = env.step(agent.act(env.observation()))
+        self.assertTrue(done)
+        self.assertTrue(info['timeout'])
+        self.assertFalse(info['success'])
 
     def test_act_preserves_q_and_training_rng(self):
         env = Warehouse(grid=['S..P', '....', '.G..'], seed=11)

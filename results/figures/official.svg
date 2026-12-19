@@ -1,0 +1,66 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 500" fill="#182d46" font-family="Arial, sans-serif">
+  <title>So sánh ba tác tử trên 3 bản đồ gốc</title>
+  <rect x="0" y="0" width="900" height="500" fill="#ffffff" />
+  <text x="24" y="37" font-size="24" text-anchor="start" font-weight="bold">So sánh ba tác tử trên 3 bản đồ gốc</text>
+  <text x="24" y="74" font-size="15" text-anchor="start" font-weight="bold">Slip</text>
+  <text x="102" y="74" font-size="15" text-anchor="start" font-weight="bold">Tác tử</text>
+  <text x="226" y="74" font-size="15" text-anchor="start" font-weight="bold">Reward trung bình</text>
+  <text x="672" y="74" font-size="15" text-anchor="start" font-weight="bold">Thành công</text>
+  <text x="802" y="74" font-size="15" text-anchor="start" font-weight="bold">Bước TB</text>
+  <rect x="16" y="88" width="868" height="120" fill="#f2f6fa" />
+  <text x="30" y="153" font-size="16" text-anchor="start" font-weight="bold">0.0</text>
+  <rect x="392" y="94" width="1" height="108" fill="#8396aa" />
+  <text x="102" y="117" font-size="16" text-anchor="start" font-weight="normal">A*</text>
+  <rect x="392" y="104" width="200.8" height="16" fill="#4265a9" />
+  <text x="650" y="117" font-size="16" text-anchor="end" font-weight="normal">12.550</text>
+  <text x="718" y="117" font-size="16" text-anchor="middle" font-weight="normal">30/30</text>
+  <text x="861" y="117" font-size="16" text-anchor="end" font-weight="normal">14.00</text>
+  <text x="102" y="153" font-size="16" text-anchor="start" font-weight="normal">MDP</text>
+  <rect x="392" y="140" width="200.8" height="16" fill="#007969" />
+  <text x="650" y="153" font-size="16" text-anchor="end" font-weight="normal">12.550</text>
+  <text x="718" y="153" font-size="16" text-anchor="middle" font-weight="normal">30/30</text>
+  <text x="861" y="153" font-size="16" text-anchor="end" font-weight="normal">14.00</text>
+  <text x="102" y="189" font-size="16" text-anchor="start" font-weight="normal">Q-learning</text>
+  <rect x="392" y="176" width="200.8" height="16" fill="#b6531b" />
+  <text x="650" y="189" font-size="16" text-anchor="end" font-weight="normal">12.550</text>
+  <text x="718" y="189" font-size="16" text-anchor="middle" font-weight="normal">30/30</text>
+  <text x="861" y="189" font-size="16" text-anchor="end" font-weight="normal">14.00</text>
+  <rect x="16" y="214" width="868" height="120" fill="#fafbfd" />
+  <text x="30" y="279" font-size="16" text-anchor="start" font-weight="bold">0.2</text>
+  <rect x="392" y="220" width="1" height="108" fill="#8396aa" />
+  <text x="102" y="243" font-size="16" text-anchor="start" font-weight="normal">A*</text>
+  <rect x="392" y="230" width="178.608" height="16" fill="#4265a9" />
+  <text x="650" y="243" font-size="16" text-anchor="end" font-weight="normal">11.163</text>
+  <text x="718" y="243" font-size="16" text-anchor="middle" font-weight="normal">30/30</text>
+  <text x="861" y="243" font-size="16" text-anchor="end" font-weight="normal">18.37</text>
+  <text x="102" y="279" font-size="16" text-anchor="start" font-weight="normal">MDP</text>
+  <rect x="392" y="266" width="181.072" height="16" fill="#007969" />
+  <text x="650" y="279" font-size="16" text-anchor="end" font-weight="normal">11.317</text>
+  <text x="718" y="279" font-size="16" text-anchor="middle" font-weight="normal">30/30</text>
+  <text x="861" y="279" font-size="16" text-anchor="end" font-weight="normal">18.33</text>
+  <text x="102" y="315" font-size="16" text-anchor="start" font-weight="normal">Q-learning</text>
+  <rect x="392" y="302" width="181.072" height="16" fill="#b6531b" />
+  <text x="650" y="315" font-size="16" text-anchor="end" font-weight="normal">11.317</text>
+  <text x="718" y="315" font-size="16" text-anchor="middle" font-weight="normal">30/30</text>
+  <text x="861" y="315" font-size="16" text-anchor="end" font-weight="normal">18.33</text>
+  <rect x="16" y="340" width="868" height="120" fill="#f2f6fa" />
+  <text x="30" y="405" font-size="16" text-anchor="start" font-weight="bold">0.4</text>
+  <rect x="392" y="346" width="1" height="108" fill="#8396aa" />
+  <text x="102" y="369" font-size="16" text-anchor="start" font-weight="normal">A*</text>
+  <rect x="392" y="356" width="128.912" height="16" fill="#4265a9" />
+  <text x="650" y="369" font-size="16" text-anchor="end" font-weight="normal">8.057</text>
+  <text x="718" y="369" font-size="16" text-anchor="middle" font-weight="normal">30/30</text>
+  <text x="861" y="369" font-size="16" text-anchor="end" font-weight="normal">28.43</text>
+  <text x="102" y="405" font-size="16" text-anchor="start" font-weight="normal">MDP</text>
+  <rect x="392" y="392" width="127.2" height="16" fill="#007969" />
+  <text x="650" y="405" font-size="16" text-anchor="end" font-weight="normal">7.950</text>
+  <text x="718" y="405" font-size="16" text-anchor="middle" font-weight="normal">30/30</text>
+  <text x="861" y="405" font-size="16" text-anchor="end" font-weight="normal">29.17</text>
+  <text x="102" y="441" font-size="16" text-anchor="start" font-weight="normal">Q-learning</text>
+  <rect x="392" y="428" width="125.392" height="16" fill="#b6531b" />
+  <text x="650" y="441" font-size="16" text-anchor="end" font-weight="normal">7.837</text>
+  <text x="718" y="441" font-size="16" text-anchor="middle" font-weight="normal">30/30</text>
+  <text x="861" y="441" font-size="16" text-anchor="end" font-weight="normal">29.63</text>
+  <text x="24" y="486" font-size="14" text-anchor="start" font-weight="normal">Vạch dọc là mốc 0 điểm. Số bước trung bình tính cả lượt hết hạn.</text>
+</svg>

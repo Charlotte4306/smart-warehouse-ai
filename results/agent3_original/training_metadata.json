@@ -1,0 +1,112 @@
+{
+  "algorithm": "tabular Q-learning",
+  "python": "3.14.2",
+  "agent_sha256": "36fae69255088401f95025ed07090356eac208100e2a99b005b7c3c8dc53ad89",
+  "parameters": {
+    "TRAINING_EPISODES": 6000,
+    "LEARNING_RATE": 0.15,
+    "DISCOUNT": 0.99,
+    "EPSILON_START": 1.0,
+    "EPSILON_END": 0.05,
+    "TRAINING_SEED": 42
+  },
+  "training_measurements": [
+    {
+      "map": "warehouse_a",
+      "slip": 0,
+      "episodes": 6000,
+      "steps": 165436,
+      "successful_episodes": 5630,
+      "final_epsilon": 0.05,
+      "seed": 42,
+      "seconds": 0.19191259999979593
+    },
+    {
+      "map": "warehouse_b",
+      "slip": 0,
+      "episodes": 6000,
+      "steps": 179838,
+      "successful_episodes": 5627,
+      "final_epsilon": 0.05,
+      "seed": 42,
+      "seconds": 0.20963690000007773
+    },
+    {
+      "map": "warehouse_c",
+      "slip": 0,
+      "episodes": 6000,
+      "steps": 167749,
+      "successful_episodes": 5637,
+      "final_epsilon": 0.05,
+      "seed": 42,
+      "seconds": 0.1911150999999336
+    },
+    {
+      "map": "warehouse_a",
+      "slip": 0.2,
+      "episodes": 6000,
+      "steps": 208760,
+      "successful_episodes": 5526,
+      "final_epsilon": 0.05,
+      "seed": 42,
+      "seconds": 0.24633010000025024
+    },
+    {
+      "map": "warehouse_b",
+      "slip": 0.2,
+      "episodes": 6000,
+      "steps": 223282,
+      "successful_episodes": 5524,
+      "final_epsilon": 0.05,
+      "seed": 42,
+      "seconds": 0.26206439999987197
+    },
+    {
+      "map": "warehouse_c",
+      "slip": 0.2,
+      "episodes": 6000,
+      "steps": 211304,
+      "successful_episodes": 5520,
+      "final_epsilon": 0.05,
+      "seed": 42,
+      "seconds": 0.2457445000000007
+    },
+    {
+      "map": "warehouse_a",
+      "slip": 0.4,
+      "episodes": 6000,
+      "steps": 287091,
+      "successful_episodes": 5284,
+      "final_epsilon": 0.05,
+      "seed": 42,
+      "seconds": 0.34574679999968794
+    },
+    {
+      "map": "warehouse_b",
+      "slip": 0.4,
+      "episodes": 6000,
+      "steps": 299109,
+      "successful_episodes": 5258,
+      "final_epsilon": 0.05,
+      "seed": 42,
+      "seconds": 0.3649008999996113
+    },
+    {
+      "map": "warehouse_c",
+      "slip": 0.4,
+      "episodes": 6000,
+      "steps": 288523,
+      "successful_episodes": 5237,
+      "final_epsilon": 0.05,
+      "seed": 42,
+      "seconds": 0.34974640000018553
+    }
+  ],
+  "custom_map_smoke_test": {
+    "success": true,
+    "timeout": false,
+    "steps": 22,
+    "total_reward": 11.05
+  },
+  "note": "Training measurements are separate resets, not timings captured by evaluate.py. Evaluation seeds are 0..9; training seed is 42. No claim of robustness across training seeds."
+}

@@ -1,6 +1,6 @@
 # Smart Warehouse AI — Kết quả và cách tái lập
 
-Bộ so sánh chính lấy từ commit `b7272cd8d3c421f7bcf4ba4b9a15e4d791636802`. [Bảng CSV](summary.csv) tổng hợp 1.170 lượt đã lưu, gồm 270 lượt trên ba bản đồ gốc và 900 lượt trên mười bản đồ bổ sung. Mỗi agent chạy riêng với seed môi trường 0–9 trên từng bản đồ, slip 0, 0,2 và 0,4, giới hạn 100 bước. Mỗi lượt tạo agent mới, giữ nguyên luật và reward của engine.
+A* và MDP giữ nguyên từ bản gốc ở commit `b7272cd8d3c421f7bcf4ba4b9a15e4d791636802`. [Bảng CSV](summary.csv) tổng hợp 1.170 lượt đã lưu, gồm 270 lượt trên ba bản đồ gốc và 900 lượt trên mười bản đồ bổ sung. Mỗi agent chạy riêng với seed môi trường 0–9 trên từng bản đồ, slip 0, 0,2 và 0,4, giới hạn 100 bước. Mỗi lượt tạo agent mới, giữ nguyên luật và reward của engine.
 
 ## Ba bản đồ gốc ở slip 0,2
 
@@ -10,13 +10,13 @@ Bộ so sánh chính lấy từ commit `b7272cd8d3c421f7bcf4ba4b9a15e4d791636802
 | MDP | 30/30 | 11,317 | 18,33 | 18,33 | [Agent 2](logs/agent2_slip02.txt) |
 | Q-learning | 30/30 | 11,317 | 18,33 | 18,33 | [Agent 3](logs/agent3_slip02.txt) |
 
-Trong 90 lượt chạy lại ở cấu hình này, bốn chỉ số đều khớp với các JSON trên main. [Log kiểm thử chéo](logs/peer_tests.txt) ghi nhận 22 test đạt. Các cấu hình còn lại được tổng hợp từ kết quả đã lưu. Không cộng lại các lượt kiểm thử chéo vào bảng CSV.
+Agent 3 dùng Q-learning cải tiến. Cả ba chế độ trong `agent.py` đã được kiểm tra với các JSON tương ứng ở slip 0,2. [Log kiểm thử chéo](logs/peer_tests.txt) ghi nhận 22 test đạt. Các cấu hình còn lại được tổng hợp từ kết quả đã lưu. Không cộng lại các lượt kiểm thử chéo vào bảng CSV.
 
 ![Reward trung bình trên ba bản đồ gốc và số lượt thành công](figures/official.svg)
 
 ## Mười bản đồ bổ sung
 
-Ở slip 0,2, A* và MDP cùng hoàn thành 79/100 lượt, Q-learning hoàn thành 78/100. Ở slip 0,4, cả ba cùng đạt 62/100. Khi tỷ lệ thành công bằng nhau, reward và số bước giúp phân biệt chất lượng đường đi. MDP có reward trung bình cao nhất trên bộ này ở cả hai mức trượt.
+Ở slip 0,2, cả ba cùng hoàn thành 79/100 lượt. Ở slip 0,4, cả ba cùng đạt 62/100. Khi tỷ lệ thành công bằng nhau, reward và số bước giúp phân biệt chất lượng đường đi. MDP có reward trung bình cao nhất trên bộ này ở cả hai mức trượt.
 
 ![Reward trung bình trên mười bản đồ bổ sung và số lượt thành công](figures/custom.svg)
 
@@ -26,7 +26,7 @@ CSV tính trực tiếp từ từng episode. `success_rate` nằm trong [0, 1]. 
 
 ## Chạy lại bằng bộ khung của giảng viên
 
-Đặt thư mục `results/` cạnh `core/` và `evaluate.py` trong bản giải nén bộ khung. Mở PowerShell ở thư mục chứa `evaluate.py`. Các lệnh dùng Python và thư viện chuẩn. Nên dùng Python 3.14.2 để đối chiếu log. Bản Python khác có thể làm thay đổi quyết định khi các giá trị kỳ vọng rất gần nhau.
+Đặt thư mục `results/` cạnh `core/` và `evaluate.py` trong bản giải nén bộ khung. Mở PowerShell ở thư mục chứa `evaluate.py`. Các lệnh dùng Python và thư viện chuẩn. Log A* và MDP dùng Python 3.14.2. Q-learning cải tiến dùng Python 3.9.6. Bản Python khác có thể làm thay đổi quyết định khi các giá trị kỳ vọng rất gần nhau.
 
 Chạy kiểm thử chéo và đánh giá ba bản đồ gốc. Dùng thư mục mới cho đầu ra để giữ nguyên dữ liệu gốc.
 
@@ -51,4 +51,4 @@ foreach ($id in 1,2,3) {
 
 ## Cấu hình bản nộp
 
-Tệp `agent.py` chạy MDP theo mặc định. Để thử từng phương pháp, đặt `ALGORITHM` thành `"ASTAR"`, `"MDP"` hoặc `"QLEARNING"` trước khi chạy. Chỉ phương pháp đã chọn được khởi tạo. Q-learning dùng 6.000 lượt huấn luyện, seed 42, γ = 0,99 và α ban đầu 0,15.
+Tệp `agent.py` chạy MDP theo mặc định. Để thử từng phương pháp, đặt `ALGORITHM` thành `"ASTAR"`, `"MDP"` hoặc `"QLEARNING"` trước khi chạy. Chỉ phương pháp đã chọn được khởi tạo. Q-learning dùng 6.000 lượt huấn luyện, seed 42, γ = 0,999 và α ban đầu 0,30. Một nửa số lượt học bắt đầu ở trạng thái ngẫu nhiên hợp lệ. Khi giao thành công, agent cộng 100 điểm chỉ trong huấn luyện. [So sánh trước và sau](agent3/comparison.csv) trên mười bản đồ dùng reward gốc. Các tệp trong `agent3_original/` là minh chứng kiểm thử chéo phiên bản cũ.

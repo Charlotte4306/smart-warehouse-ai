@@ -69,6 +69,31 @@ class Agent3Tests(unittest.TestCase):
                     for outcome in expected:
                         self.assertAlmostEqual(actual[outcome], expected[outcome])
 
+    def test_exploring_starts_and_training_only_bonus(self):
+        samples = []
+
+        class Probe(Agent):
+            TRAINING_EPISODES = 128
+
+            def _update_q(self, state, action_index, reward, next_state, delivered, alpha):
+                samples.append((state, action_index, reward, delivered))
+                super()._update_q(state, action_index, reward, next_state, delivered, alpha)
+
+        env = Warehouse(grid=['SPG'], config=Config(slip_probability=0, max_steps=1))
+        agent = Probe()
+        agent.reset(env.observation())
+        self.assertEqual(len(samples), agent.TRAINING_EPISODES)
+        self.assertTrue(any(s[2] for s, *_ in samples))
+        self.assertTrue(any(end for *_, end in samples))
+        for i, (state, action, reward, delivered) in enumerate(samples):
+            if i % 2 == 0:
+                self.assertEqual(state, env.state)
+            self.assertFalse(env.terminal(state))
+            self.assertNotEqual(state, (*env.pickup, False))
+            ns, actual = env.move(state, ACTIONS[action])
+            self.assertEqual(delivered, env.terminal(ns))
+            self.assertAlmostEqual(reward, actual + (agent.DELIVERY_BONUS if delivered else 0))
+
     def test_terminal_update_does_not_bootstrap(self):
         env = Warehouse()
         agent = UntrainedAgent()

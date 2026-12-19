@@ -1,5 +1,15 @@
 # Biên bản kiểm thử chéo Agent 3 · Q-learning
 
+## Kiểm tra lại sau khi tích hợp Exploring Starts
+
+Ngày 20/12/2026, kiểm tra tự động trên phiên bản cải tiến đạt 6/6 ca cho Agent 3 và 34/34 ca toàn nhóm. Ca CR03-01 kiểm tra mỗi rollout chỉ có một bước và robot không thể giao từ S trong một bước. Lượt học bắt đầu cạnh G có thể giao được. Đây là kết quả chạy lại tự động, chưa có xác nhận mới của người kiểm thử chéo.
+
+Trên ba bản đồ chuẩn ở slip 0.2, kết quả là 30/30, reward trung bình 11.317 và 18.33 bước. Trên mười bản đồ bổ sung ở slip 0, 0.2 và 0.4, số lượt thành công lần lượt là 100, 79 và 62 trên 100. Trên `10_near_timeout` với seed 0, số bước đứng yên lần lượt là 0, 27 và 41.
+
+## Biên bản gốc trước khi thay Agent 3
+
+Các mục 1–6 bên dưới được giữ theo commit `d162046`. Dùng commit đó để tái lập các lệnh cũ. Mã và kết quả cũ trong nhánh hiện tại được lưu ở `team/agents/agent3_original.py` và `team/results/agent3_original/`.
+
 ## 1. Thông tin kiểm thử
 
 | Mục | Nội dung |

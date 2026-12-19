@@ -345,11 +345,12 @@ class QLearningAgent:
     """
 
     TRAINING_EPISODES = 6000
-    LEARNING_RATE = 0.15
-    DISCOUNT = 0.99
+    LEARNING_RATE = 0.3
+    DISCOUNT = 0.999
     EPSILON_START = 1.0
     EPSILON_END = 0.05
     TRAINING_SEED = 42
+    DELIVERY_BONUS = 100.0  # Chỉ dùng khi học, ưu tiên hoàn thành đường dài.
 
     def __init__(self):
         self.q = {}
@@ -458,8 +459,15 @@ class QLearningAgent:
         decay = (self.EPSILON_END / self.EPSILON_START) ** (
             1.0 / max(1, self.TRAINING_EPISODES - 1)
         )
-        for _ in range(self.TRAINING_EPISODES):
-            state = self.start_state
+        # Exploring Starts chỉ áp dụng cho mô phỏng huấn luyện. Loại trạng
+        # thái đã giao hàng và trạng thái đứng ở P mà chưa nhận hàng.
+        starts = [
+            state for state in self.q
+            if state[:2] != (self.goal if state[2] else self.pickup)
+        ]
+        for episode in range(self.TRAINING_EPISODES):
+            # Xen kẽ xuất phát thật với các vị trí ở cả hai giai đoạn.
+            state = self.start_state if episode % 2 == 0 else self.rng.choice(starts)
             for _ in range(self.max_steps):
                 if self.rng.random() < epsilon:
                     action = self.rng.randrange(len(ACTIONS))
@@ -475,6 +483,8 @@ class QLearningAgent:
                 alpha = self.LEARNING_RATE / (
                     1.0 + visits[state][action] / 1000.0
                 )
+                if delivered:
+                    reward += self.DELIVERY_BONUS
                 self._update_q(state, action, reward, ns, delivered, alpha)
                 steps += 1
                 state = ns

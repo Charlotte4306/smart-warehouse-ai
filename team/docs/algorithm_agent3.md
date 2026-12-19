@@ -20,11 +20,13 @@ Agent không import engine, đọc seed đánh giá hay trạng thái bộ sinh 
 
 ## Huấn luyện
 
-Mỗi episode huấn luyện bắt đầu ở vị trí và trạng thái mang hàng ban đầu. Agent dùng epsilon-greedy: xác suất epsilon chọn hành động bất kỳ; còn lại chọn Q cao nhất, phá hòa ngẫu nhiên.
+Agent xen kẽ 3.000 lượt bắt đầu từ trạng thái ban đầu với 3.000 lượt bắt đầu từ trạng thái ngẫu nhiên (Exploring Starts). Loại hai trạng thái không phù hợp là đứng tại P mà chưa nhận hàng và đứng tại G khi đã mang hàng. Cách này giúp robot học được quãng đường gần đích ngay cả khi khó đến đó từ S. Khi đánh giá, robot luôn xuất phát theo engine.
+
+Để tăng ảnh hưởng của việc giao hàng ở đường dài, agent tăng hệ số chiết khấu và cộng 100 điểm khi giao hàng trong huấn luyện. Reward báo cáo do engine tính và không bao gồm khoản này. Agent dùng epsilon-greedy: xác suất epsilon chọn hành động bất kỳ; còn lại chọn Q cao nhất, phá hòa ngẫu nhiên.
 
 ```text
 Nếu giao hàng:
-    target = reward
+    target = reward + 100
 Ngược lại:
     target = reward + gamma * max(Q[next_state])
 
@@ -35,8 +37,8 @@ Q[state, action] += alpha * (target - Q[state, action])
 |---|---:|
 | Episode huấn luyện mỗi lần reset | 6.000 |
 | Giới hạn bước mỗi rollout | `obs['steps_remaining']`, mặc định 100 |
-| Learning rate theo số lần thăm | `0.15 / (1 + visits / 1000)` |
-| Discount gamma | 0,99 |
+| Learning rate theo số lần thăm | `0.30 / (1 + visits / 1000)` |
+| Discount gamma | 0,999 |
 | Epsilon | Giảm theo cấp số nhân từ 1,0 đến 0,05 |
 | Seed huấn luyện | 42, độc lập seed đánh giá |
 
@@ -44,37 +46,28 @@ Hết giới hạn bước huấn luyện thì kết thúc rollout; cập nhật
 
 Bộ chạy tạo agent mới mỗi episode, nên Q được học lại mỗi lần reset. Không lưu model ra file, không chia sẻ bảng Q giữa các lượt đánh giá. `training_stats` ghi số episode, bước mô phỏng, số lượt huấn luyện giao hàng thành công, epsilon cuối, seed và thời gian huấn luyện. Thời gian này không gồm phần tạo cache trước huấn luyện.
 
-## Kết quả kiểm tra ban đầu
 
-Ba bản đồ gốc, seed đánh giá 0–9, tối đa 100 bước. Mỗi mức slip gồm 30 episode đánh giá, tách biệt các episode huấn luyện.
+## Kết quả và giới hạn
 
-| Slip | Thành công | Mean reward | Mean steps | Mean steps successful |
-|---|---|---:|---:|---:|
-| 0 | 30/30 | 12,550 | 14,00 | 14,00 |
-| 0,2 | 30/30 | 11,317 | 18,33 | 18,33 |
-| 0,4 | 30/30 | 7,923 | 29,10 | 29,10 |
+Mỗi mức trượt dùng seed môi trường 0–9 trên mỗi bản đồ, tối đa 100 bước. Các lượt thành công trong quá trình học gồm cả điểm xuất phát ngẫu nhiên nên không dùng để tính tỷ lệ giao từ S.
 
-Kết quả nằm trong `team/results/agent3/eval_slip00.json`, `eval_slip02.json`, `eval_slip04.json`. `training_metadata.json` ghi tham số, phiên bản Python, hash agent và phép đo huấn luyện riêng. Trên máy kiểm tra, mỗi lần huấn luyện khoảng 0,19–0,37 giây với các cấu hình này; thời gian phụ thuộc máy. Đây không phải thời gian thu trực tiếp bởi evaluate.py.
+| Bộ bản đồ | Slip | Thành công | Reward TB | Bước TB | Bước TB khi thành công |
+|---|---:|---:|---:|---:|---:|
+| Gốc | 0 | 30/30 | 12.550 | 14.00 | 14.00 |
+| Gốc | 0.2 | 30/30 | 11.317 | 18.33 | 18.33 |
+| Gốc | 0.4 | 30/30 | 7.503 | 30.30 | 30.30 |
+| Bổ sung | 0 | 100/100 | 10.160 | 46.60 | 46.60 |
+| Bổ sung | 0.2 | 79/100 | 1.478 | 58.86 | 47.92 |
+| Bổ sung | 0.4 | 62/100 | -7.818 | 70.38 | 52.23 |
 
-Smoke test trên một bản đồ chữ nhật bổ sung, seed đánh giá 123, slip 0,2: giao hàng sau 22 bước. Đây chỉ là kiểm tra bổ sung, không chứng minh hiệu quả trên mọi bản đồ.
+Ở slip 0.2, phiên bản mới giao thêm một lượt trên `09_extreme_maze` (seed 9, bước 97). Ở slip 0.4 trên bộ gốc, reward giảm từ 7.923 xuống 7.503 và số bước tăng từ 29.10 lên 30.30. Chính sách chưa xét số bước còn lại. Kết quả trên một bộ seed chưa cho thấy ưu thế trên mọi bản đồ.
 
-## Kiểm thử và cách chạy
+Xem [bảng so sánh](../results/agent3/comparison.csv), [mã gốc](../agents/agent3_original.py) và [thông số huấn luyện](../results/agent3/training_metadata.json). Trong `agent.py`, đặt `ALGORITHM = "QLEARNING"` để thử bản tích hợp. Mặc định vẫn là MDP.
 
-Từ thư mục `smart_warehouse_ai`:
+## Chạy lại từ thư mục gốc
 
-```powershell
-python -m unittest team.tests.test_agent3 -v
-python evaluate.py --agent team/agents/agent3.py --seeds 10 --slip 0.2 --output team/results/agent3/eval_slip02.json
-python web/server.py --agent team/agents/agent3.py
+```sh
+python3 -m unittest team.tests.test_agent3 team.tests.test_pi_by_member2 -v
+python3 evaluate.py --agent team/agents/agent3.py --seeds 10 --slip 0.2
+python3 -m team.scripts.evaluate_custom --agent team/agents/agent3.py --slips 0 0.2 0.4 --seeds 10 --output results/recheck/agent3.json
 ```
-
-`team/tests/test_agent3.py` có 7 test: đối chiếu di chuyển và reward với engine trên mọi trạng thái/hành động của bản đồ gốc; phân phối slip; cập nhật Q terminal và nonterminal; tái lập và độc lập RNG; đọc vị trí thực tế trên bản đồ chữ nhật; nạp qua bộ chạy và giao hàng không trượt. Cả 7 test gốc cũng pass.
-
-Đây là test của phần triển khai, không thay thế kiểm thử chéo của người 2. Chưa điền biên bản peer review thay thành viên khác.
-
-## Giới hạn
-
-- Trạng thái chưa có số bước còn lại. Không khẳng định tối ưu cho thời hạn 100 bước hoặc tối đa success rate.
-- 100% chỉ áp dụng các cấu hình và seed đã thử; chưa đánh giá ổn định qua nhiều seed huấn luyện.
-- Bản đồ lớn, đường khó hoặc ngân sách học thấp có thể học chưa đủ. Không có thuật toán tìm đường dự phòng che lấp thất bại của Q-learning.
-- Các tham số chưa được chứng minh tối ưu. Tiếp theo nên so sánh ngân sách và seed huấn luyện khác nhau, giữ nguyên bộ điều kiện đánh giá. Khi thay code/tham số, cần chạy lại và cập nhật kết quả.

@@ -83,7 +83,6 @@ class Agent2PeerReviewTests(unittest.TestCase):
 
         self.assertEqual(set(agent.indices), set(env.all_states()))
 
-        delivery_bonus = 100.0
         for state in env.all_states():
             if env.terminal(state):
                 continue
@@ -94,8 +93,8 @@ class Agent2PeerReviewTests(unittest.TestCase):
 
             scores = {
                 action: sum(
-                    prob * (reward + (delivery_bonus if terminal else 0.0))
-                    for prob, _, reward, terminal in env.transition_outcomes(state, action)
+                    prob * reward
+                    for prob, _, reward, _ in env.transition_outcomes(state, action)
                 )
                 for action in ACTIONS
             }

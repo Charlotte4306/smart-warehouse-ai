@@ -208,7 +208,7 @@ class AStarAgent:
 
 
 class MDPAgent:
-    """Finite-horizon value iteration with a delivery bonus during planning only."""
+    """Finite-horizon value iteration using the environment's rewards."""
 
     def __init__(self):
         self.indices = {}
@@ -225,7 +225,6 @@ class MDPAgent:
         rewards = obs['rewards']
         deltas = tuple(DELTAS[action] for action in ACTIONS)
         probabilities = (1.0 - slip, slip / 2.0, slip / 2.0)
-        delivery_bonus = 100.0
 
         def manhattan(position, target):
             return abs(position[0] - target[0]) + abs(position[1] - target[1])
@@ -289,10 +288,7 @@ class MDPAgent:
                     for offset, p in zip((0, -1, 1), probabilities)
                     if p > 0.0
                 ]
-                immediate = sum(
-                    p * (reward + delivery_bonus * delivered)
-                    for p, _, reward, delivered in outcomes
-                )
+                immediate = sum(p * reward for p, _, reward, _ in outcomes)
                 successors = [
                     (p, successor)
                     for p, successor, _, delivered in outcomes
@@ -350,7 +346,6 @@ class QLearningAgent:
     EPSILON_START = 1.0
     EPSILON_END = 0.05
     TRAINING_SEED = 42
-    DELIVERY_BONUS = 100.0  # Chỉ dùng khi học, ưu tiên hoàn thành đường dài.
 
     def __init__(self):
         self.q = {}
@@ -483,8 +478,6 @@ class QLearningAgent:
                 alpha = self.LEARNING_RATE / (
                     1.0 + visits[state][action] / 1000.0
                 )
-                if delivered:
-                    reward += self.DELIVERY_BONUS
                 self._update_q(state, action, reward, ns, delivered, alpha)
                 steps += 1
                 state = ns

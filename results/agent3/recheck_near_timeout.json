@@ -1,6 +1,6 @@
 {
   "agent": "team/agents/agent3.py",
-  "agent_sha256": "06ae1747c07a5c86f43b7f4924d76439141afb78fbfa0bdcc32baf0c7b7219c6",
+  "agent_sha256": "8c30a806fcfbe60d2ce3dd1da476e2d41d84afd1d34b4d08e9d4369bae04a618",
   "max_steps": 100,
   "seeds": [
     0
@@ -31,7 +31,7 @@
       "mean_reward": 6.95,
       "mean_steps": 94,
       "mean_steps_successful": 94,
-      "mean_prepare_seconds": 3.198291,
+      "mean_prepare_seconds": 7.441382,
       "results": [
         {
           "map": "10_near_timeout",
@@ -40,8 +40,8 @@
           "success": true,
           "steps": 94,
           "total_reward": 6.95,
-          "prepare_seconds": 3.198291,
-          "mean_act_ms": 0.004879,
+          "prepare_seconds": 7.441382,
+          "mean_act_ms": 0.005595,
           "trajectory": [
             {
               "position": [
@@ -1100,7 +1100,7 @@
       "mean_reward": -18.8,
       "mean_steps": 100,
       "mean_steps_successful": null,
-      "mean_prepare_seconds": 4.435444,
+      "mean_prepare_seconds": 8.922663,
       "results": [
         {
           "map": "10_near_timeout",
@@ -1109,8 +1109,8 @@
           "success": false,
           "steps": 100,
           "total_reward": -18.8,
-          "prepare_seconds": 4.435444,
-          "mean_act_ms": 0.00604,
+          "prepare_seconds": 8.922663,
+          "mean_act_ms": 0.035794,
           "trajectory": [
             {
               "position": [
@@ -2235,7 +2235,7 @@
       "mean_reward": -29.15,
       "mean_steps": 100,
       "mean_steps_successful": null,
-      "mean_prepare_seconds": 4.959934,
+      "mean_prepare_seconds": 8.312836,
       "results": [
         {
           "map": "10_near_timeout",
@@ -2244,8 +2244,8 @@
           "success": false,
           "steps": 100,
           "total_reward": -29.15,
-          "prepare_seconds": 4.959934,
-          "mean_act_ms": 0.00333,
+          "prepare_seconds": 8.312836,
+          "mean_act_ms": 0.007825,
           "trajectory": [
             {
               "position": [

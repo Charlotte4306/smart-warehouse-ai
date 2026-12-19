@@ -2,7 +2,7 @@
 
 ## Cách hoạt động
 
-Agent dùng tabular Q-learning độc lập, không kết hợp A* hay thuật toán giải MDP. Toàn bộ code cần thiết nằm trong `team/agents/agent3.py`, chỉ dùng thư viện chuẩn Python. Có thể chuyển nguyên nội dung file sang `agent.py` khi nhóm chọn bản nộp này.
+Agent dùng tabular Q-learning độc lập, không kết hợp A* hay thuật toán giải MDP. Toàn bộ code cần thiết nằm trong `team/agents/agent3.py`, chỉ dùng thư viện chuẩn Python.
 
 - Trạng thái: `(row, column, carrying)`; mỗi ô đi được có hai trạng thái mang hàng.
 - Hành động: `UP`, `RIGHT`, `DOWN`, `LEFT`.
@@ -22,11 +22,11 @@ Agent không import engine, đọc seed đánh giá hay trạng thái bộ sinh 
 
 Agent xen kẽ 3.000 lượt bắt đầu từ trạng thái ban đầu với 3.000 lượt bắt đầu từ trạng thái ngẫu nhiên (Exploring Starts). Loại hai trạng thái không phù hợp là đứng tại P mà chưa nhận hàng và đứng tại G khi đã mang hàng. Cách này giúp robot học được quãng đường gần đích ngay cả khi khó đến đó từ S. Khi đánh giá, robot luôn xuất phát theo engine.
 
-Để tăng ảnh hưởng của việc giao hàng ở đường dài, agent tăng hệ số chiết khấu và cộng 100 điểm khi giao hàng trong huấn luyện. Reward báo cáo do engine tính và không bao gồm khoản này. Agent dùng epsilon-greedy: xác suất epsilon chọn hành động bất kỳ; còn lại chọn Q cao nhất, phá hòa ngẫu nhiên.
+Agent dùng hệ số chiết khấu 0.999 để giữ ảnh hưởng của reward ở xa. Khi giao thành công, giá trị mục tiêu bằng đúng reward của bước cuối. Agent dùng epsilon-greedy: xác suất epsilon chọn hành động bất kỳ; còn lại chọn Q cao nhất, phá hòa ngẫu nhiên.
 
 ```text
 Nếu giao hàng:
-    target = reward + 100
+    target = reward
 Ngược lại:
     target = reward + gamma * max(Q[next_state])
 
@@ -55,12 +55,12 @@ Mỗi mức trượt dùng seed môi trường 0–9 trên mỗi bản đồ, t�
 |---|---:|---:|---:|---:|---:|
 | Gốc | 0 | 30/30 | 12.550 | 14.00 | 14.00 |
 | Gốc | 0.2 | 30/30 | 11.317 | 18.33 | 18.33 |
-| Gốc | 0.4 | 30/30 | 7.503 | 30.30 | 30.30 |
+| Gốc | 0.4 | 30/30 | 7.837 | 29.63 | 29.63 |
 | Bổ sung | 0 | 100/100 | 10.160 | 46.60 | 46.60 |
-| Bổ sung | 0.2 | 79/100 | 1.478 | 58.86 | 47.92 |
-| Bổ sung | 0.4 | 62/100 | -7.818 | 70.38 | 52.23 |
+| Bổ sung | 0.2 | 79/100 | 1.623 | 59.01 | 48.11 |
+| Bổ sung | 0.4 | 60/100 | -8.210 | 71.39 | 52.32 |
 
-Ở slip 0.2, phiên bản mới giao thêm một lượt trên `09_extreme_maze` (seed 9, bước 97). Ở slip 0.4 trên bộ gốc, reward giảm từ 7.923 xuống 7.503 và số bước tăng từ 29.10 lên 30.30. Chính sách chưa xét số bước còn lại. Kết quả trên một bộ seed chưa cho thấy ưu thế trên mọi bản đồ.
+So với Q-learning gốc ở slip 0.2, phiên bản mới giao thêm một lượt trên `09_extreme_maze` (seed 9, bước 97). Ở slip 0.4 trên bộ gốc, reward giảm từ 7.923 xuống 7.837 và số bước tăng từ 29.10 lên 29.63. Trên bộ bổ sung ở slip 0.4, hai lượt ở `07_deep_detours` (seed 4 và 9) chuyển từ giao thành công sang hết hạn. Chính sách chưa xét số bước còn lại. Kết quả trên một bộ seed chưa cho thấy ưu thế trên mọi bản đồ.
 
 Xem [bảng so sánh](../results/agent3/comparison.csv), [mã gốc](../agents/agent3_original.py) và [thông số huấn luyện](../results/agent3/training_metadata.json). Trong `agent.py`, đặt `ALGORITHM = "QLEARNING"` để thử bản tích hợp. Mặc định vẫn là MDP.
 
@@ -69,5 +69,5 @@ Xem [bảng so sánh](../results/agent3/comparison.csv), [mã gốc](../agents/a
 ```sh
 python3 -m unittest team.tests.test_agent3 team.tests.test_pi_by_member2 -v
 python3 evaluate.py --agent team/agents/agent3.py --seeds 10 --slip 0.2
-python3 -m team.scripts.evaluate_custom --agent team/agents/agent3.py --slips 0 0.2 0.4 --seeds 10 --output results/recheck/agent3.json
+python3 -m team.scripts.evaluate_custom --agent team/agents/agent3.py --slips 0 0.2 0.4 --seeds 10 --output team/results/agent3/custom_slip_comparison.json
 ```

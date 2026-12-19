@@ -1,6 +1,6 @@
 {
   "agent": "team/agents/agent3.py",
-  "agent_sha256": "06ae1747c07a5c86f43b7f4924d76439141afb78fbfa0bdcc32baf0c7b7219c6",
+  "agent_sha256": "8c30a806fcfbe60d2ce3dd1da476e2d41d84afd1d34b4d08e9d4369bae04a618",
   "max_steps": 100,
   "seeds": [
     0,
@@ -138,7 +138,7 @@
       "mean_reward": 12.25,
       "mean_steps": 8,
       "mean_steps_successful": 8,
-      "mean_prepare_seconds": 0.903098,
+      "mean_prepare_seconds": 0.87475,
       "results": [
         {
           "map": "01_open_start",
@@ -147,8 +147,8 @@
           "success": true,
           "steps": 8,
           "total_reward": 12.25,
-          "prepare_seconds": 0.832289,
-          "mean_act_ms": 0.005898,
+          "prepare_seconds": 0.981555,
+          "mean_act_ms": 0.006535,
           "trajectory": [
             {
               "position": [
@@ -258,8 +258,8 @@
           "success": true,
           "steps": 8,
           "total_reward": 12.25,
-          "prepare_seconds": 0.915965,
-          "mean_act_ms": 0.010544,
+          "prepare_seconds": 1.00151,
+          "mean_act_ms": 0.007132,
           "trajectory": []
         },
         {
@@ -269,8 +269,8 @@
           "success": true,
           "steps": 8,
           "total_reward": 12.25,
-          "prepare_seconds": 0.88807,
-          "mean_act_ms": 0.011993,
+          "prepare_seconds": 0.984021,
+          "mean_act_ms": 0.004102,
           "trajectory": []
         },
         {
@@ -280,8 +280,8 @@
           "success": true,
           "steps": 8,
           "total_reward": 12.25,
-          "prepare_seconds": 0.953529,
-          "mean_act_ms": 0.006008,
+          "prepare_seconds": 0.963959,
+          "mean_act_ms": 0.008125,
           "trajectory": []
         },
         {
@@ -291,8 +291,8 @@
           "success": true,
           "steps": 8,
           "total_reward": 12.25,
-          "prepare_seconds": 0.94655,
-          "mean_act_ms": 0.011893,
+          "prepare_seconds": 0.97961,
+          "mean_act_ms": 0.007013,
           "trajectory": []
         },
         {
@@ -302,8 +302,8 @@
           "success": true,
           "steps": 8,
           "total_reward": 12.25,
-          "prepare_seconds": 0.949452,
-          "mean_act_ms": 0.010155,
+          "prepare_seconds": 0.759407,
+          "mean_act_ms": 0.007746,
           "trajectory": []
         },
         {
@@ -313,8 +313,8 @@
           "success": true,
           "steps": 8,
           "total_reward": 12.25,
-          "prepare_seconds": 0.911191,
-          "mean_act_ms": 0.006086,
+          "prepare_seconds": 0.789682,
+          "mean_act_ms": 0.007308,
           "trajectory": []
         },
         {
@@ -324,8 +324,8 @@
           "success": true,
           "steps": 8,
           "total_reward": 12.25,
-          "prepare_seconds": 0.932791,
-          "mean_act_ms": 0.010132,
+          "prepare_seconds": 0.749406,
+          "mean_act_ms": 0.006965,
           "trajectory": []
         },
         {
@@ -335,8 +335,8 @@
           "success": true,
           "steps": 8,
           "total_reward": 12.25,
-          "prepare_seconds": 0.855692,
-          "mean_act_ms": 0.005732,
+          "prepare_seconds": 0.767145,
+          "mean_act_ms": 0.007301,
           "trajectory": []
         },
         {
@@ -346,8 +346,8 @@
           "success": true,
           "steps": 8,
           "total_reward": 12.25,
-          "prepare_seconds": 0.845455,
-          "mean_act_ms": 0.006193,
+          "prepare_seconds": 0.771205,
+          "mean_act_ms": 0.007311,
           "trajectory": []
         }
       ]
@@ -360,7 +360,7 @@
       "mean_reward": 11.89,
       "mean_steps": 10.1,
       "mean_steps_successful": 10.1,
-      "mean_prepare_seconds": 0.621477,
+      "mean_prepare_seconds": 1.071821,
       "results": [
         {
           "map": "01_open_start",
@@ -369,8 +369,8 @@
           "success": true,
           "steps": 9,
           "total_reward": 11.65,
-          "prepare_seconds": 0.621915,
-          "mean_act_ms": 0.004117,
+          "prepare_seconds": 1.112223,
+          "mean_act_ms": 0.004379,
           "trajectory": [
             {
               "position": [
@@ -491,8 +491,8 @@
           "success": true,
           "steps": 9,
           "total_reward": 11.65,
-          "prepare_seconds": 0.633444,
-          "mean_act_ms": 0.010417,
+          "prepare_seconds": 1.098739,
+          "mean_act_ms": 0.007369,
           "trajectory": []
         },
         {
@@ -502,8 +502,8 @@
           "success": true,
           "steps": 12,
           "total_reward": 11.85,
-          "prepare_seconds": 0.618706,
-          "mean_act_ms": 0.005214,
+          "prepare_seconds": 1.102944,
+          "mean_act_ms": 0.005681,
           "trajectory": []
         },
         {
@@ -513,8 +513,8 @@
           "success": true,
           "steps": 10,
           "total_reward": 12.05,
-          "prepare_seconds": 0.639533,
-          "mean_act_ms": 0.002902,
+          "prepare_seconds": 1.113728,
+          "mean_act_ms": 0.005771,
           "trajectory": []
         },
         {
@@ -524,8 +524,8 @@
           "success": true,
           "steps": 12,
           "total_reward": 11.85,
-          "prepare_seconds": 0.62883,
-          "mean_act_ms": 0.002738,
+          "prepare_seconds": 1.105554,
+          "mean_act_ms": 0.007425,
           "trajectory": []
         },
         {
@@ -535,8 +535,8 @@
           "success": true,
           "steps": 14,
           "total_reward": 11.65,
-          "prepare_seconds": 0.660962,
-          "mean_act_ms": 0.003517,
+          "prepare_seconds": 1.05267,
+          "mean_act_ms": 0.005374,
           "trajectory": []
         },
         {
@@ -546,8 +546,8 @@
           "success": true,
           "steps": 9,
           "total_reward": 11.65,
-          "prepare_seconds": 0.587878,
-          "mean_act_ms": 0.003136,
+          "prepare_seconds": 1.035561,
+          "mean_act_ms": 0.007107,
           "trajectory": []
         },
         {
@@ -557,8 +557,8 @@
           "success": true,
           "steps": 8,
           "total_reward": 12.25,
-          "prepare_seconds": 0.628866,
-          "mean_act_ms": 0.0057,
+          "prepare_seconds": 1.012148,
+          "mean_act_ms": 0.006885,
           "trajectory": []
         },
         {
@@ -568,8 +568,8 @@
           "success": true,
           "steps": 10,
           "total_reward": 12.05,
-          "prepare_seconds": 0.613873,
-          "mean_act_ms": 0.00549,
+          "prepare_seconds": 1.060483,
+          "mean_act_ms": 0.006191,
           "trajectory": []
         },
         {
@@ -579,8 +579,8 @@
           "success": true,
           "steps": 8,
           "total_reward": 12.25,
-          "prepare_seconds": 0.58076,
-          "mean_act_ms": 0.003269,
+          "prepare_seconds": 1.024159,
+          "mean_act_ms": 0.004486,
           "trajectory": []
         }
       ]
@@ -590,20 +590,20 @@
       "slip_probability": 0.4,
       "episodes": 10,
       "success_rate": 1.0,
-      "mean_reward": 11.17,
-      "mean_steps": 14.8,
-      "mean_steps_successful": 14.8,
-      "mean_prepare_seconds": 1.422015,
+      "mean_reward": 11.19,
+      "mean_steps": 14.1,
+      "mean_steps_successful": 14.1,
+      "mean_prepare_seconds": 1.514834,
       "results": [
         {
           "map": "01_open_start",
           "seed": 0,
           "slip_probability": 0.4,
           "success": true,
-          "steps": 16,
-          "total_reward": 11.45,
-          "prepare_seconds": 1.36745,
-          "mean_act_ms": 0.006014,
+          "steps": 10,
+          "total_reward": 12.05,
+          "prepare_seconds": 1.53103,
+          "mean_act_ms": 0.004438,
           "trajectory": [
             {
               "position": [
@@ -684,35 +684,13 @@
             },
             {
               "position": [
-                1,
-                2
-              ],
-              "carrying": true,
-              "action": "RIGHT",
-              "reward": -0.25,
-              "total_reward": 1.6,
-              "success": false
-            },
-            {
-              "position": [
-                2,
-                2
-              ],
-              "carrying": true,
-              "action": "DOWN",
-              "reward": 0.05,
-              "total_reward": 1.65,
-              "success": false
-            },
-            {
-              "position": [
                 2,
                 3
               ],
               "carrying": true,
-              "action": "RIGHT",
+              "action": "DOWN",
               "reward": 0.05,
-              "total_reward": 1.7,
+              "total_reward": 1.9,
               "success": false
             },
             {
@@ -723,51 +701,7 @@
               "carrying": true,
               "action": "DOWN",
               "reward": 0.05,
-              "total_reward": 1.75,
-              "success": false
-            },
-            {
-              "position": [
-                3,
-                2
-              ],
-              "carrying": true,
-              "action": "DOWN",
-              "reward": -0.25,
-              "total_reward": 1.5,
-              "success": false
-            },
-            {
-              "position": [
-                3,
-                3
-              ],
-              "carrying": true,
-              "action": "RIGHT",
-              "reward": 0.05,
-              "total_reward": 1.55,
-              "success": false
-            },
-            {
-              "position": [
-                4,
-                3
-              ],
-              "carrying": true,
-              "action": "DOWN",
-              "reward": 0.05,
-              "total_reward": 1.6,
-              "success": false
-            },
-            {
-              "position": [
-                3,
-                3
-              ],
-              "carrying": true,
-              "action": "RIGHT",
-              "reward": -0.25,
-              "total_reward": 1.35,
+              "total_reward": 1.95,
               "success": false
             },
             {
@@ -776,9 +710,9 @@
                 4
               ],
               "carrying": true,
-              "action": "DOWN",
+              "action": "RIGHT",
               "reward": 0.05,
-              "total_reward": 1.4,
+              "total_reward": 2.0,
               "success": false
             },
             {
@@ -789,7 +723,7 @@
               "carrying": true,
               "action": "DOWN",
               "reward": 10.05,
-              "total_reward": 11.45,
+              "total_reward": 12.05,
               "success": true
             }
           ]
@@ -799,10 +733,10 @@
           "seed": 1,
           "slip_probability": 0.4,
           "success": true,
-          "steps": 14,
-          "total_reward": 11.65,
-          "prepare_seconds": 1.405333,
-          "mean_act_ms": 0.008905,
+          "steps": 10,
+          "total_reward": 12.05,
+          "prepare_seconds": 1.546249,
+          "mean_act_ms": 0.007981,
           "trajectory": []
         },
         {
@@ -812,8 +746,8 @@
           "success": true,
           "steps": 21,
           "total_reward": 10.45,
-          "prepare_seconds": 1.416768,
-          "mean_act_ms": 0.004449,
+          "prepare_seconds": 1.542992,
+          "mean_act_ms": 0.003489,
           "trajectory": []
         },
         {
@@ -822,9 +756,9 @@
           "slip_probability": 0.4,
           "success": true,
           "steps": 10,
-          "total_reward": 12.05,
-          "prepare_seconds": 1.416826,
-          "mean_act_ms": 0.008952,
+          "total_reward": 11.05,
+          "prepare_seconds": 1.552423,
+          "mean_act_ms": 0.006825,
           "trajectory": []
         },
         {
@@ -832,10 +766,10 @@
           "seed": 4,
           "slip_probability": 0.4,
           "success": true,
-          "steps": 12,
-          "total_reward": 11.85,
-          "prepare_seconds": 1.357116,
-          "mean_act_ms": 0.005233,
+          "steps": 11,
+          "total_reward": 11.45,
+          "prepare_seconds": 1.536857,
+          "mean_act_ms": 0.005629,
           "trajectory": []
         },
         {
@@ -843,10 +777,10 @@
           "seed": 5,
           "slip_probability": 0.4,
           "success": true,
-          "steps": 26,
-          "total_reward": 8.45,
-          "prepare_seconds": 1.404246,
-          "mean_act_ms": 0.005855,
+          "steps": 19,
+          "total_reward": 9.65,
+          "prepare_seconds": 1.449412,
+          "mean_act_ms": 0.007688,
           "trajectory": []
         },
         {
@@ -854,10 +788,10 @@
           "seed": 6,
           "slip_probability": 0.4,
           "success": true,
-          "steps": 14,
-          "total_reward": 10.65,
-          "prepare_seconds": 1.461024,
-          "mean_act_ms": 0.004652,
+          "steps": 18,
+          "total_reward": 10.25,
+          "prepare_seconds": 1.47958,
+          "mean_act_ms": 0.006864,
           "trajectory": []
         },
         {
@@ -867,8 +801,8 @@
           "success": true,
           "steps": 8,
           "total_reward": 12.25,
-          "prepare_seconds": 1.498713,
-          "mean_act_ms": 0.005869,
+          "prepare_seconds": 1.500602,
+          "mean_act_ms": 0.004582,
           "trajectory": []
         },
         {
@@ -876,10 +810,10 @@
           "seed": 8,
           "slip_probability": 0.4,
           "success": true,
-          "steps": 15,
-          "total_reward": 11.05,
-          "prepare_seconds": 1.44852,
-          "mean_act_ms": 0.004541,
+          "steps": 16,
+          "total_reward": 11.45,
+          "prepare_seconds": 1.501345,
+          "mean_act_ms": 0.00723,
           "trajectory": []
         },
         {
@@ -887,10 +821,10 @@
           "seed": 9,
           "slip_probability": 0.4,
           "success": true,
-          "steps": 12,
-          "total_reward": 11.85,
-          "prepare_seconds": 1.444156,
-          "mean_act_ms": 0.005169,
+          "steps": 18,
+          "total_reward": 11.25,
+          "prepare_seconds": 1.507846,
+          "mean_act_ms": 0.003673,
           "trajectory": []
         }
       ]
@@ -903,7 +837,7 @@
       "mean_reward": 12.35,
       "mean_steps": 10,
       "mean_steps_successful": 10,
-      "mean_prepare_seconds": 1.362651,
+      "mean_prepare_seconds": 1.071345,
       "results": [
         {
           "map": "02_sparse_shelves",
@@ -912,8 +846,8 @@
           "success": true,
           "steps": 10,
           "total_reward": 12.35,
-          "prepare_seconds": 1.093468,
-          "mean_act_ms": 0.005505,
+          "prepare_seconds": 1.032428,
+          "mean_act_ms": 0.004209,
           "trajectory": [
             {
               "position": [
@@ -1045,8 +979,8 @@
           "success": true,
           "steps": 10,
           "total_reward": 12.35,
-          "prepare_seconds": 1.140861,
-          "mean_act_ms": 0.009873,
+          "prepare_seconds": 1.074725,
+          "mean_act_ms": 0.007727,
           "trajectory": []
         },
         {
@@ -1056,8 +990,8 @@
           "success": true,
           "steps": 10,
           "total_reward": 12.35,
-          "prepare_seconds": 1.221268,
-          "mean_act_ms": 0.005655,
+          "prepare_seconds": 1.081007,
+          "mean_act_ms": 0.027292,
           "trajectory": []
         },
         {
@@ -1067,8 +1001,8 @@
           "success": true,
           "steps": 10,
           "total_reward": 12.35,
-          "prepare_seconds": 1.437073,
-          "mean_act_ms": 0.005461,
+          "prepare_seconds": 1.040131,
+          "mean_act_ms": 0.008479,
           "trajectory": []
         },
         {
@@ -1078,8 +1012,8 @@
           "success": true,
           "steps": 10,
           "total_reward": 12.35,
-          "prepare_seconds": 1.470281,
-          "mean_act_ms": 0.008544,
+          "prepare_seconds": 1.066908,
+          "mean_act_ms": 0.008429,
           "trajectory": []
         },
         {
@@ -1089,8 +1023,8 @@
           "success": true,
           "steps": 10,
           "total_reward": 12.35,
-          "prepare_seconds": 1.649982,
-          "mean_act_ms": 0.005833,
+          "prepare_seconds": 1.08988,
+          "mean_act_ms": 0.007415,
           "trajectory": []
         },
         {
@@ -1100,8 +1034,8 @@
           "success": true,
           "steps": 10,
           "total_reward": 12.35,
-          "prepare_seconds": 1.552062,
-          "mean_act_ms": 0.006089,
+          "prepare_seconds": 1.058434,
+          "mean_act_ms": 0.008475,
           "trajectory": []
         },
         {
@@ -1111,8 +1045,8 @@
           "success": true,
           "steps": 10,
           "total_reward": 12.35,
-          "prepare_seconds": 1.522518,
-          "mean_act_ms": 0.005564,
+          "prepare_seconds": 1.10886,
+          "mean_act_ms": 0.007152,
           "trajectory": []
         },
         {
@@ -1122,8 +1056,8 @@
           "success": true,
           "steps": 10,
           "total_reward": 12.35,
-          "prepare_seconds": 1.308069,
-          "mean_act_ms": 0.007036,
+          "prepare_seconds": 1.095302,
+          "mean_act_ms": 0.011312,
           "trajectory": []
         },
         {
@@ -1133,8 +1067,8 @@
           "success": true,
           "steps": 10,
           "total_reward": 12.35,
-          "prepare_seconds": 1.230924,
-          "mean_act_ms": 0.010125,
+          "prepare_seconds": 1.065775,
+          "mean_act_ms": 0.004097,
           "trajectory": []
         }
       ]
@@ -1144,10 +1078,10 @@
       "slip_probability": 0.2,
       "episodes": 10,
       "success_rate": 1.0,
-      "mean_reward": 11.51,
-      "mean_steps": 12.9,
-      "mean_steps_successful": 12.9,
-      "mean_prepare_seconds": 0.834286,
+      "mean_reward": 11.55,
+      "mean_steps": 13,
+      "mean_steps_successful": 13,
+      "mean_prepare_seconds": 1.38994,
       "results": [
         {
           "map": "02_sparse_shelves",
@@ -1156,8 +1090,8 @@
           "success": true,
           "steps": 13,
           "total_reward": 11.55,
-          "prepare_seconds": 0.839801,
-          "mean_act_ms": 0.003263,
+          "prepare_seconds": 1.311493,
+          "mean_act_ms": 0.007509,
           "trajectory": [
             {
               "position": [
@@ -1293,11 +1227,11 @@
             },
             {
               "position": [
-                4,
-                5
+                5,
+                4
               ],
               "carrying": true,
-              "action": "RIGHT",
+              "action": "DOWN",
               "reward": 0.05,
               "total_reward": 1.5,
               "success": false
@@ -1308,7 +1242,7 @@
                 5
               ],
               "carrying": true,
-              "action": "DOWN",
+              "action": "RIGHT",
               "reward": 10.05,
               "total_reward": 11.55,
               "success": true
@@ -1322,8 +1256,8 @@
           "success": true,
           "steps": 12,
           "total_reward": 11.15,
-          "prepare_seconds": 0.816534,
-          "mean_act_ms": 0.006895,
+          "prepare_seconds": 1.353661,
+          "mean_act_ms": 0.008509,
           "trajectory": []
         },
         {
@@ -1333,8 +1267,8 @@
           "success": true,
           "steps": 14,
           "total_reward": 10.95,
-          "prepare_seconds": 0.817216,
-          "mean_act_ms": 0.005406,
+          "prepare_seconds": 1.418896,
+          "mean_act_ms": 0.008903,
           "trajectory": []
         },
         {
@@ -1342,10 +1276,10 @@
           "seed": 3,
           "slip_probability": 0.2,
           "success": true,
-          "steps": 14,
-          "total_reward": 10.95,
-          "prepare_seconds": 0.785152,
-          "mean_act_ms": 0.002856,
+          "steps": 15,
+          "total_reward": 11.35,
+          "prepare_seconds": 1.371161,
+          "mean_act_ms": 0.00727,
           "trajectory": []
         },
         {
@@ -1355,8 +1289,8 @@
           "success": true,
           "steps": 14,
           "total_reward": 11.95,
-          "prepare_seconds": 0.821091,
-          "mean_act_ms": 0.005933,
+          "prepare_seconds": 1.355515,
+          "mean_act_ms": 0.011282,
           "trajectory": []
         },
         {
@@ -1366,8 +1300,8 @@
           "success": true,
           "steps": 16,
           "total_reward": 11.75,
-          "prepare_seconds": 0.844329,
-          "mean_act_ms": 0.00489,
+          "prepare_seconds": 1.384975,
+          "mean_act_ms": 0.007009,
           "trajectory": []
         },
         {
@@ -1377,8 +1311,8 @@
           "success": true,
           "steps": 11,
           "total_reward": 11.75,
-          "prepare_seconds": 0.833555,
-          "mean_act_ms": 0.00606,
+          "prepare_seconds": 1.407207,
+          "mean_act_ms": 0.007897,
           "trajectory": []
         },
         {
@@ -1388,8 +1322,8 @@
           "success": true,
           "steps": 10,
           "total_reward": 12.35,
-          "prepare_seconds": 0.857213,
-          "mean_act_ms": 0.007781,
+          "prepare_seconds": 1.439323,
+          "mean_act_ms": 0.008849,
           "trajectory": []
         },
         {
@@ -1399,8 +1333,8 @@
           "success": true,
           "steps": 13,
           "total_reward": 11.55,
-          "prepare_seconds": 0.855675,
-          "mean_act_ms": 0.005909,
+          "prepare_seconds": 1.453174,
+          "mean_act_ms": 0.008824,
           "trajectory": []
         },
         {
@@ -1410,8 +1344,8 @@
           "success": true,
           "steps": 12,
           "total_reward": 11.15,
-          "prepare_seconds": 0.872289,
-          "mean_act_ms": 0.003344,
+          "prepare_seconds": 1.403991,
+          "mean_act_ms": 0.004386,
           "trajectory": []
         }
       ]
@@ -1421,20 +1355,20 @@
       "slip_probability": 0.4,
       "episodes": 10,
       "success_rate": 1.0,
-      "mean_reward": 8.45,
-      "mean_steps": 22,
-      "mean_steps_successful": 22,
-      "mean_prepare_seconds": 1.996717,
+      "mean_reward": 8.27,
+      "mean_steps": 23.8,
+      "mean_steps_successful": 23.8,
+      "mean_prepare_seconds": 2.376246,
       "results": [
         {
           "map": "02_sparse_shelves",
           "seed": 0,
           "slip_probability": 0.4,
           "success": true,
-          "steps": 25,
-          "total_reward": 7.35,
-          "prepare_seconds": 2.05749,
-          "mean_act_ms": 0.004377,
+          "steps": 35,
+          "total_reward": 4.35,
+          "prepare_seconds": 2.531718,
+          "mean_act_ms": 0.007401,
           "trajectory": [
             {
               "position": [
@@ -1460,13 +1394,24 @@
             },
             {
               "position": [
+                1,
+                0
+              ],
+              "carrying": false,
+              "action": "DOWN",
+              "reward": -0.6,
+              "total_reward": -0.85,
+              "success": false
+            },
+            {
+              "position": [
                 2,
                 0
               ],
               "carrying": false,
-              "action": "LEFT",
+              "action": "DOWN",
               "reward": -0.25,
-              "total_reward": -0.5,
+              "total_reward": -1.1,
               "success": false
             },
             {
@@ -1477,7 +1422,7 @@
               "carrying": false,
               "action": "RIGHT",
               "reward": 0.05,
-              "total_reward": -0.45,
+              "total_reward": -1.05,
               "success": false
             },
             {
@@ -1488,7 +1433,7 @@
               "carrying": false,
               "action": "RIGHT",
               "reward": 0.05,
-              "total_reward": -0.4,
+              "total_reward": -1.0,
               "success": false
             },
             {
@@ -1499,7 +1444,7 @@
               "carrying": false,
               "action": "RIGHT",
               "reward": 0.05,
-              "total_reward": -0.35,
+              "total_reward": -0.95,
               "success": false
             },
             {
@@ -1508,9 +1453,9 @@
                 3
               ],
               "carrying": false,
-              "action": "UP",
+              "action": "RIGHT",
               "reward": 0.05,
-              "total_reward": -0.3,
+              "total_reward": -0.9,
               "success": false
             },
             {
@@ -1519,9 +1464,9 @@
                 3
               ],
               "carrying": false,
-              "action": "RIGHT",
+              "action": "UP",
               "reward": 0.05,
-              "total_reward": -0.25,
+              "total_reward": -0.85,
               "success": false
             },
             {
@@ -1532,7 +1477,7 @@
               "carrying": false,
               "action": "RIGHT",
               "reward": 0.05,
-              "total_reward": -0.2,
+              "total_reward": -0.8,
               "success": false
             },
             {
@@ -1543,7 +1488,40 @@
               "carrying": true,
               "action": "RIGHT",
               "reward": 1.9,
-              "total_reward": 1.7,
+              "total_reward": 1.1,
+              "success": false
+            },
+            {
+              "position": [
+                0,
+                4
+              ],
+              "carrying": true,
+              "action": "DOWN",
+              "reward": -0.25,
+              "total_reward": 0.85,
+              "success": false
+            },
+            {
+              "position": [
+                1,
+                4
+              ],
+              "carrying": true,
+              "action": "DOWN",
+              "reward": 0.05,
+              "total_reward": 0.9,
+              "success": false
+            },
+            {
+              "position": [
+                1,
+                5
+              ],
+              "carrying": true,
+              "action": "RIGHT",
+              "reward": 0.05,
+              "total_reward": 0.95,
               "success": false
             },
             {
@@ -1553,19 +1531,30 @@
               ],
               "carrying": true,
               "action": "DOWN",
-              "reward": 0.05,
-              "total_reward": 1.75,
+              "reward": -0.6,
+              "total_reward": 0.35,
               "success": false
             },
             {
               "position": [
                 1,
-                4
+                5
               ],
               "carrying": true,
               "action": "DOWN",
-              "reward": -0.25,
-              "total_reward": 1.5,
+              "reward": -0.6,
+              "total_reward": -0.25,
+              "success": false
+            },
+            {
+              "position": [
+                2,
+                5
+              ],
+              "carrying": true,
+              "action": "DOWN",
+              "reward": 0.05,
+              "total_reward": -0.2,
               "success": false
             },
             {
@@ -1575,8 +1564,41 @@
               ],
               "carrying": true,
               "action": "DOWN",
-              "reward": 0.05,
-              "total_reward": 1.55,
+              "reward": -0.25,
+              "total_reward": -0.45,
+              "success": false
+            },
+            {
+              "position": [
+                2,
+                4
+              ],
+              "carrying": true,
+              "action": "RIGHT",
+              "reward": -0.6,
+              "total_reward": -1.05,
+              "success": false
+            },
+            {
+              "position": [
+                2,
+                4
+              ],
+              "carrying": true,
+              "action": "RIGHT",
+              "reward": -0.6,
+              "total_reward": -1.65,
+              "success": false
+            },
+            {
+              "position": [
+                2,
+                4
+              ],
+              "carrying": true,
+              "action": "RIGHT",
+              "reward": -0.6,
+              "total_reward": -2.25,
               "success": false
             },
             {
@@ -1587,7 +1609,7 @@
               "carrying": true,
               "action": "RIGHT",
               "reward": 0.05,
-              "total_reward": 1.6,
+              "total_reward": -2.2,
               "success": false
             },
             {
@@ -1598,7 +1620,40 @@
               "carrying": true,
               "action": "DOWN",
               "reward": -0.6,
-              "total_reward": 1.0,
+              "total_reward": -2.8,
+              "success": false
+            },
+            {
+              "position": [
+                2,
+                4
+              ],
+              "carrying": true,
+              "action": "DOWN",
+              "reward": -0.25,
+              "total_reward": -3.05,
+              "success": false
+            },
+            {
+              "position": [
+                1,
+                4
+              ],
+              "carrying": true,
+              "action": "RIGHT",
+              "reward": -0.25,
+              "total_reward": -3.3,
+              "success": false
+            },
+            {
+              "position": [
+                1,
+                5
+              ],
+              "carrying": true,
+              "action": "RIGHT",
+              "reward": 0.05,
+              "total_reward": -3.25,
               "success": false
             },
             {
@@ -1608,8 +1663,8 @@
               ],
               "carrying": true,
               "action": "DOWN",
-              "reward": -0.6,
-              "total_reward": 0.4,
+              "reward": 0.05,
+              "total_reward": -3.2,
               "success": false
             },
             {
@@ -1620,7 +1675,7 @@
               "carrying": true,
               "action": "DOWN",
               "reward": 0.05,
-              "total_reward": 0.45,
+              "total_reward": -3.15,
               "success": false
             },
             {
@@ -1631,7 +1686,7 @@
               "carrying": true,
               "action": "DOWN",
               "reward": -0.6,
-              "total_reward": -0.15,
+              "total_reward": -3.75,
               "success": false
             },
             {
@@ -1642,7 +1697,7 @@
               "carrying": true,
               "action": "DOWN",
               "reward": -0.6,
-              "total_reward": -0.75,
+              "total_reward": -4.35,
               "success": false
             },
             {
@@ -1653,18 +1708,7 @@
               "carrying": true,
               "action": "DOWN",
               "reward": -0.6,
-              "total_reward": -1.35,
-              "success": false
-            },
-            {
-              "position": [
-                3,
-                5
-              ],
-              "carrying": true,
-              "action": "DOWN",
-              "reward": -0.6,
-              "total_reward": -1.95,
+              "total_reward": -4.95,
               "success": false
             },
             {
@@ -1675,18 +1719,7 @@
               "carrying": true,
               "action": "DOWN",
               "reward": 0.05,
-              "total_reward": -1.9,
-              "success": false
-            },
-            {
-              "position": [
-                4,
-                5
-              ],
-              "carrying": true,
-              "action": "DOWN",
-              "reward": -0.6,
-              "total_reward": -2.5,
+              "total_reward": -4.9,
               "success": false
             },
             {
@@ -1697,18 +1730,29 @@
               "carrying": true,
               "action": "DOWN",
               "reward": -0.25,
-              "total_reward": -2.75,
+              "total_reward": -5.15,
               "success": false
             },
             {
               "position": [
-                4,
-                5
+                5,
+                4
               ],
               "carrying": true,
               "action": "DOWN",
               "reward": 0.05,
-              "total_reward": -2.7,
+              "total_reward": -5.1,
+              "success": false
+            },
+            {
+              "position": [
+                5,
+                4
+              ],
+              "carrying": true,
+              "action": "RIGHT",
+              "reward": -0.6,
+              "total_reward": -5.7,
               "success": false
             },
             {
@@ -1717,9 +1761,9 @@
                 5
               ],
               "carrying": true,
-              "action": "DOWN",
+              "action": "RIGHT",
               "reward": 10.05,
-              "total_reward": 7.35,
+              "total_reward": 4.35,
               "success": true
             }
           ]
@@ -1729,10 +1773,10 @@
           "seed": 1,
           "slip_probability": 0.4,
           "success": true,
-          "steps": 21,
-          "total_reward": 7.75,
-          "prepare_seconds": 2.005994,
-          "mean_act_ms": 0.008516,
+          "steps": 22,
+          "total_reward": 8.15,
+          "prepare_seconds": 2.554321,
+          "mean_act_ms": 0.00944,
           "trajectory": []
         },
         {
@@ -1740,10 +1784,10 @@
           "seed": 2,
           "slip_probability": 0.4,
           "success": true,
-          "steps": 21,
-          "total_reward": 7.75,
-          "prepare_seconds": 2.023967,
-          "mean_act_ms": 0.009174,
+          "steps": 23,
+          "total_reward": 8.55,
+          "prepare_seconds": 2.652397,
+          "mean_act_ms": 0.008045,
           "trajectory": []
         },
         {
@@ -1751,10 +1795,10 @@
           "seed": 3,
           "slip_probability": 0.4,
           "success": true,
-          "steps": 22,
-          "total_reward": 7.15,
-          "prepare_seconds": 2.030362,
-          "mean_act_ms": 0.007365,
+          "steps": 25,
+          "total_reward": 7.35,
+          "prepare_seconds": 2.652578,
+          "mean_act_ms": 0.014699,
           "trajectory": []
         },
         {
@@ -1762,10 +1806,10 @@
           "seed": 4,
           "slip_probability": 0.4,
           "success": true,
-          "steps": 30,
-          "total_reward": 10.35,
-          "prepare_seconds": 2.083182,
-          "mean_act_ms": 0.004962,
+          "steps": 14,
+          "total_reward": 11.95,
+          "prepare_seconds": 2.634094,
+          "mean_act_ms": 0.004871,
           "trajectory": []
         },
         {
@@ -1773,10 +1817,10 @@
           "seed": 5,
           "slip_probability": 0.4,
           "success": true,
-          "steps": 24,
-          "total_reward": 6.95,
-          "prepare_seconds": 1.974546,
-          "mean_act_ms": 0.006332,
+          "steps": 43,
+          "total_reward": 3.55,
+          "prepare_seconds": 2.176712,
+          "mean_act_ms": 0.00357,
           "trajectory": []
         },
         {
@@ -1785,9 +1829,9 @@
           "slip_probability": 0.4,
           "success": true,
           "steps": 32,
-          "total_reward": 5.15,
-          "prepare_seconds": 1.973687,
-          "mean_act_ms": 0.008011,
+          "total_reward": 7.15,
+          "prepare_seconds": 2.16059,
+          "mean_act_ms": 0.006966,
           "trajectory": []
         },
         {
@@ -1797,8 +1841,8 @@
           "success": true,
           "steps": 11,
           "total_reward": 11.75,
-          "prepare_seconds": 1.916857,
-          "mean_act_ms": 0.005108,
+          "prepare_seconds": 2.11482,
+          "mean_act_ms": 0.008836,
           "trajectory": []
         },
         {
@@ -1806,10 +1850,10 @@
           "seed": 8,
           "slip_probability": 0.4,
           "success": true,
-          "steps": 18,
-          "total_reward": 10.55,
-          "prepare_seconds": 1.945884,
-          "mean_act_ms": 0.00981,
+          "steps": 16,
+          "total_reward": 9.75,
+          "prepare_seconds": 2.175163,
+          "mean_act_ms": 0.004324,
           "trajectory": []
         },
         {
@@ -1817,10 +1861,10 @@
           "seed": 9,
           "slip_probability": 0.4,
           "success": true,
-          "steps": 16,
-          "total_reward": 9.75,
-          "prepare_seconds": 1.955206,
-          "mean_act_ms": 0.006673,
+          "steps": 17,
+          "total_reward": 10.15,
+          "prepare_seconds": 2.110062,
+          "mean_act_ms": 0.007679,
           "trajectory": []
         }
       ]
@@ -1833,7 +1877,7 @@
       "mean_reward": 12.3,
       "mean_steps": 27,
       "mean_steps_successful": 27,
-      "mean_prepare_seconds": 2.300019,
+      "mean_prepare_seconds": 3.236264,
       "results": [
         {
           "map": "03_offset_aisles",
@@ -1842,8 +1886,8 @@
           "success": true,
           "steps": 27,
           "total_reward": 12.3,
-          "prepare_seconds": 2.337422,
-          "mean_act_ms": 0.004461,
+          "prepare_seconds": 2.314817,
+          "mean_act_ms": 0.007241,
           "trajectory": [
             {
               "position": [
@@ -1957,19 +2001,19 @@
             },
             {
               "position": [
-                0,
-                4
+                1,
+                5
               ],
               "carrying": false,
-              "action": "UP",
+              "action": "RIGHT",
               "reward": 0.05,
               "total_reward": -0.4,
               "success": false
             },
             {
               "position": [
-                0,
-                5
+                1,
+                6
               ],
               "carrying": false,
               "action": "RIGHT",
@@ -1979,8 +2023,8 @@
             },
             {
               "position": [
-                0,
-                6
+                1,
+                7
               ],
               "carrying": false,
               "action": "RIGHT",
@@ -1994,26 +2038,26 @@
                 7
               ],
               "carrying": true,
-              "action": "RIGHT",
+              "action": "UP",
               "reward": 1.9,
               "total_reward": 1.6,
               "success": false
             },
             {
               "position": [
-                1,
-                7
+                0,
+                6
               ],
               "carrying": true,
-              "action": "DOWN",
+              "action": "LEFT",
               "reward": 0.05,
               "total_reward": 1.65,
               "success": false
             },
             {
               "position": [
-                1,
-                6
+                0,
+                5
               ],
               "carrying": true,
               "action": "LEFT",
@@ -2023,8 +2067,8 @@
             },
             {
               "position": [
-                1,
-                5
+                0,
+                4
               ],
               "carrying": true,
               "action": "LEFT",
@@ -2038,7 +2082,7 @@
                 4
               ],
               "carrying": true,
-              "action": "LEFT",
+              "action": "DOWN",
               "reward": 0.05,
               "total_reward": 1.8,
               "success": false
@@ -2162,8 +2206,8 @@
           "success": true,
           "steps": 27,
           "total_reward": 12.3,
-          "prepare_seconds": 2.285644,
-          "mean_act_ms": 0.004662,
+          "prepare_seconds": 2.3678,
+          "mean_act_ms": 0.008055,
           "trajectory": []
         },
         {
@@ -2173,8 +2217,8 @@
           "success": true,
           "steps": 27,
           "total_reward": 12.3,
-          "prepare_seconds": 2.291328,
-          "mean_act_ms": 0.004676,
+          "prepare_seconds": 2.601949,
+          "mean_act_ms": 0.007697,
           "trajectory": []
         },
         {
@@ -2184,8 +2228,8 @@
           "success": true,
           "steps": 27,
           "total_reward": 12.3,
-          "prepare_seconds": 2.333948,
-          "mean_act_ms": 0.008436,
+          "prepare_seconds": 2.576835,
+          "mean_act_ms": 0.007707,
           "trajectory": []
         },
         {
@@ -2195,8 +2239,8 @@
           "success": true,
           "steps": 27,
           "total_reward": 12.3,
-          "prepare_seconds": 2.296599,
-          "mean_act_ms": 0.00853,
+          "prepare_seconds": 2.607915,
+          "mean_act_ms": 0.007605,
           "trajectory": []
         },
         {
@@ -2206,8 +2250,8 @@
           "success": true,
           "steps": 27,
           "total_reward": 12.3,
-          "prepare_seconds": 2.198385,
-          "mean_act_ms": 0.013724,
+          "prepare_seconds": 4.022751,
+          "mean_act_ms": 0.007439,
           "trajectory": []
         },
         {
@@ -2217,8 +2261,8 @@
           "success": true,
           "steps": 27,
           "total_reward": 12.3,
-          "prepare_seconds": 2.313201,
-          "mean_act_ms": 0.004759,
+          "prepare_seconds": 4.087313,
+          "mean_act_ms": 0.008676,
           "trajectory": []
         },
         {
@@ -2228,8 +2272,8 @@
           "success": true,
           "steps": 27,
           "total_reward": 12.3,
-          "prepare_seconds": 2.283766,
-          "mean_act_ms": 0.004696,
+          "prepare_seconds": 3.93365,
+          "mean_act_ms": 0.008319,
           "trajectory": []
         },
         {
@@ -2239,8 +2283,8 @@
           "success": true,
           "steps": 27,
           "total_reward": 12.3,
-          "prepare_seconds": 2.376712,
-          "mean_act_ms": 0.009859,
+          "prepare_seconds": 3.931876,
+          "mean_act_ms": 0.008265,
           "trajectory": []
         },
         {
@@ -2250,8 +2294,8 @@
           "success": true,
           "steps": 27,
           "total_reward": 12.3,
-          "prepare_seconds": 2.283187,
-          "mean_act_ms": 0.00929,
+          "prepare_seconds": 3.917729,
+          "mean_act_ms": 0.011669,
           "trajectory": []
         }
       ]
@@ -2261,20 +2305,20 @@
       "slip_probability": 0.2,
       "episodes": 10,
       "success_rate": 1.0,
-      "mean_reward": 9.72,
-      "mean_steps": 34.3,
-      "mean_steps_successful": 34.3,
-      "mean_prepare_seconds": 1.74682,
+      "mean_reward": 10.06,
+      "mean_steps": 34.4,
+      "mean_steps_successful": 34.4,
+      "mean_prepare_seconds": 3.586327,
       "results": [
         {
           "map": "03_offset_aisles",
           "seed": 0,
           "slip_probability": 0.2,
           "success": true,
-          "steps": 36,
-          "total_reward": 9.9,
-          "prepare_seconds": 1.623869,
-          "mean_act_ms": 0.002835,
+          "steps": 35,
+          "total_reward": 9.5,
+          "prepare_seconds": 3.267175,
+          "mean_act_ms": 0.003897,
           "trajectory": [
             {
               "position": [
@@ -2366,11 +2410,11 @@
             },
             {
               "position": [
-                3,
-                5
+                2,
+                4
               ],
               "carrying": false,
-              "action": "RIGHT",
+              "action": "UP",
               "reward": 0.05,
               "total_reward": -0.5,
               "success": false
@@ -2381,7 +2425,7 @@
                 5
               ],
               "carrying": false,
-              "action": "UP",
+              "action": "RIGHT",
               "reward": 0.05,
               "total_reward": -0.45,
               "success": false
@@ -2399,13 +2443,35 @@
             },
             {
               "position": [
+                3,
+                6
+              ],
+              "carrying": false,
+              "action": "RIGHT",
+              "reward": -0.25,
+              "total_reward": -0.65,
+              "success": false
+            },
+            {
+              "position": [
                 2,
-                7
+                6
               ],
               "carrying": false,
               "action": "UP",
               "reward": 0.05,
-              "total_reward": -0.35,
+              "total_reward": -0.6,
+              "success": false
+            },
+            {
+              "position": [
+                2,
+                7
+              ],
+              "carrying": false,
+              "action": "RIGHT",
+              "reward": 0.05,
+              "total_reward": -0.55,
               "success": false
             },
             {
@@ -2416,7 +2482,7 @@
               "carrying": false,
               "action": "UP",
               "reward": 0.05,
-              "total_reward": -0.3,
+              "total_reward": -0.5,
               "success": false
             },
             {
@@ -2427,51 +2493,62 @@
               "carrying": true,
               "action": "UP",
               "reward": 1.9,
-              "total_reward": 1.6,
+              "total_reward": 1.4,
               "success": false
             },
             {
               "position": [
-                1,
-                7
-              ],
-              "carrying": true,
-              "action": "DOWN",
-              "reward": 0.05,
-              "total_reward": 1.65,
-              "success": false
-            },
-            {
-              "position": [
-                1,
+                0,
                 6
               ],
               "carrying": true,
               "action": "LEFT",
               "reward": 0.05,
-              "total_reward": 1.7,
+              "total_reward": 1.45,
               "success": false
             },
             {
               "position": [
-                2,
-                6
-              ],
-              "carrying": true,
-              "action": "DOWN",
-              "reward": 0.05,
-              "total_reward": 1.75,
-              "success": false
-            },
-            {
-              "position": [
-                2,
+                0,
                 5
               ],
               "carrying": true,
               "action": "DOWN",
               "reward": 0.05,
-              "total_reward": 1.8,
+              "total_reward": 1.5,
+              "success": false
+            },
+            {
+              "position": [
+                0,
+                4
+              ],
+              "carrying": true,
+              "action": "DOWN",
+              "reward": 0.05,
+              "total_reward": 1.55,
+              "success": false
+            },
+            {
+              "position": [
+                0,
+                4
+              ],
+              "carrying": true,
+              "action": "RIGHT",
+              "reward": -0.6,
+              "total_reward": 0.95,
+              "success": false
+            },
+            {
+              "position": [
+                1,
+                4
+              ],
+              "carrying": true,
+              "action": "RIGHT",
+              "reward": 0.05,
+              "total_reward": 1.0,
               "success": false
             },
             {
@@ -2482,29 +2559,7 @@
               "carrying": true,
               "action": "DOWN",
               "reward": 0.05,
-              "total_reward": 1.85,
-              "success": false
-            },
-            {
-              "position": [
-                2,
-                5
-              ],
-              "carrying": true,
-              "action": "DOWN",
-              "reward": -0.25,
-              "total_reward": 1.6,
-              "success": false
-            },
-            {
-              "position": [
-                2,
-                4
-              ],
-              "carrying": true,
-              "action": "DOWN",
-              "reward": 0.05,
-              "total_reward": 1.65,
+              "total_reward": 1.05,
               "success": false
             },
             {
@@ -2515,29 +2570,29 @@
               "carrying": true,
               "action": "DOWN",
               "reward": 0.05,
-              "total_reward": 1.7,
+              "total_reward": 1.1,
               "success": false
             },
             {
               "position": [
                 3,
-                3
-              ],
-              "carrying": true,
-              "action": "LEFT",
-              "reward": 0.05,
-              "total_reward": 1.75,
-              "success": false
-            },
-            {
-              "position": [
-                3,
-                3
+                4
               ],
               "carrying": true,
               "action": "LEFT",
               "reward": -0.6,
-              "total_reward": 1.15,
+              "total_reward": 0.5,
+              "success": false
+            },
+            {
+              "position": [
+                3,
+                3
+              ],
+              "carrying": true,
+              "action": "LEFT",
+              "reward": 0.05,
+              "total_reward": 0.55,
               "success": false
             },
             {
@@ -2548,7 +2603,7 @@
               "carrying": true,
               "action": "LEFT",
               "reward": 0.05,
-              "total_reward": 1.2,
+              "total_reward": 0.6,
               "success": false
             },
             {
@@ -2559,7 +2614,7 @@
               "carrying": true,
               "action": "LEFT",
               "reward": 0.05,
-              "total_reward": 1.25,
+              "total_reward": 0.65,
               "success": false
             },
             {
@@ -2570,7 +2625,7 @@
               "carrying": true,
               "action": "LEFT",
               "reward": 0.05,
-              "total_reward": 1.3,
+              "total_reward": 0.7,
               "success": false
             },
             {
@@ -2581,7 +2636,29 @@
               "carrying": true,
               "action": "DOWN",
               "reward": 0.05,
-              "total_reward": 1.35,
+              "total_reward": 0.75,
+              "success": false
+            },
+            {
+              "position": [
+                4,
+                0
+              ],
+              "carrying": true,
+              "action": "DOWN",
+              "reward": -0.6,
+              "total_reward": 0.15,
+              "success": false
+            },
+            {
+              "position": [
+                4,
+                0
+              ],
+              "carrying": true,
+              "action": "DOWN",
+              "reward": -0.6,
+              "total_reward": -0.45,
               "success": false
             },
             {
@@ -2592,40 +2669,18 @@
               "carrying": true,
               "action": "DOWN",
               "reward": 0.05,
-              "total_reward": 1.4,
+              "total_reward": -0.4,
               "success": false
             },
             {
               "position": [
                 5,
-                0
+                1
               ],
               "carrying": true,
               "action": "DOWN",
-              "reward": -0.6,
-              "total_reward": 0.8,
-              "success": false
-            },
-            {
-              "position": [
-                5,
-                0
-              ],
-              "carrying": true,
-              "action": "DOWN",
-              "reward": -0.6,
-              "total_reward": 0.2,
-              "success": false
-            },
-            {
-              "position": [
-                6,
-                0
-              ],
-              "carrying": true,
-              "action": "DOWN",
-              "reward": 0.05,
-              "total_reward": 0.25,
+              "reward": -0.25,
+              "total_reward": -0.65,
               "success": false
             },
             {
@@ -2635,41 +2690,19 @@
               ],
               "carrying": true,
               "action": "DOWN",
-              "reward": -0.25,
-              "total_reward": 0.0,
-              "success": false
-            },
-            {
-              "position": [
-                6,
-                0
-              ],
-              "carrying": true,
-              "action": "LEFT",
               "reward": 0.05,
-              "total_reward": 0.05,
+              "total_reward": -0.6,
               "success": false
             },
             {
               "position": [
-                6,
+                7,
                 1
               ],
               "carrying": true,
-              "action": "DOWN",
-              "reward": -0.25,
-              "total_reward": -0.2,
-              "success": false
-            },
-            {
-              "position": [
-                6,
-                0
-              ],
-              "carrying": true,
               "action": "LEFT",
               "reward": 0.05,
-              "total_reward": -0.15,
+              "total_reward": -0.55,
               "success": false
             },
             {
@@ -2678,9 +2711,9 @@
                 0
               ],
               "carrying": true,
-              "action": "DOWN",
+              "action": "LEFT",
               "reward": 10.05,
-              "total_reward": 9.9,
+              "total_reward": 9.5,
               "success": true
             }
           ]
@@ -2690,10 +2723,10 @@
           "seed": 1,
           "slip_probability": 0.2,
           "success": true,
-          "steps": 30,
-          "total_reward": 11.5,
-          "prepare_seconds": 1.63475,
-          "mean_act_ms": 0.005048,
+          "steps": 33,
+          "total_reward": 11.7,
+          "prepare_seconds": 3.238073,
+          "mean_act_ms": 0.008195,
           "trajectory": []
         },
         {
@@ -2701,10 +2734,10 @@
           "seed": 2,
           "slip_probability": 0.2,
           "success": true,
-          "steps": 35,
-          "total_reward": 9.5,
-          "prepare_seconds": 1.677952,
-          "mean_act_ms": 0.002953,
+          "steps": 32,
+          "total_reward": 9.3,
+          "prepare_seconds": 3.323245,
+          "mean_act_ms": 0.010267,
           "trajectory": []
         },
         {
@@ -2714,8 +2747,8 @@
           "success": true,
           "steps": 39,
           "total_reward": 9.1,
-          "prepare_seconds": 1.637463,
-          "mean_act_ms": 0.002871,
+          "prepare_seconds": 3.359138,
+          "mean_act_ms": 0.006693,
           "trajectory": []
         },
         {
@@ -2723,10 +2756,10 @@
           "seed": 4,
           "slip_probability": 0.2,
           "success": true,
-          "steps": 38,
-          "total_reward": 6.7,
-          "prepare_seconds": 1.623033,
-          "mean_act_ms": 0.002741,
+          "steps": 36,
+          "total_reward": 8.9,
+          "prepare_seconds": 3.317277,
+          "mean_act_ms": 0.00811,
           "trajectory": []
         },
         {
@@ -2734,10 +2767,10 @@
           "seed": 5,
           "slip_probability": 0.2,
           "success": true,
-          "steps": 36,
-          "total_reward": 8.9,
-          "prepare_seconds": 1.83373,
-          "mean_act_ms": 0.002946,
+          "steps": 35,
+          "total_reward": 9.5,
+          "prepare_seconds": 3.689159,
+          "mean_act_ms": 0.008113,
           "trajectory": []
         },
         {
@@ -2745,10 +2778,10 @@
           "seed": 6,
           "slip_probability": 0.2,
           "success": true,
-          "steps": 32,
+          "steps": 42,
           "total_reward": 9.3,
-          "prepare_seconds": 1.847268,
-          "mean_act_ms": 0.0031,
+          "prepare_seconds": 3.802861,
+          "mean_act_ms": 0.007948,
           "trajectory": []
         },
         {
@@ -2756,10 +2789,10 @@
           "seed": 7,
           "slip_probability": 0.2,
           "success": true,
-          "steps": 33,
-          "total_reward": 10.7,
-          "prepare_seconds": 1.878347,
-          "mean_act_ms": 0.003082,
+          "steps": 31,
+          "total_reward": 10.9,
+          "prepare_seconds": 3.997848,
+          "mean_act_ms": 0.008799,
           "trajectory": []
         },
         {
@@ -2767,10 +2800,10 @@
           "seed": 8,
           "slip_probability": 0.2,
           "success": true,
-          "steps": 34,
-          "total_reward": 10.1,
-          "prepare_seconds": 1.872526,
-          "mean_act_ms": 0.002951,
+          "steps": 31,
+          "total_reward": 10.9,
+          "prepare_seconds": 3.926108,
+          "mean_act_ms": 0.007973,
           "trajectory": []
         },
         {
@@ -2780,8 +2813,8 @@
           "success": true,
           "steps": 30,
           "total_reward": 11.5,
-          "prepare_seconds": 1.839265,
-          "mean_act_ms": 0.005862,
+          "prepare_seconds": 3.942388,
+          "mean_act_ms": 0.008138,
           "trajectory": []
         }
       ]
@@ -2791,20 +2824,20 @@
       "slip_probability": 0.4,
       "episodes": 10,
       "success_rate": 1.0,
-      "mean_reward": 6.34,
-      "mean_steps": 49.6,
-      "mean_steps_successful": 49.6,
-      "mean_prepare_seconds": 3.659538,
+      "mean_reward": 5.94,
+      "mean_steps": 54.1,
+      "mean_steps_successful": 54.1,
+      "mean_prepare_seconds": 6.159747,
       "results": [
         {
           "map": "03_offset_aisles",
           "seed": 0,
           "slip_probability": 0.4,
           "success": true,
-          "steps": 52,
-          "total_reward": 4.3,
-          "prepare_seconds": 3.630685,
-          "mean_act_ms": 0.007304,
+          "steps": 48,
+          "total_reward": 6.7,
+          "prepare_seconds": 5.070313,
+          "mean_act_ms": 0.007355,
           "trajectory": [
             {
               "position": [
@@ -2819,87 +2852,307 @@
             },
             {
               "position": [
-                1,
+                0,
                 0
               ],
               "carrying": false,
-              "action": "RIGHT",
-              "reward": -0.25,
-              "total_reward": -0.25,
+              "action": "DOWN",
+              "reward": -0.6,
+              "total_reward": -0.6,
               "success": false
             },
             {
               "position": [
                 0,
-                0
+                1
+              ],
+              "carrying": false,
+              "action": "DOWN",
+              "reward": 0.05,
+              "total_reward": -0.55,
+              "success": false
+            },
+            {
+              "position": [
+                1,
+                1
+              ],
+              "carrying": false,
+              "action": "DOWN",
+              "reward": -0.25,
+              "total_reward": -0.8,
+              "success": false
+            },
+            {
+              "position": [
+                2,
+                1
+              ],
+              "carrying": false,
+              "action": "DOWN",
+              "reward": -0.25,
+              "total_reward": -1.05,
+              "success": false
+            },
+            {
+              "position": [
+                3,
+                1
+              ],
+              "carrying": false,
+              "action": "DOWN",
+              "reward": -0.25,
+              "total_reward": -1.3,
+              "success": false
+            },
+            {
+              "position": [
+                3,
+                2
               ],
               "carrying": false,
               "action": "RIGHT",
               "reward": 0.05,
+              "total_reward": -1.25,
+              "success": false
+            },
+            {
+              "position": [
+                2,
+                2
+              ],
+              "carrying": false,
+              "action": "RIGHT",
+              "reward": 0.05,
+              "total_reward": -1.2,
+              "success": false
+            },
+            {
+              "position": [
+                3,
+                2
+              ],
+              "carrying": false,
+              "action": "DOWN",
+              "reward": -0.25,
+              "total_reward": -1.45,
+              "success": false
+            },
+            {
+              "position": [
+                3,
+                3
+              ],
+              "carrying": false,
+              "action": "RIGHT",
+              "reward": 0.05,
+              "total_reward": -1.4,
+              "success": false
+            },
+            {
+              "position": [
+                3,
+                4
+              ],
+              "carrying": false,
+              "action": "RIGHT",
+              "reward": 0.05,
+              "total_reward": -1.35,
+              "success": false
+            },
+            {
+              "position": [
+                3,
+                5
+              ],
+              "carrying": false,
+              "action": "UP",
+              "reward": 0.05,
+              "total_reward": -1.3,
+              "success": false
+            },
+            {
+              "position": [
+                2,
+                5
+              ],
+              "carrying": false,
+              "action": "UP",
+              "reward": 0.05,
+              "total_reward": -1.25,
+              "success": false
+            },
+            {
+              "position": [
+                2,
+                6
+              ],
+              "carrying": false,
+              "action": "RIGHT",
+              "reward": 0.05,
+              "total_reward": -1.2,
+              "success": false
+            },
+            {
+              "position": [
+                2,
+                5
+              ],
+              "carrying": false,
+              "action": "UP",
+              "reward": -0.25,
+              "total_reward": -1.45,
+              "success": false
+            },
+            {
+              "position": [
+                1,
+                5
+              ],
+              "carrying": false,
+              "action": "RIGHT",
+              "reward": 0.05,
+              "total_reward": -1.4,
+              "success": false
+            },
+            {
+              "position": [
+                1,
+                6
+              ],
+              "carrying": false,
+              "action": "RIGHT",
+              "reward": 0.05,
+              "total_reward": -1.35,
+              "success": false
+            },
+            {
+              "position": [
+                2,
+                6
+              ],
+              "carrying": false,
+              "action": "RIGHT",
+              "reward": -0.25,
+              "total_reward": -1.6,
+              "success": false
+            },
+            {
+              "position": [
+                2,
+                7
+              ],
+              "carrying": false,
+              "action": "UP",
+              "reward": 0.05,
+              "total_reward": -1.55,
+              "success": false
+            },
+            {
+              "position": [
+                1,
+                7
+              ],
+              "carrying": false,
+              "action": "LEFT",
+              "reward": 0.05,
+              "total_reward": -1.5,
+              "success": false
+            },
+            {
+              "position": [
+                1,
+                7
+              ],
+              "carrying": false,
+              "action": "UP",
+              "reward": -0.6,
+              "total_reward": -2.1,
+              "success": false
+            },
+            {
+              "position": [
+                0,
+                7
+              ],
+              "carrying": true,
+              "action": "UP",
+              "reward": 1.9,
               "total_reward": -0.2,
               "success": false
             },
             {
               "position": [
                 0,
-                1
+                7
               ],
-              "carrying": false,
-              "action": "RIGHT",
+              "carrying": true,
+              "action": "DOWN",
+              "reward": -0.6,
+              "total_reward": -0.8,
+              "success": false
+            },
+            {
+              "position": [
+                0,
+                6
+              ],
+              "carrying": true,
+              "action": "DOWN",
               "reward": 0.05,
-              "total_reward": -0.15,
+              "total_reward": -0.75,
+              "success": false
+            },
+            {
+              "position": [
+                0,
+                7
+              ],
+              "carrying": true,
+              "action": "DOWN",
+              "reward": -0.25,
+              "total_reward": -1.0,
               "success": false
             },
             {
               "position": [
                 1,
-                1
+                7
               ],
-              "carrying": false,
+              "carrying": true,
               "action": "DOWN",
-              "reward": -0.25,
-              "total_reward": -0.4,
+              "reward": 0.05,
+              "total_reward": -0.95,
               "success": false
             },
             {
               "position": [
-                2,
-                1
+                1,
+                6
               ],
-              "carrying": false,
-              "action": "DOWN",
-              "reward": -0.25,
-              "total_reward": -0.65,
-              "success": false
-            },
-            {
-              "position": [
-                3,
-                1
-              ],
-              "carrying": false,
-              "action": "DOWN",
-              "reward": -0.25,
+              "carrying": true,
+              "action": "LEFT",
+              "reward": 0.05,
               "total_reward": -0.9,
               "success": false
             },
             {
               "position": [
                 2,
-                1
+                6
               ],
-              "carrying": false,
-              "action": "RIGHT",
+              "carrying": true,
+              "action": "DOWN",
               "reward": 0.05,
               "total_reward": -0.85,
               "success": false
             },
             {
               "position": [
-                3,
-                1
+                2,
+                7
               ],
-              "carrying": false,
+              "carrying": true,
               "action": "DOWN",
               "reward": -0.25,
               "total_reward": -1.1,
@@ -2907,35 +3160,46 @@
             },
             {
               "position": [
-                3,
-                2
+                2,
+                6
               ],
-              "carrying": false,
-              "action": "RIGHT",
+              "carrying": true,
+              "action": "DOWN",
               "reward": 0.05,
               "total_reward": -1.05,
               "success": false
             },
             {
               "position": [
-                3,
-                3
+                2,
+                5
               ],
-              "carrying": false,
-              "action": "RIGHT",
+              "carrying": true,
+              "action": "DOWN",
               "reward": 0.05,
               "total_reward": -1.0,
               "success": false
             },
             {
               "position": [
-                3,
-                3
+                2,
+                4
               ],
-              "carrying": false,
-              "action": "RIGHT",
+              "carrying": true,
+              "action": "LEFT",
+              "reward": 0.05,
+              "total_reward": -0.95,
+              "success": false
+            },
+            {
+              "position": [
+                2,
+                4
+              ],
+              "carrying": true,
+              "action": "DOWN",
               "reward": -0.6,
-              "total_reward": -1.6,
+              "total_reward": -1.55,
               "success": false
             },
             {
@@ -2943,261 +3207,96 @@
                 3,
                 4
               ],
-              "carrying": false,
-              "action": "RIGHT",
-              "reward": 0.05,
-              "total_reward": -1.55,
-              "success": false
-            },
-            {
-              "position": [
-                3,
-                5
-              ],
-              "carrying": false,
-              "action": "RIGHT",
+              "carrying": true,
+              "action": "DOWN",
               "reward": 0.05,
               "total_reward": -1.5,
               "success": false
             },
             {
               "position": [
-                3,
+                2,
                 4
               ],
-              "carrying": false,
-              "action": "UP",
+              "carrying": true,
+              "action": "LEFT",
               "reward": -0.25,
               "total_reward": -1.75,
               "success": false
             },
             {
               "position": [
-                2,
+                3,
                 4
               ],
-              "carrying": false,
-              "action": "RIGHT",
+              "carrying": true,
+              "action": "DOWN",
               "reward": 0.05,
               "total_reward": -1.7,
               "success": false
             },
             {
               "position": [
-                2,
-                5
+                3,
+                3
               ],
-              "carrying": false,
-              "action": "RIGHT",
+              "carrying": true,
+              "action": "LEFT",
               "reward": 0.05,
               "total_reward": -1.65,
               "success": false
             },
             {
               "position": [
-                2,
-                6
+                3,
+                3
               ],
-              "carrying": false,
-              "action": "UP",
-              "reward": 0.05,
-              "total_reward": -1.6,
-              "success": false
-            },
-            {
-              "position": [
-                2,
-                7
-              ],
-              "carrying": false,
-              "action": "UP",
-              "reward": 0.05,
-              "total_reward": -1.55,
-              "success": false
-            },
-            {
-              "position": [
-                2,
-                7
-              ],
-              "carrying": false,
-              "action": "UP",
+              "carrying": true,
+              "action": "LEFT",
               "reward": -0.6,
-              "total_reward": -2.15,
+              "total_reward": -2.25,
+              "success": false
+            },
+            {
+              "position": [
+                3,
+                2
+              ],
+              "carrying": true,
+              "action": "LEFT",
+              "reward": 0.05,
+              "total_reward": -2.2,
               "success": false
             },
             {
               "position": [
                 2,
-                7
+                2
               ],
-              "carrying": false,
-              "action": "UP",
-              "reward": -0.6,
-              "total_reward": -2.75,
-              "success": false
-            },
-            {
-              "position": [
-                1,
-                7
-              ],
-              "carrying": false,
-              "action": "UP",
-              "reward": 0.05,
-              "total_reward": -2.7,
-              "success": false
-            },
-            {
-              "position": [
-                1,
-                6
-              ],
-              "carrying": false,
-              "action": "UP",
+              "carrying": true,
+              "action": "LEFT",
               "reward": -0.25,
-              "total_reward": -2.95,
-              "success": false
-            },
-            {
-              "position": [
-                1,
-                7
-              ],
-              "carrying": false,
-              "action": "UP",
-              "reward": 0.05,
-              "total_reward": -2.9,
-              "success": false
-            },
-            {
-              "position": [
-                1,
-                6
-              ],
-              "carrying": false,
-              "action": "UP",
-              "reward": -0.25,
-              "total_reward": -3.15,
-              "success": false
-            },
-            {
-              "position": [
-                0,
-                6
-              ],
-              "carrying": false,
-              "action": "UP",
-              "reward": 0.05,
-              "total_reward": -3.1,
-              "success": false
-            },
-            {
-              "position": [
-                0,
-                7
-              ],
-              "carrying": true,
-              "action": "RIGHT",
-              "reward": 1.9,
-              "total_reward": -1.2,
-              "success": false
-            },
-            {
-              "position": [
-                0,
-                6
-              ],
-              "carrying": true,
-              "action": "LEFT",
-              "reward": 0.05,
-              "total_reward": -1.15,
-              "success": false
-            },
-            {
-              "position": [
-                0,
-                7
-              ],
-              "carrying": true,
-              "action": "DOWN",
-              "reward": -0.25,
-              "total_reward": -1.4,
-              "success": false
-            },
-            {
-              "position": [
-                0,
-                7
-              ],
-              "carrying": true,
-              "action": "LEFT",
-              "reward": -0.6,
-              "total_reward": -2.0,
-              "success": false
-            },
-            {
-              "position": [
-                0,
-                7
-              ],
-              "carrying": true,
-              "action": "LEFT",
-              "reward": -0.6,
-              "total_reward": -2.6,
-              "success": false
-            },
-            {
-              "position": [
-                0,
-                6
-              ],
-              "carrying": true,
-              "action": "LEFT",
-              "reward": 0.05,
-              "total_reward": -2.55,
-              "success": false
-            },
-            {
-              "position": [
-                0,
-                5
-              ],
-              "carrying": true,
-              "action": "DOWN",
-              "reward": 0.05,
-              "total_reward": -2.5,
-              "success": false
-            },
-            {
-              "position": [
-                1,
-                5
-              ],
-              "carrying": true,
-              "action": "DOWN",
-              "reward": 0.05,
               "total_reward": -2.45,
               "success": false
             },
             {
               "position": [
-                1,
-                4
+                3,
+                2
               ],
               "carrying": true,
-              "action": "DOWN",
+              "action": "LEFT",
               "reward": 0.05,
               "total_reward": -2.4,
               "success": false
             },
             {
               "position": [
-                2,
-                4
+                3,
+                1
               ],
               "carrying": true,
-              "action": "DOWN",
+              "action": "LEFT",
               "reward": 0.05,
               "total_reward": -2.35,
               "success": false
@@ -3205,10 +3304,10 @@
             {
               "position": [
                 3,
-                4
+                0
               ],
               "carrying": true,
-              "action": "DOWN",
+              "action": "LEFT",
               "reward": 0.05,
               "total_reward": -2.3,
               "success": false
@@ -3216,111 +3315,12 @@
             {
               "position": [
                 3,
-                4
+                0
               ],
               "carrying": true,
-              "action": "LEFT",
+              "action": "DOWN",
               "reward": -0.6,
               "total_reward": -2.9,
-              "success": false
-            },
-            {
-              "position": [
-                3,
-                3
-              ],
-              "carrying": true,
-              "action": "LEFT",
-              "reward": 0.05,
-              "total_reward": -2.85,
-              "success": false
-            },
-            {
-              "position": [
-                3,
-                3
-              ],
-              "carrying": true,
-              "action": "LEFT",
-              "reward": -0.6,
-              "total_reward": -3.45,
-              "success": false
-            },
-            {
-              "position": [
-                3,
-                3
-              ],
-              "carrying": true,
-              "action": "LEFT",
-              "reward": -0.6,
-              "total_reward": -4.05,
-              "success": false
-            },
-            {
-              "position": [
-                3,
-                2
-              ],
-              "carrying": true,
-              "action": "LEFT",
-              "reward": 0.05,
-              "total_reward": -4.0,
-              "success": false
-            },
-            {
-              "position": [
-                3,
-                1
-              ],
-              "carrying": true,
-              "action": "LEFT",
-              "reward": 0.05,
-              "total_reward": -3.95,
-              "success": false
-            },
-            {
-              "position": [
-                2,
-                1
-              ],
-              "carrying": true,
-              "action": "LEFT",
-              "reward": -0.25,
-              "total_reward": -4.2,
-              "success": false
-            },
-            {
-              "position": [
-                3,
-                1
-              ],
-              "carrying": true,
-              "action": "DOWN",
-              "reward": 0.05,
-              "total_reward": -4.15,
-              "success": false
-            },
-            {
-              "position": [
-                3,
-                0
-              ],
-              "carrying": true,
-              "action": "LEFT",
-              "reward": 0.05,
-              "total_reward": -4.1,
-              "success": false
-            },
-            {
-              "position": [
-                3,
-                0
-              ],
-              "carrying": true,
-              "action": "DOWN",
-              "reward": -0.6,
-              "total_reward": -4.7,
               "success": false
             },
             {
@@ -3331,7 +3331,7 @@
               "carrying": true,
               "action": "DOWN",
               "reward": 0.05,
-              "total_reward": -4.65,
+              "total_reward": -2.85,
               "success": false
             },
             {
@@ -3342,7 +3342,18 @@
               "carrying": true,
               "action": "DOWN",
               "reward": 0.05,
-              "total_reward": -4.6,
+              "total_reward": -2.8,
+              "success": false
+            },
+            {
+              "position": [
+                5,
+                0
+              ],
+              "carrying": true,
+              "action": "DOWN",
+              "reward": -0.6,
+              "total_reward": -3.4,
               "success": false
             },
             {
@@ -3353,29 +3364,7 @@
               "carrying": true,
               "action": "DOWN",
               "reward": 0.05,
-              "total_reward": -4.55,
-              "success": false
-            },
-            {
-              "position": [
-                6,
-                0
-              ],
-              "carrying": true,
-              "action": "DOWN",
-              "reward": -0.6,
-              "total_reward": -5.15,
-              "success": false
-            },
-            {
-              "position": [
-                6,
-                0
-              ],
-              "carrying": true,
-              "action": "DOWN",
-              "reward": -0.6,
-              "total_reward": -5.75,
+              "total_reward": -3.35,
               "success": false
             },
             {
@@ -3386,7 +3375,7 @@
               "carrying": true,
               "action": "DOWN",
               "reward": 10.05,
-              "total_reward": 4.3,
+              "total_reward": 6.7,
               "success": true
             }
           ]
@@ -3396,10 +3385,10 @@
           "seed": 1,
           "slip_probability": 0.4,
           "success": true,
-          "steps": 34,
-          "total_reward": 10.1,
-          "prepare_seconds": 3.639813,
-          "mean_act_ms": 0.004652,
+          "steps": 65,
+          "total_reward": 5.5,
+          "prepare_seconds": 5.176302,
+          "mean_act_ms": 0.009622,
           "trajectory": []
         },
         {
@@ -3407,10 +3396,10 @@
           "seed": 2,
           "slip_probability": 0.4,
           "success": true,
-          "steps": 55,
-          "total_reward": 4.5,
-          "prepare_seconds": 3.728687,
-          "mean_act_ms": 0.007531,
+          "steps": 64,
+          "total_reward": 2.1,
+          "prepare_seconds": 5.745635,
+          "mean_act_ms": 0.009737,
           "trajectory": []
         },
         {
@@ -3418,10 +3407,10 @@
           "seed": 3,
           "slip_probability": 0.4,
           "success": true,
-          "steps": 60,
-          "total_reward": 3.5,
-          "prepare_seconds": 3.727019,
-          "mean_act_ms": 0.004322,
+          "steps": 49,
+          "total_reward": 7.1,
+          "prepare_seconds": 5.744119,
+          "mean_act_ms": 0.009212,
           "trajectory": []
         },
         {
@@ -3429,10 +3418,10 @@
           "seed": 4,
           "slip_probability": 0.4,
           "success": true,
-          "steps": 49,
+          "steps": 44,
           "total_reward": 5.1,
-          "prepare_seconds": 3.793876,
-          "mean_act_ms": 0.005661,
+          "prepare_seconds": 5.59249,
+          "mean_act_ms": 0.009472,
           "trajectory": []
         },
         {
@@ -3440,10 +3429,10 @@
           "seed": 5,
           "slip_probability": 0.4,
           "success": true,
-          "steps": 56,
-          "total_reward": 5.9,
-          "prepare_seconds": 3.625159,
-          "mean_act_ms": 0.007325,
+          "steps": 71,
+          "total_reward": 3.9,
+          "prepare_seconds": 7.09892,
+          "mean_act_ms": 0.008695,
           "trajectory": []
         },
         {
@@ -3451,10 +3440,10 @@
           "seed": 6,
           "slip_probability": 0.4,
           "success": true,
-          "steps": 57,
-          "total_reward": 4.3,
-          "prepare_seconds": 3.626012,
-          "mean_act_ms": 0.006565,
+          "steps": 59,
+          "total_reward": 5.1,
+          "prepare_seconds": 7.046273,
+          "mean_act_ms": 0.008263,
           "trajectory": []
         },
         {
@@ -3463,9 +3452,9 @@
           "slip_probability": 0.4,
           "success": true,
           "steps": 36,
-          "total_reward": 9.9,
-          "prepare_seconds": 3.564834,
-          "mean_act_ms": 0.005533,
+          "total_reward": 10.9,
+          "prepare_seconds": 6.777687,
+          "mean_act_ms": 0.008899,
           "trajectory": []
         },
         {
@@ -3473,10 +3462,10 @@
           "seed": 8,
           "slip_probability": 0.4,
           "success": true,
-          "steps": 55,
-          "total_reward": 6.5,
-          "prepare_seconds": 3.629296,
-          "mean_act_ms": 0.006046,
+          "steps": 61,
+          "total_reward": 5.9,
+          "prepare_seconds": 6.795726,
+          "mean_act_ms": 0.01089,
           "trajectory": []
         },
         {
@@ -3484,10 +3473,10 @@
           "seed": 9,
           "slip_probability": 0.4,
           "success": true,
-          "steps": 42,
-          "total_reward": 9.3,
-          "prepare_seconds": 3.630003,
-          "mean_act_ms": 0.006821,
+          "steps": 44,
+          "total_reward": 7.1,
+          "prepare_seconds": 6.550001,
+          "mean_act_ms": 0.008078,
           "trajectory": []
         }
       ]
@@ -3500,7 +3489,7 @@
       "mean_reward": 11.9,
       "mean_steps": 31,
       "mean_steps_successful": 31,
-      "mean_prepare_seconds": 3.145181,
+      "mean_prepare_seconds": 4.069283,
       "results": [
         {
           "map": "04_alternating_gates",
@@ -3509,8 +3498,8 @@
           "success": true,
           "steps": 31,
           "total_reward": 11.9,
-          "prepare_seconds": 2.897948,
-          "mean_act_ms": 0.00891,
+          "prepare_seconds": 3.934689,
+          "mean_act_ms": 0.005887,
           "trajectory": [
             {
               "position": [
@@ -3873,8 +3862,8 @@
           "success": true,
           "steps": 31,
           "total_reward": 11.9,
-          "prepare_seconds": 2.841479,
-          "mean_act_ms": 0.005496,
+          "prepare_seconds": 3.930908,
+          "mean_act_ms": 0.008881,
           "trajectory": []
         },
         {
@@ -3884,8 +3873,8 @@
           "success": true,
           "steps": 31,
           "total_reward": 11.9,
-          "prepare_seconds": 2.871488,
-          "mean_act_ms": 0.004444,
+          "prepare_seconds": 4.027947,
+          "mean_act_ms": 0.013138,
           "trajectory": []
         },
         {
@@ -3895,8 +3884,8 @@
           "success": true,
           "steps": 31,
           "total_reward": 11.9,
-          "prepare_seconds": 2.852678,
-          "mean_act_ms": 0.004603,
+          "prepare_seconds": 4.035128,
+          "mean_act_ms": 0.009238,
           "trajectory": []
         },
         {
@@ -3906,8 +3895,8 @@
           "success": true,
           "steps": 31,
           "total_reward": 11.9,
-          "prepare_seconds": 2.908834,
-          "mean_act_ms": 0.00927,
+          "prepare_seconds": 4.031997,
+          "mean_act_ms": 0.009253,
           "trajectory": []
         },
         {
@@ -3917,8 +3906,8 @@
           "success": true,
           "steps": 31,
           "total_reward": 11.9,
-          "prepare_seconds": 3.398105,
-          "mean_act_ms": 0.009741,
+          "prepare_seconds": 4.064656,
+          "mean_act_ms": 0.00439,
           "trajectory": []
         },
         {
@@ -3928,8 +3917,8 @@
           "success": true,
           "steps": 31,
           "total_reward": 11.9,
-          "prepare_seconds": 3.42954,
-          "mean_act_ms": 0.008246,
+          "prepare_seconds": 4.133959,
+          "mean_act_ms": 0.008366,
           "trajectory": []
         },
         {
@@ -3939,8 +3928,8 @@
           "success": true,
           "steps": 31,
           "total_reward": 11.9,
-          "prepare_seconds": 3.397876,
-          "mean_act_ms": 0.004633,
+          "prepare_seconds": 4.167481,
+          "mean_act_ms": 0.008667,
           "trajectory": []
         },
         {
@@ -3950,8 +3939,8 @@
           "success": true,
           "steps": 31,
           "total_reward": 11.9,
-          "prepare_seconds": 3.475961,
-          "mean_act_ms": 0.009763,
+          "prepare_seconds": 4.189769,
+          "mean_act_ms": 0.009938,
           "trajectory": []
         },
         {
@@ -3961,8 +3950,8 @@
           "success": true,
           "steps": 31,
           "total_reward": 11.9,
-          "prepare_seconds": 3.377905,
-          "mean_act_ms": 0.004551,
+          "prepare_seconds": 4.176292,
+          "mean_act_ms": 0.008631,
           "trajectory": []
         }
       ]
@@ -3972,10 +3961,10 @@
       "slip_probability": 0.2,
       "episodes": 10,
       "success_rate": 1.0,
-      "mean_reward": 7.54,
-      "mean_steps": 41.6,
-      "mean_steps_successful": 41.6,
-      "mean_prepare_seconds": 2.326851,
+      "mean_reward": 7.66,
+      "mean_steps": 42.9,
+      "mean_steps_successful": 42.9,
+      "mean_prepare_seconds": 5.484971,
       "results": [
         {
           "map": "04_alternating_gates",
@@ -3984,8 +3973,8 @@
           "success": true,
           "steps": 44,
           "total_reward": 5.1,
-          "prepare_seconds": 2.299869,
-          "mean_act_ms": 0.003611,
+          "prepare_seconds": 5.151208,
+          "mean_act_ms": 0.010393,
           "trajectory": [
             {
               "position": [
@@ -4374,19 +4363,19 @@
             },
             {
               "position": [
-                7,
-                7
+                6,
+                6
               ],
               "carrying": true,
-              "action": "DOWN",
+              "action": "LEFT",
               "reward": 0.05,
               "total_reward": -4.05,
               "success": false
             },
             {
               "position": [
-                7,
-                6
+                6,
+                5
               ],
               "carrying": true,
               "action": "LEFT",
@@ -4400,7 +4389,7 @@
                 5
               ],
               "carrying": true,
-              "action": "LEFT",
+              "action": "DOWN",
               "reward": 0.05,
               "total_reward": -3.95,
               "success": false
@@ -4491,8 +4480,8 @@
           "success": true,
           "steps": 38,
           "total_reward": 8.7,
-          "prepare_seconds": 2.269331,
-          "mean_act_ms": 0.002961,
+          "prepare_seconds": 5.166621,
+          "mean_act_ms": 0.01548,
           "trajectory": []
         },
         {
@@ -4500,10 +4489,10 @@
           "seed": 2,
           "slip_probability": 0.2,
           "success": true,
-          "steps": 39,
-          "total_reward": 7.1,
-          "prepare_seconds": 2.321994,
-          "mean_act_ms": 0.006031,
+          "steps": 42,
+          "total_reward": 7.3,
+          "prepare_seconds": 5.352854,
+          "mean_act_ms": 0.011329,
           "trajectory": []
         },
         {
@@ -4511,10 +4500,10 @@
           "seed": 3,
           "slip_probability": 0.2,
           "success": true,
-          "steps": 44,
-          "total_reward": 8.1,
-          "prepare_seconds": 2.231471,
-          "mean_act_ms": 0.005779,
+          "steps": 46,
+          "total_reward": 7.9,
+          "prepare_seconds": 5.393028,
+          "mean_act_ms": 0.009818,
           "trajectory": []
         },
         {
@@ -4523,9 +4512,9 @@
           "slip_probability": 0.2,
           "success": true,
           "steps": 46,
-          "total_reward": 6.9,
-          "prepare_seconds": 2.283711,
-          "mean_act_ms": 0.002939,
+          "total_reward": 5.9,
+          "prepare_seconds": 5.320703,
+          "mean_act_ms": 0.016101,
           "trajectory": []
         },
         {
@@ -4533,10 +4522,10 @@
           "seed": 5,
           "slip_probability": 0.2,
           "success": true,
-          "steps": 44,
-          "total_reward": 6.1,
-          "prepare_seconds": 2.321753,
-          "mean_act_ms": 0.003069,
+          "steps": 50,
+          "total_reward": 7.5,
+          "prepare_seconds": 5.668761,
+          "mean_act_ms": 0.014246,
           "trajectory": []
         },
         {
@@ -4545,9 +4534,9 @@
           "slip_probability": 0.2,
           "success": true,
           "steps": 46,
-          "total_reward": 5.9,
-          "prepare_seconds": 2.367504,
-          "mean_act_ms": 0.002899,
+          "total_reward": 6.9,
+          "prepare_seconds": 5.629398,
+          "mean_act_ms": 0.007413,
           "trajectory": []
         },
         {
@@ -4557,8 +4546,8 @@
           "success": true,
           "steps": 38,
           "total_reward": 9.7,
-          "prepare_seconds": 2.408924,
-          "mean_act_ms": 0.005476,
+          "prepare_seconds": 5.781152,
+          "mean_act_ms": 0.006599,
           "trajectory": []
         },
         {
@@ -4566,10 +4555,10 @@
           "seed": 8,
           "slip_probability": 0.2,
           "success": true,
-          "steps": 42,
-          "total_reward": 8.3,
-          "prepare_seconds": 2.351667,
-          "mean_act_ms": 0.006321,
+          "steps": 44,
+          "total_reward": 8.1,
+          "prepare_seconds": 5.695923,
+          "mean_act_ms": 0.009212,
           "trajectory": []
         },
         {
@@ -4579,8 +4568,8 @@
           "success": true,
           "steps": 35,
           "total_reward": 9.5,
-          "prepare_seconds": 2.412282,
-          "mean_act_ms": 0.003107,
+          "prepare_seconds": 5.690062,
+          "mean_act_ms": 0.009687,
           "trajectory": []
         }
       ]
@@ -4590,20 +4579,20 @@
       "slip_probability": 0.4,
       "episodes": 10,
       "success_rate": 1.0,
-      "mean_reward": 1.42,
-      "mean_steps": 55.3,
-      "mean_steps_successful": 55.3,
-      "mean_prepare_seconds": 4.136764,
+      "mean_reward": 1.02,
+      "mean_steps": 58.3,
+      "mean_steps_successful": 58.3,
+      "mean_prepare_seconds": 6.312303,
       "results": [
         {
           "map": "04_alternating_gates",
           "seed": 0,
           "slip_probability": 0.4,
           "success": true,
-          "steps": 57,
-          "total_reward": -1.7,
-          "prepare_seconds": 4.327389,
-          "mean_act_ms": 0.004146,
+          "steps": 55,
+          "total_reward": -0.5,
+          "prepare_seconds": 6.641104,
+          "mean_act_ms": 0.00942,
           "trajectory": [
             {
               "position": [
@@ -5158,23 +5147,12 @@
             {
               "position": [
                 6,
-                4
+                3
               ],
               "carrying": true,
-              "action": "LEFT",
-              "reward": -0.6,
-              "total_reward": -10.75,
-              "success": false
-            },
-            {
-              "position": [
-                6,
-                4
-              ],
-              "carrying": true,
-              "action": "LEFT",
-              "reward": -0.6,
-              "total_reward": -11.35,
+              "action": "DOWN",
+              "reward": 0.05,
+              "total_reward": -10.1,
               "success": false
             },
             {
@@ -5184,8 +5162,8 @@
               ],
               "carrying": true,
               "action": "LEFT",
-              "reward": 0.05,
-              "total_reward": -11.3,
+              "reward": -0.6,
+              "total_reward": -10.7,
               "success": false
             },
             {
@@ -5196,40 +5174,29 @@
               "carrying": true,
               "action": "LEFT",
               "reward": 0.05,
-              "total_reward": -11.25,
+              "total_reward": -10.65,
               "success": false
             },
             {
               "position": [
-                6,
+                7,
+                2
+              ],
+              "carrying": true,
+              "action": "DOWN",
+              "reward": 0.05,
+              "total_reward": -10.6,
+              "success": false
+            },
+            {
+              "position": [
+                7,
                 1
               ],
               "carrying": true,
               "action": "LEFT",
               "reward": 0.05,
-              "total_reward": -11.2,
-              "success": false
-            },
-            {
-              "position": [
-                6,
-                0
-              ],
-              "carrying": true,
-              "action": "LEFT",
-              "reward": 0.05,
-              "total_reward": -11.15,
-              "success": false
-            },
-            {
-              "position": [
-                6,
-                0
-              ],
-              "carrying": true,
-              "action": "DOWN",
-              "reward": -0.6,
-              "total_reward": -11.75,
+              "total_reward": -10.55,
               "success": false
             },
             {
@@ -5238,9 +5205,9 @@
                 0
               ],
               "carrying": true,
-              "action": "DOWN",
+              "action": "LEFT",
               "reward": 10.05,
-              "total_reward": -1.7,
+              "total_reward": -0.5,
               "success": true
             }
           ]
@@ -5250,10 +5217,10 @@
           "seed": 1,
           "slip_probability": 0.4,
           "success": true,
-          "steps": 52,
-          "total_reward": 5.3,
-          "prepare_seconds": 4.129395,
-          "mean_act_ms": 0.006359,
+          "steps": 58,
+          "total_reward": 4.7,
+          "prepare_seconds": 6.773893,
+          "mean_act_ms": 0.009206,
           "trajectory": []
         },
         {
@@ -5261,10 +5228,10 @@
           "seed": 2,
           "slip_probability": 0.4,
           "success": true,
-          "steps": 70,
-          "total_reward": -2.5,
-          "prepare_seconds": 4.16654,
-          "mean_act_ms": 0.008237,
+          "steps": 76,
+          "total_reward": -3.1,
+          "prepare_seconds": 6.827259,
+          "mean_act_ms": 0.004166,
           "trajectory": []
         },
         {
@@ -5272,10 +5239,10 @@
           "seed": 3,
           "slip_probability": 0.4,
           "success": true,
-          "steps": 62,
-          "total_reward": -1.7,
-          "prepare_seconds": 4.094871,
-          "mean_act_ms": 0.005742,
+          "steps": 65,
+          "total_reward": -1.5,
+          "prepare_seconds": 6.798598,
+          "mean_act_ms": 0.009011,
           "trajectory": []
         },
         {
@@ -5283,10 +5250,10 @@
           "seed": 4,
           "slip_probability": 0.4,
           "success": true,
-          "steps": 51,
-          "total_reward": 1.9,
-          "prepare_seconds": 4.126162,
-          "mean_act_ms": 0.004003,
+          "steps": 54,
+          "total_reward": 2.1,
+          "prepare_seconds": 6.808331,
+          "mean_act_ms": 0.008429,
           "trajectory": []
         },
         {
@@ -5294,10 +5261,10 @@
           "seed": 5,
           "slip_probability": 0.4,
           "success": true,
-          "steps": 65,
-          "total_reward": -1.5,
-          "prepare_seconds": 4.046233,
-          "mean_act_ms": 0.008232,
+          "steps": 68,
+          "total_reward": -2.3,
+          "prepare_seconds": 5.949095,
+          "mean_act_ms": 0.008259,
           "trajectory": []
         },
         {
@@ -5305,10 +5272,10 @@
           "seed": 6,
           "slip_probability": 0.4,
           "success": true,
-          "steps": 57,
-          "total_reward": -0.7,
-          "prepare_seconds": 4.097697,
-          "mean_act_ms": 0.004028,
+          "steps": 58,
+          "total_reward": -1.3,
+          "prepare_seconds": 5.846051,
+          "mean_act_ms": 0.009162,
           "trajectory": []
         },
         {
@@ -5316,10 +5283,10 @@
           "seed": 7,
           "slip_probability": 0.4,
           "success": true,
-          "steps": 41,
-          "total_reward": 7.9,
-          "prepare_seconds": 4.075507,
-          "mean_act_ms": 0.004168,
+          "steps": 45,
+          "total_reward": 6.5,
+          "prepare_seconds": 5.854118,
+          "mean_act_ms": 0.016286,
           "trajectory": []
         },
         {
@@ -5327,10 +5294,10 @@
           "seed": 8,
           "slip_probability": 0.4,
           "success": true,
-          "steps": 49,
-          "total_reward": 3.1,
-          "prepare_seconds": 4.12385,
-          "mean_act_ms": 0.008203,
+          "steps": 57,
+          "total_reward": 0.3,
+          "prepare_seconds": 5.817651,
+          "mean_act_ms": 0.008412,
           "trajectory": []
         },
         {
@@ -5338,10 +5305,10 @@
           "seed": 9,
           "slip_probability": 0.4,
           "success": true,
-          "steps": 49,
-          "total_reward": 4.1,
-          "prepare_seconds": 4.179992,
-          "mean_act_ms": 0.004435,
+          "steps": 47,
+          "total_reward": 5.3,
+          "prepare_seconds": 5.806926,
+          "mean_act_ms": 0.008717,
           "trajectory": []
         }
       ]
@@ -5354,7 +5321,7 @@
       "mean_reward": 10.25,
       "mean_steps": 40,
       "mean_steps_successful": 40,
-      "mean_prepare_seconds": 3.418921,
+      "mean_prepare_seconds": 3.29724,
       "results": [
         {
           "map": "05_branching_maze",
@@ -5363,8 +5330,8 @@
           "success": true,
           "steps": 40,
           "total_reward": 10.25,
-          "prepare_seconds": 3.625369,
-          "mean_act_ms": 0.005292,
+          "prepare_seconds": 3.474109,
+          "mean_act_ms": 0.003974,
           "trajectory": [
             {
               "position": [
@@ -5826,8 +5793,8 @@
           "success": true,
           "steps": 40,
           "total_reward": 10.25,
-          "prepare_seconds": 3.606219,
-          "mean_act_ms": 0.015124,
+          "prepare_seconds": 3.413098,
+          "mean_act_ms": 0.008412,
           "trajectory": []
         },
         {
@@ -5837,8 +5804,8 @@
           "success": true,
           "steps": 40,
           "total_reward": 10.25,
-          "prepare_seconds": 3.526396,
-          "mean_act_ms": 0.009251,
+          "prepare_seconds": 3.381658,
+          "mean_act_ms": 0.007099,
           "trajectory": []
         },
         {
@@ -5848,8 +5815,8 @@
           "success": true,
           "steps": 40,
           "total_reward": 10.25,
-          "prepare_seconds": 3.506223,
-          "mean_act_ms": 0.005545,
+          "prepare_seconds": 3.24796,
+          "mean_act_ms": 0.004332,
           "trajectory": []
         },
         {
@@ -5859,8 +5826,8 @@
           "success": true,
           "steps": 40,
           "total_reward": 10.25,
-          "prepare_seconds": 3.550122,
-          "mean_act_ms": 0.008264,
+          "prepare_seconds": 3.312535,
+          "mean_act_ms": 0.008567,
           "trajectory": []
         },
         {
@@ -5870,8 +5837,8 @@
           "success": true,
           "steps": 40,
           "total_reward": 10.25,
-          "prepare_seconds": 3.291165,
-          "mean_act_ms": 0.008015,
+          "prepare_seconds": 3.144729,
+          "mean_act_ms": 0.007548,
           "trajectory": []
         },
         {
@@ -5881,8 +5848,8 @@
           "success": true,
           "steps": 40,
           "total_reward": 10.25,
-          "prepare_seconds": 3.300892,
-          "mean_act_ms": 0.004212,
+          "prepare_seconds": 3.139683,
+          "mean_act_ms": 0.008354,
           "trajectory": []
         },
         {
@@ -5892,8 +5859,8 @@
           "success": true,
           "steps": 40,
           "total_reward": 10.25,
-          "prepare_seconds": 3.356679,
-          "mean_act_ms": 0.008959,
+          "prepare_seconds": 3.306481,
+          "mean_act_ms": 0.007007,
           "trajectory": []
         },
         {
@@ -5903,8 +5870,8 @@
           "success": true,
           "steps": 40,
           "total_reward": 10.25,
-          "prepare_seconds": 3.236148,
-          "mean_act_ms": 0.004238,
+          "prepare_seconds": 3.330129,
+          "mean_act_ms": 0.004108,
           "trajectory": []
         },
         {
@@ -5914,8 +5881,8 @@
           "success": true,
           "steps": 40,
           "total_reward": 10.25,
-          "prepare_seconds": 3.189993,
-          "mean_act_ms": 0.009038,
+          "prepare_seconds": 3.222022,
+          "mean_act_ms": 0.004228,
           "trajectory": []
         }
       ]
@@ -5928,7 +5895,7 @@
       "mean_reward": 3.77,
       "mean_steps": 53.8,
       "mean_steps_successful": 53.8,
-      "mean_prepare_seconds": 2.542978,
+      "mean_prepare_seconds": 4.039046,
       "results": [
         {
           "map": "05_branching_maze",
@@ -5937,8 +5904,8 @@
           "success": true,
           "steps": 59,
           "total_reward": 0.85,
-          "prepare_seconds": 2.484108,
-          "mean_act_ms": 0.006218,
+          "prepare_seconds": 4.034781,
+          "mean_act_ms": 0.00399,
           "trajectory": [
             {
               "position": [
@@ -6609,8 +6576,8 @@
           "success": true,
           "steps": 51,
           "total_reward": 4.65,
-          "prepare_seconds": 2.530497,
-          "mean_act_ms": 0.005844,
+          "prepare_seconds": 4.124845,
+          "mean_act_ms": 0.009891,
           "trajectory": []
         },
         {
@@ -6620,8 +6587,8 @@
           "success": true,
           "steps": 53,
           "total_reward": 3.45,
-          "prepare_seconds": 2.482364,
-          "mean_act_ms": 0.005453,
+          "prepare_seconds": 4.28011,
+          "mean_act_ms": 0.009282,
           "trajectory": []
         },
         {
@@ -6631,8 +6598,8 @@
           "success": true,
           "steps": 62,
           "total_reward": 1.05,
-          "prepare_seconds": 2.522312,
-          "mean_act_ms": 0.006192,
+          "prepare_seconds": 4.186788,
+          "mean_act_ms": 0.004383,
           "trajectory": []
         },
         {
@@ -6642,8 +6609,8 @@
           "success": true,
           "steps": 58,
           "total_reward": 2.45,
-          "prepare_seconds": 2.490363,
-          "mean_act_ms": 0.007109,
+          "prepare_seconds": 4.147891,
+          "mean_act_ms": 0.004645,
           "trajectory": []
         },
         {
@@ -6653,8 +6620,8 @@
           "success": true,
           "steps": 55,
           "total_reward": 3.25,
-          "prepare_seconds": 2.625276,
-          "mean_act_ms": 0.005183,
+          "prepare_seconds": 3.901495,
+          "mean_act_ms": 0.008089,
           "trajectory": []
         },
         {
@@ -6664,8 +6631,8 @@
           "success": true,
           "steps": 56,
           "total_reward": 3.65,
-          "prepare_seconds": 2.613122,
-          "mean_act_ms": 0.003063,
+          "prepare_seconds": 3.884269,
+          "mean_act_ms": 0.004967,
           "trajectory": []
         },
         {
@@ -6675,8 +6642,8 @@
           "success": true,
           "steps": 46,
           "total_reward": 7.65,
-          "prepare_seconds": 2.598021,
-          "mean_act_ms": 0.006767,
+          "prepare_seconds": 4.01939,
+          "mean_act_ms": 0.006068,
           "trajectory": []
         },
         {
@@ -6686,8 +6653,8 @@
           "success": true,
           "steps": 51,
           "total_reward": 4.65,
-          "prepare_seconds": 2.540159,
-          "mean_act_ms": 0.003221,
+          "prepare_seconds": 3.824436,
+          "mean_act_ms": 0.009507,
           "trajectory": []
         },
         {
@@ -6697,8 +6664,8 @@
           "success": true,
           "steps": 47,
           "total_reward": 6.05,
-          "prepare_seconds": 2.543557,
-          "mean_act_ms": 0.003404,
+          "prepare_seconds": 3.986453,
+          "mean_act_ms": 0.007007,
           "trajectory": []
         }
       ]
@@ -6711,7 +6678,7 @@
       "mean_reward": -6.19,
       "mean_steps": 73.9,
       "mean_steps_successful": 73.9,
-      "mean_prepare_seconds": 4.352444,
+      "mean_prepare_seconds": 6.027287,
       "results": [
         {
           "map": "05_branching_maze",
@@ -6720,8 +6687,8 @@
           "success": true,
           "steps": 71,
           "total_reward": -7.35,
-          "prepare_seconds": 4.293687,
-          "mean_act_ms": 0.004257,
+          "prepare_seconds": 4.976211,
+          "mean_act_ms": 0.005045,
           "trajectory": [
             {
               "position": [
@@ -7524,8 +7491,8 @@
           "success": true,
           "steps": 66,
           "total_reward": -3.35,
-          "prepare_seconds": 4.316364,
-          "mean_act_ms": 0.00943,
+          "prepare_seconds": 5.03248,
+          "mean_act_ms": 0.004235,
           "trajectory": []
         },
         {
@@ -7535,8 +7502,8 @@
           "success": true,
           "steps": 90,
           "total_reward": -11.75,
-          "prepare_seconds": 4.346406,
-          "mean_act_ms": 0.004427,
+          "prepare_seconds": 5.218449,
+          "mean_act_ms": 0.008741,
           "trajectory": []
         },
         {
@@ -7546,8 +7513,8 @@
           "success": true,
           "steps": 87,
           "total_reward": -12.95,
-          "prepare_seconds": 4.395511,
-          "mean_act_ms": 0.004528,
+          "prepare_seconds": 5.306716,
+          "mean_act_ms": 0.008076,
           "trajectory": []
         },
         {
@@ -7557,8 +7524,8 @@
           "success": true,
           "steps": 68,
           "total_reward": -2.55,
-          "prepare_seconds": 4.432018,
-          "mean_act_ms": 0.007905,
+          "prepare_seconds": 5.295898,
+          "mean_act_ms": 0.006598,
           "trajectory": []
         },
         {
@@ -7568,8 +7535,8 @@
           "success": true,
           "steps": 89,
           "total_reward": -11.15,
-          "prepare_seconds": 4.351312,
-          "mean_act_ms": 0.004103,
+          "prepare_seconds": 6.41152,
+          "mean_act_ms": 0.00806,
           "trajectory": []
         },
         {
@@ -7579,8 +7546,8 @@
           "success": true,
           "steps": 89,
           "total_reward": -11.15,
-          "prepare_seconds": 4.316645,
-          "mean_act_ms": 0.003862,
+          "prepare_seconds": 6.565291,
+          "mean_act_ms": 0.008623,
           "trajectory": []
         },
         {
@@ -7590,8 +7557,8 @@
           "success": true,
           "steps": 55,
           "total_reward": 1.25,
-          "prepare_seconds": 4.375717,
-          "mean_act_ms": 0.004407,
+          "prepare_seconds": 7.067613,
+          "mean_act_ms": 0.009223,
           "trajectory": []
         },
         {
@@ -7601,8 +7568,8 @@
           "success": true,
           "steps": 64,
           "total_reward": -4.15,
-          "prepare_seconds": 4.429895,
-          "mean_act_ms": 0.008308,
+          "prepare_seconds": 7.136677,
+          "mean_act_ms": 0.004394,
           "trajectory": []
         },
         {
@@ -7612,8 +7579,8 @@
           "success": true,
           "steps": 60,
           "total_reward": 1.25,
-          "prepare_seconds": 4.266889,
-          "mean_act_ms": 0.00406,
+          "prepare_seconds": 7.262017,
+          "mean_act_ms": 0.008529,
           "trajectory": []
         }
       ]
@@ -7626,7 +7593,7 @@
       "mean_reward": 10.05,
       "mean_steps": 48,
       "mean_steps_successful": 48,
-      "mean_prepare_seconds": 3.294353,
+      "mean_prepare_seconds": 5.205278,
       "results": [
         {
           "map": "06_long_return",
@@ -7635,8 +7602,8 @@
           "success": true,
           "steps": 48,
           "total_reward": 10.05,
-          "prepare_seconds": 3.330577,
-          "mean_act_ms": 0.010192,
+          "prepare_seconds": 4.556326,
+          "mean_act_ms": 0.004246,
           "trajectory": [
             {
               "position": [
@@ -8186,8 +8153,8 @@
           "success": true,
           "steps": 48,
           "total_reward": 10.05,
-          "prepare_seconds": 3.219419,
-          "mean_act_ms": 0.008243,
+          "prepare_seconds": 4.425124,
+          "mean_act_ms": 0.008703,
           "trajectory": []
         },
         {
@@ -8197,8 +8164,8 @@
           "success": true,
           "steps": 48,
           "total_reward": 10.05,
-          "prepare_seconds": 3.264091,
-          "mean_act_ms": 0.004334,
+          "prepare_seconds": 5.369458,
+          "mean_act_ms": 0.009284,
           "trajectory": []
         },
         {
@@ -8208,8 +8175,8 @@
           "success": true,
           "steps": 48,
           "total_reward": 10.05,
-          "prepare_seconds": 3.325655,
-          "mean_act_ms": 0.00428,
+          "prepare_seconds": 5.467563,
+          "mean_act_ms": 0.012851,
           "trajectory": []
         },
         {
@@ -8219,8 +8186,8 @@
           "success": true,
           "steps": 48,
           "total_reward": 10.05,
-          "prepare_seconds": 3.201458,
-          "mean_act_ms": 0.006303,
+          "prepare_seconds": 5.457009,
+          "mean_act_ms": 0.00654,
           "trajectory": []
         },
         {
@@ -8230,8 +8197,8 @@
           "success": true,
           "steps": 48,
           "total_reward": 10.05,
-          "prepare_seconds": 3.295102,
-          "mean_act_ms": 0.004308,
+          "prepare_seconds": 5.672588,
+          "mean_act_ms": 0.006708,
           "trajectory": []
         },
         {
@@ -8241,8 +8208,8 @@
           "success": true,
           "steps": 48,
           "total_reward": 10.05,
-          "prepare_seconds": 3.338159,
-          "mean_act_ms": 0.004229,
+          "prepare_seconds": 5.873403,
+          "mean_act_ms": 0.009683,
           "trajectory": []
         },
         {
@@ -8252,8 +8219,8 @@
           "success": true,
           "steps": 48,
           "total_reward": 10.05,
-          "prepare_seconds": 3.345176,
-          "mean_act_ms": 0.008668,
+          "prepare_seconds": 5.059613,
+          "mean_act_ms": 0.004323,
           "trajectory": []
         },
         {
@@ -8263,8 +8230,8 @@
           "success": true,
           "steps": 48,
           "total_reward": 10.05,
-          "prepare_seconds": 3.352687,
-          "mean_act_ms": 0.007244,
+          "prepare_seconds": 5.12148,
+          "mean_act_ms": 0.010565,
           "trajectory": []
         },
         {
@@ -8274,8 +8241,8 @@
           "success": true,
           "steps": 48,
           "total_reward": 10.05,
-          "prepare_seconds": 3.271204,
-          "mean_act_ms": 0.006467,
+          "prepare_seconds": 5.050216,
+          "mean_act_ms": 0.009364,
           "trajectory": []
         }
       ]
@@ -8288,7 +8255,7 @@
       "mean_reward": 2.43,
       "mean_steps": 65.2,
       "mean_steps_successful": 65.2,
-      "mean_prepare_seconds": 3.149556,
+      "mean_prepare_seconds": 5.635987,
       "results": [
         {
           "map": "06_long_return",
@@ -8297,8 +8264,8 @@
           "success": true,
           "steps": 69,
           "total_reward": -0.55,
-          "prepare_seconds": 3.129289,
-          "mean_act_ms": 0.003254,
+          "prepare_seconds": 5.942069,
+          "mean_act_ms": 0.008405,
           "trajectory": [
             {
               "position": [
@@ -9079,8 +9046,8 @@
           "success": true,
           "steps": 61,
           "total_reward": 3.25,
-          "prepare_seconds": 3.133437,
-          "mean_act_ms": 0.006188,
+          "prepare_seconds": 5.845128,
+          "mean_act_ms": 0.00851,
           "trajectory": []
         },
         {
@@ -9090,8 +9057,8 @@
           "success": true,
           "steps": 68,
           "total_reward": 1.05,
-          "prepare_seconds": 3.238683,
-          "mean_act_ms": 0.005653,
+          "prepare_seconds": 5.831842,
+          "mean_act_ms": 0.018665,
           "trajectory": []
         },
         {
@@ -9101,8 +9068,8 @@
           "success": true,
           "steps": 74,
           "total_reward": -1.55,
-          "prepare_seconds": 3.133062,
-          "mean_act_ms": 0.003169,
+          "prepare_seconds": 5.879213,
+          "mean_act_ms": 0.010343,
           "trajectory": []
         },
         {
@@ -9112,8 +9079,8 @@
           "success": true,
           "steps": 68,
           "total_reward": 2.05,
-          "prepare_seconds": 3.221213,
-          "mean_act_ms": 0.003402,
+          "prepare_seconds": 5.775484,
+          "mean_act_ms": 0.006442,
           "trajectory": []
         },
         {
@@ -9123,8 +9090,8 @@
           "success": true,
           "steps": 65,
           "total_reward": 1.85,
-          "prepare_seconds": 3.024289,
-          "mean_act_ms": 0.003435,
+          "prepare_seconds": 5.536094,
+          "mean_act_ms": 0.004169,
           "trajectory": []
         },
         {
@@ -9134,8 +9101,8 @@
           "success": true,
           "steps": 69,
           "total_reward": 3.45,
-          "prepare_seconds": 3.217115,
-          "mean_act_ms": 0.005618,
+          "prepare_seconds": 5.524332,
+          "mean_act_ms": 0.008348,
           "trajectory": []
         },
         {
@@ -9145,8 +9112,8 @@
           "success": true,
           "steps": 56,
           "total_reward": 6.25,
-          "prepare_seconds": 3.131998,
-          "mean_act_ms": 0.0055,
+          "prepare_seconds": 5.398466,
+          "mean_act_ms": 0.008889,
           "trajectory": []
         },
         {
@@ -9156,8 +9123,8 @@
           "success": true,
           "steps": 63,
           "total_reward": 3.05,
-          "prepare_seconds": 3.095978,
-          "mean_act_ms": 0.004412,
+          "prepare_seconds": 5.325873,
+          "mean_act_ms": 0.010954,
           "trajectory": []
         },
         {
@@ -9167,8 +9134,8 @@
           "success": true,
           "steps": 59,
           "total_reward": 5.45,
-          "prepare_seconds": 3.170498,
-          "mean_act_ms": 0.003376,
+          "prepare_seconds": 5.30137,
+          "mean_act_ms": 0.004313,
           "trajectory": []
         }
       ]
@@ -9181,7 +9148,7 @@
       "mean_reward": -12.52,
       "mean_steps": 90.3,
       "mean_steps_successful": 86.14,
-      "mean_prepare_seconds": 5.042671,
+      "mean_prepare_seconds": 6.353929,
       "results": [
         {
           "map": "06_long_return",
@@ -9190,8 +9157,8 @@
           "success": false,
           "steps": 100,
           "total_reward": -26.8,
-          "prepare_seconds": 5.105753,
-          "mean_act_ms": 0.008448,
+          "prepare_seconds": 6.099127,
+          "mean_act_ms": 0.009168,
           "trajectory": [
             {
               "position": [
@@ -10313,8 +10280,8 @@
           "success": true,
           "steps": 78,
           "total_reward": -4.95,
-          "prepare_seconds": 5.087341,
-          "mean_act_ms": 0.013368,
+          "prepare_seconds": 6.033895,
+          "mean_act_ms": 0.008704,
           "trajectory": []
         },
         {
@@ -10324,8 +10291,8 @@
           "success": false,
           "steps": 100,
           "total_reward": -24.45,
-          "prepare_seconds": 5.16662,
-          "mean_act_ms": 0.007022,
+          "prepare_seconds": 5.910118,
+          "mean_act_ms": 0.00985,
           "trajectory": []
         },
         {
@@ -10335,8 +10302,8 @@
           "success": false,
           "steps": 100,
           "total_reward": -24.1,
-          "prepare_seconds": 5.242086,
-          "mean_act_ms": 0.004571,
+          "prepare_seconds": 5.959019,
+          "mean_act_ms": 0.004717,
           "trajectory": []
         },
         {
@@ -10346,8 +10313,8 @@
           "success": true,
           "steps": 85,
           "total_reward": -8.15,
-          "prepare_seconds": 5.204444,
-          "mean_act_ms": 0.006131,
+          "prepare_seconds": 5.957406,
+          "mean_act_ms": 0.006737,
           "trajectory": []
         },
         {
@@ -10357,8 +10324,8 @@
           "success": true,
           "steps": 96,
           "total_reward": -12.75,
-          "prepare_seconds": 4.92977,
-          "mean_act_ms": 0.008059,
+          "prepare_seconds": 6.313869,
+          "mean_act_ms": 0.019325,
           "trajectory": []
         },
         {
@@ -10368,8 +10335,8 @@
           "success": true,
           "steps": 97,
           "total_reward": -13.35,
-          "prepare_seconds": 4.889344,
-          "mean_act_ms": 0.004927,
+          "prepare_seconds": 6.688273,
+          "mean_act_ms": 0.009021,
           "trajectory": []
         },
         {
@@ -10379,8 +10346,8 @@
           "success": true,
           "steps": 81,
           "total_reward": -3.75,
-          "prepare_seconds": 4.931755,
-          "mean_act_ms": 0.006713,
+          "prepare_seconds": 6.811771,
+          "mean_act_ms": 0.009767,
           "trajectory": []
         },
         {
@@ -10390,8 +10357,8 @@
           "success": true,
           "steps": 88,
           "total_reward": -3.95,
-          "prepare_seconds": 4.990941,
-          "mean_act_ms": 0.007622,
+          "prepare_seconds": 6.872988,
+          "mean_act_ms": 0.009255,
           "trajectory": []
         },
         {
@@ -10401,8 +10368,8 @@
           "success": true,
           "steps": 78,
           "total_reward": -2.95,
-          "prepare_seconds": 4.878657,
-          "mean_act_ms": 0.003848,
+          "prepare_seconds": 6.892825,
+          "mean_act_ms": 0.010927,
           "trajectory": []
         }
       ]
@@ -10415,7 +10382,7 @@
       "mean_reward": 9.35,
       "mean_steps": 58,
       "mean_steps_successful": 58,
-      "mean_prepare_seconds": 3.928787,
+      "mean_prepare_seconds": 4.71542,
       "results": [
         {
           "map": "07_deep_detours",
@@ -10424,8 +10391,8 @@
           "success": true,
           "steps": 58,
           "total_reward": 9.35,
-          "prepare_seconds": 4.014059,
-          "mean_act_ms": 0.004107,
+          "prepare_seconds": 5.193018,
+          "mean_act_ms": 0.004176,
           "trajectory": [
             {
               "position": [
@@ -11085,8 +11052,8 @@
           "success": true,
           "steps": 58,
           "total_reward": 9.35,
-          "prepare_seconds": 3.951193,
-          "mean_act_ms": 0.008388,
+          "prepare_seconds": 4.778848,
+          "mean_act_ms": 0.008224,
           "trajectory": []
         },
         {
@@ -11096,8 +11063,8 @@
           "success": true,
           "steps": 58,
           "total_reward": 9.35,
-          "prepare_seconds": 3.91545,
-          "mean_act_ms": 0.004394,
+          "prepare_seconds": 4.873361,
+          "mean_act_ms": 0.008165,
           "trajectory": []
         },
         {
@@ -11107,8 +11074,8 @@
           "success": true,
           "steps": 58,
           "total_reward": 9.35,
-          "prepare_seconds": 3.977266,
-          "mean_act_ms": 0.005733,
+          "prepare_seconds": 4.775042,
+          "mean_act_ms": 0.004459,
           "trajectory": []
         },
         {
@@ -11118,8 +11085,8 @@
           "success": true,
           "steps": 58,
           "total_reward": 9.35,
-          "prepare_seconds": 4.035206,
-          "mean_act_ms": 0.00468,
+          "prepare_seconds": 4.86021,
+          "mean_act_ms": 0.005584,
           "trajectory": []
         },
         {
@@ -11129,8 +11096,8 @@
           "success": true,
           "steps": 58,
           "total_reward": 9.35,
-          "prepare_seconds": 3.882377,
-          "mean_act_ms": 0.005894,
+          "prepare_seconds": 4.526438,
+          "mean_act_ms": 0.009663,
           "trajectory": []
         },
         {
@@ -11140,8 +11107,8 @@
           "success": true,
           "steps": 58,
           "total_reward": 9.35,
-          "prepare_seconds": 3.862455,
-          "mean_act_ms": 0.007304,
+          "prepare_seconds": 4.478084,
+          "mean_act_ms": 0.008305,
           "trajectory": []
         },
         {
@@ -11151,8 +11118,8 @@
           "success": true,
           "steps": 58,
           "total_reward": 9.35,
-          "prepare_seconds": 3.962066,
-          "mean_act_ms": 0.004293,
+          "prepare_seconds": 4.503899,
+          "mean_act_ms": 0.007685,
           "trajectory": []
         },
         {
@@ -11162,8 +11129,8 @@
           "success": true,
           "steps": 58,
           "total_reward": 9.35,
-          "prepare_seconds": 3.873673,
-          "mean_act_ms": 0.004165,
+          "prepare_seconds": 4.596919,
+          "mean_act_ms": 0.009312,
           "trajectory": []
         },
         {
@@ -11173,8 +11140,8 @@
           "success": true,
           "steps": 58,
           "total_reward": 9.35,
-          "prepare_seconds": 3.814128,
-          "mean_act_ms": 0.008729,
+          "prepare_seconds": 4.568376,
+          "mean_act_ms": 0.007057,
           "trajectory": []
         }
       ]
@@ -11187,7 +11154,7 @@
       "mean_reward": 0.23,
       "mean_steps": 77.7,
       "mean_steps_successful": 77.7,
-      "mean_prepare_seconds": 3.763782,
+      "mean_prepare_seconds": 5.765197,
       "results": [
         {
           "map": "07_deep_detours",
@@ -11196,8 +11163,8 @@
           "success": true,
           "steps": 85,
           "total_reward": -3.85,
-          "prepare_seconds": 3.708689,
-          "mean_act_ms": 0.003682,
+          "prepare_seconds": 5.27562,
+          "mean_act_ms": 0.008504,
           "trajectory": [
             {
               "position": [
@@ -12154,8 +12121,8 @@
           "success": true,
           "steps": 71,
           "total_reward": 2.55,
-          "prepare_seconds": 3.743302,
-          "mean_act_ms": 0.007335,
+          "prepare_seconds": 5.474578,
+          "mean_act_ms": 0.010225,
           "trajectory": []
         },
         {
@@ -12165,8 +12132,8 @@
           "success": true,
           "steps": 81,
           "total_reward": -1.45,
-          "prepare_seconds": 3.776416,
-          "mean_act_ms": 0.006769,
+          "prepare_seconds": 5.917801,
+          "mean_act_ms": 0.009603,
           "trajectory": []
         },
         {
@@ -12176,8 +12143,8 @@
           "success": true,
           "steps": 91,
           "total_reward": -3.45,
-          "prepare_seconds": 3.682261,
-          "mean_act_ms": 0.007039,
+          "prepare_seconds": 5.810955,
+          "mean_act_ms": 0.011311,
           "trajectory": []
         },
         {
@@ -12187,8 +12154,8 @@
           "success": true,
           "steps": 79,
           "total_reward": -0.25,
-          "prepare_seconds": 3.75795,
-          "mean_act_ms": 0.007046,
+          "prepare_seconds": 6.060039,
+          "mean_act_ms": 0.009284,
           "trajectory": []
         },
         {
@@ -12198,8 +12165,8 @@
           "success": true,
           "steps": 79,
           "total_reward": -0.25,
-          "prepare_seconds": 3.765993,
-          "mean_act_ms": 0.00734,
+          "prepare_seconds": 6.054285,
+          "mean_act_ms": 0.00961,
           "trajectory": []
         },
         {
@@ -12209,8 +12176,8 @@
           "success": true,
           "steps": 78,
           "total_reward": 0.35,
-          "prepare_seconds": 3.767919,
-          "mean_act_ms": 0.003601,
+          "prepare_seconds": 6.014759,
+          "mean_act_ms": 0.007247,
           "trajectory": []
         },
         {
@@ -12220,8 +12187,8 @@
           "success": true,
           "steps": 69,
           "total_reward": 3.75,
-          "prepare_seconds": 3.814232,
-          "mean_act_ms": 0.007254,
+          "prepare_seconds": 5.684162,
+          "mean_act_ms": 0.007116,
           "trajectory": []
         },
         {
@@ -12231,8 +12198,8 @@
           "success": true,
           "steps": 75,
           "total_reward": 1.15,
-          "prepare_seconds": 3.811128,
-          "mean_act_ms": 0.003528,
+          "prepare_seconds": 5.799734,
+          "mean_act_ms": 0.008714,
           "trajectory": []
         },
         {
@@ -12242,8 +12209,8 @@
           "success": true,
           "steps": 69,
           "total_reward": 3.75,
-          "prepare_seconds": 3.809926,
-          "mean_act_ms": 0.003821,
+          "prepare_seconds": 5.560041,
+          "mean_act_ms": 0.009754,
           "trajectory": []
         }
       ]
@@ -12252,11 +12219,11 @@
       "map": "07_deep_detours",
       "slip_probability": 0.4,
       "episodes": 10,
-      "success_rate": 0.5,
-      "mean_reward": -17.18,
-      "mean_steps": 97.9,
-      "mean_steps_successful": 95.8,
-      "mean_prepare_seconds": 5.224533,
+      "success_rate": 0.3,
+      "mean_reward": -20.135,
+      "mean_steps": 99.4,
+      "mean_steps_successful": 98,
+      "mean_prepare_seconds": 6.505148,
       "results": [
         {
           "map": "07_deep_detours",
@@ -12265,8 +12232,8 @@
           "success": false,
           "steps": 100,
           "total_reward": -27.3,
-          "prepare_seconds": 5.26354,
-          "mean_act_ms": 0.003982,
+          "prepare_seconds": 6.239043,
+          "mean_act_ms": 0.005517,
           "trajectory": [
             {
               "position": [
@@ -13386,10 +13353,10 @@
           "seed": 1,
           "slip_probability": 0.4,
           "success": true,
-          "steps": 99,
-          "total_reward": -11.25,
-          "prepare_seconds": 5.323648,
-          "mean_act_ms": 0.005501,
+          "steps": 98,
+          "total_reward": -10.65,
+          "prepare_seconds": 6.314324,
+          "mean_act_ms": 0.007971,
           "trajectory": []
         },
         {
@@ -13399,8 +13366,8 @@
           "success": false,
           "steps": 100,
           "total_reward": -23.65,
-          "prepare_seconds": 5.19651,
-          "mean_act_ms": 0.007742,
+          "prepare_seconds": 6.717812,
+          "mean_act_ms": 0.007969,
           "trajectory": []
         },
         {
@@ -13410,19 +13377,19 @@
           "success": false,
           "steps": 100,
           "total_reward": -26.7,
-          "prepare_seconds": 5.221217,
-          "mean_act_ms": 0.004105,
+          "prepare_seconds": 6.730713,
+          "mean_act_ms": 0.008978,
           "trajectory": []
         },
         {
           "map": "07_deep_detours",
           "seed": 4,
           "slip_probability": 0.4,
-          "success": true,
-          "steps": 98,
-          "total_reward": -11.65,
-          "prepare_seconds": 5.171402,
-          "mean_act_ms": 0.004184,
+          "success": false,
+          "steps": 100,
+          "total_reward": -23.8,
+          "prepare_seconds": 6.801565,
+          "mean_act_ms": 0.008545,
           "trajectory": []
         },
         {
@@ -13432,8 +13399,8 @@
           "success": false,
           "steps": 100,
           "total_reward": -26.1,
-          "prepare_seconds": 5.214636,
-          "mean_act_ms": 0.007194,
+          "prepare_seconds": 6.566778,
+          "mean_act_ms": 0.008403,
           "trajectory": []
         },
         {
@@ -13443,8 +13410,8 @@
           "success": false,
           "steps": 100,
           "total_reward": -24.4,
-          "prepare_seconds": 5.290926,
-          "mean_act_ms": 0.006513,
+          "prepare_seconds": 6.557579,
+          "mean_act_ms": 0.007949,
           "trajectory": []
         },
         {
@@ -13454,8 +13421,8 @@
           "success": true,
           "steps": 96,
           "total_reward": -7.45,
-          "prepare_seconds": 5.162691,
-          "mean_act_ms": 0.008724,
+          "prepare_seconds": 6.334723,
+          "mean_act_ms": 0.006675,
           "trajectory": []
         },
         {
@@ -13463,21 +13430,21 @@
           "seed": 8,
           "slip_probability": 0.4,
           "success": true,
-          "steps": 93,
-          "total_reward": -6.65,
-          "prepare_seconds": 5.232417,
-          "mean_act_ms": 0.005601,
+          "steps": 100,
+          "total_reward": -10.85,
+          "prepare_seconds": 6.415521,
+          "mean_act_ms": 0.006864,
           "trajectory": []
         },
         {
           "map": "07_deep_detours",
           "seed": 9,
           "slip_probability": 0.4,
-          "success": true,
-          "steps": 93,
-          "total_reward": -6.65,
-          "prepare_seconds": 5.168346,
-          "mean_act_ms": 0.004144,
+          "success": false,
+          "steps": 100,
+          "total_reward": -20.45,
+          "prepare_seconds": 6.373425,
+          "mean_act_ms": 0.004839,
           "trajectory": []
         }
       ]
@@ -13490,7 +13457,7 @@
       "mean_reward": 8.05,
       "mean_steps": 68,
       "mean_steps_successful": 68,
-      "mean_prepare_seconds": 4.259457,
+      "mean_prepare_seconds": 5.224825,
       "results": [
         {
           "map": "08_tight_budget",
@@ -13499,8 +13466,8 @@
           "success": true,
           "steps": 68,
           "total_reward": 8.05,
-          "prepare_seconds": 4.249059,
-          "mean_act_ms": 0.005536,
+          "prepare_seconds": 5.020905,
+          "mean_act_ms": 0.003824,
           "trajectory": [
             {
               "position": [
@@ -14270,8 +14237,8 @@
           "success": true,
           "steps": 68,
           "total_reward": 8.05,
-          "prepare_seconds": 4.25423,
-          "mean_act_ms": 0.004097,
+          "prepare_seconds": 5.037842,
+          "mean_act_ms": 0.008004,
           "trajectory": []
         },
         {
@@ -14281,8 +14248,8 @@
           "success": true,
           "steps": 68,
           "total_reward": 8.05,
-          "prepare_seconds": 4.22816,
-          "mean_act_ms": 0.005033,
+          "prepare_seconds": 5.44742,
+          "mean_act_ms": 0.006452,
           "trajectory": []
         },
         {
@@ -14292,8 +14259,8 @@
           "success": true,
           "steps": 68,
           "total_reward": 8.05,
-          "prepare_seconds": 4.244451,
-          "mean_act_ms": 0.00428,
+          "prepare_seconds": 5.434917,
+          "mean_act_ms": 0.008192,
           "trajectory": []
         },
         {
@@ -14303,8 +14270,8 @@
           "success": true,
           "steps": 68,
           "total_reward": 8.05,
-          "prepare_seconds": 4.219763,
-          "mean_act_ms": 0.008139,
+          "prepare_seconds": 5.408663,
+          "mean_act_ms": 0.004318,
           "trajectory": []
         },
         {
@@ -14314,8 +14281,8 @@
           "success": true,
           "steps": 68,
           "total_reward": 8.05,
-          "prepare_seconds": 4.290256,
-          "mean_act_ms": 0.004416,
+          "prepare_seconds": 5.216466,
+          "mean_act_ms": 0.006902,
           "trajectory": []
         },
         {
@@ -14325,8 +14292,8 @@
           "success": true,
           "steps": 68,
           "total_reward": 8.05,
-          "prepare_seconds": 4.359193,
-          "mean_act_ms": 0.005345,
+          "prepare_seconds": 5.330556,
+          "mean_act_ms": 0.009039,
           "trajectory": []
         },
         {
@@ -14336,8 +14303,8 @@
           "success": true,
           "steps": 68,
           "total_reward": 8.05,
-          "prepare_seconds": 4.276526,
-          "mean_act_ms": 0.007545,
+          "prepare_seconds": 5.100634,
+          "mean_act_ms": 0.008211,
           "trajectory": []
         },
         {
@@ -14347,8 +14314,8 @@
           "success": true,
           "steps": 68,
           "total_reward": 8.05,
-          "prepare_seconds": 4.210984,
-          "mean_act_ms": 0.004153,
+          "prepare_seconds": 5.113301,
+          "mean_act_ms": 0.008993,
           "trajectory": []
         },
         {
@@ -14358,8 +14325,8 @@
           "success": true,
           "steps": 68,
           "total_reward": 8.05,
-          "prepare_seconds": 4.261953,
-          "mean_act_ms": 0.007939,
+          "prepare_seconds": 5.137543,
+          "mean_act_ms": 0.008018,
           "trajectory": []
         }
       ]
@@ -14372,7 +14339,7 @@
       "mean_reward": -4.555,
       "mean_steps": 93.3,
       "mean_steps_successful": 91.62,
-      "mean_prepare_seconds": 4.381854,
+      "mean_prepare_seconds": 5.787641,
       "results": [
         {
           "map": "08_tight_budget",
@@ -14381,8 +14348,8 @@
           "success": true,
           "steps": 100,
           "total_reward": -9.15,
-          "prepare_seconds": 4.220849,
-          "mean_act_ms": 0.006189,
+          "prepare_seconds": 5.894786,
+          "mean_act_ms": 0.009038,
           "trajectory": [
             {
               "position": [
@@ -15504,8 +15471,8 @@
           "success": true,
           "steps": 87,
           "total_reward": -0.35,
-          "prepare_seconds": 4.309885,
-          "mean_act_ms": 0.003423,
+          "prepare_seconds": 5.885884,
+          "mean_act_ms": 0.008411,
           "trajectory": []
         },
         {
@@ -15515,8 +15482,8 @@
           "success": true,
           "steps": 99,
           "total_reward": -4.55,
-          "prepare_seconds": 4.35407,
-          "mean_act_ms": 0.003545,
+          "prepare_seconds": 5.827252,
+          "mean_act_ms": 0.010989,
           "trajectory": []
         },
         {
@@ -15526,8 +15493,8 @@
           "success": false,
           "steps": 100,
           "total_reward": -16.75,
-          "prepare_seconds": 4.428611,
-          "mean_act_ms": 0.005803,
+          "prepare_seconds": 5.71835,
+          "mean_act_ms": 0.003968,
           "trajectory": []
         },
         {
@@ -15537,8 +15504,8 @@
           "success": true,
           "steps": 97,
           "total_reward": -3.35,
-          "prepare_seconds": 4.251714,
-          "mean_act_ms": 0.006633,
+          "prepare_seconds": 5.723759,
+          "mean_act_ms": 0.010386,
           "trajectory": []
         },
         {
@@ -15548,8 +15515,8 @@
           "success": false,
           "steps": 100,
           "total_reward": -11.8,
-          "prepare_seconds": 4.396534,
-          "mean_act_ms": 0.004288,
+          "prepare_seconds": 5.733259,
+          "mean_act_ms": 0.007861,
           "trajectory": []
         },
         {
@@ -15559,8 +15526,8 @@
           "success": true,
           "steps": 95,
           "total_reward": -2.15,
-          "prepare_seconds": 4.421629,
-          "mean_act_ms": 0.005533,
+          "prepare_seconds": 5.758983,
+          "mean_act_ms": 0.00823,
           "trajectory": []
         },
         {
@@ -15570,8 +15537,8 @@
           "success": true,
           "steps": 82,
           "total_reward": 1.65,
-          "prepare_seconds": 4.427411,
-          "mean_act_ms": 0.003753,
+          "prepare_seconds": 5.761865,
+          "mean_act_ms": 0.004686,
           "trajectory": []
         },
         {
@@ -15581,8 +15548,8 @@
           "success": true,
           "steps": 87,
           "total_reward": -0.35,
-          "prepare_seconds": 4.504382,
-          "mean_act_ms": 0.006467,
+          "prepare_seconds": 5.699249,
+          "mean_act_ms": 0.005916,
           "trajectory": []
         },
         {
@@ -15592,8 +15559,8 @@
           "success": true,
           "steps": 86,
           "total_reward": 1.25,
-          "prepare_seconds": 4.503452,
-          "mean_act_ms": 0.005523,
+          "prepare_seconds": 5.873019,
+          "mean_act_ms": 0.008875,
           "trajectory": []
         }
       ]
@@ -15606,7 +15573,7 @@
       "mean_reward": -22.945,
       "mean_steps": 100,
       "mean_steps_successful": null,
-      "mean_prepare_seconds": 8.210508,
+      "mean_prepare_seconds": 6.54904,
       "results": [
         {
           "map": "08_tight_budget",
@@ -15615,8 +15582,8 @@
           "success": false,
           "steps": 100,
           "total_reward": -28.95,
-          "prepare_seconds": 9.354164,
-          "mean_act_ms": 0.014721,
+          "prepare_seconds": 6.201903,
+          "mean_act_ms": 0.006822,
           "trajectory": [
             {
               "position": [
@@ -16738,8 +16705,8 @@
           "success": false,
           "steps": 100,
           "total_reward": -21.7,
-          "prepare_seconds": 9.370309,
-          "mean_act_ms": 0.010068,
+          "prepare_seconds": 6.374461,
+          "mean_act_ms": 0.007329,
           "trajectory": []
         },
         {
@@ -16749,8 +16716,8 @@
           "success": false,
           "steps": 100,
           "total_reward": -23.7,
-          "prepare_seconds": 9.595945,
-          "mean_act_ms": 0.007252,
+          "prepare_seconds": 6.371847,
+          "mean_act_ms": 0.006687,
           "trajectory": []
         },
         {
@@ -16760,8 +16727,8 @@
           "success": false,
           "steps": 100,
           "total_reward": -26.95,
-          "prepare_seconds": 9.87573,
-          "mean_act_ms": 0.010562,
+          "prepare_seconds": 6.538091,
+          "mean_act_ms": 0.005983,
           "trajectory": []
         },
         {
@@ -16771,8 +16738,8 @@
           "success": false,
           "steps": 100,
           "total_reward": -22.35,
-          "prepare_seconds": 9.764172,
-          "mean_act_ms": 0.009333,
+          "prepare_seconds": 6.275497,
+          "mean_act_ms": 0.006403,
           "trajectory": []
         },
         {
@@ -16782,8 +16749,8 @@
           "success": false,
           "steps": 100,
           "total_reward": -25.3,
-          "prepare_seconds": 6.996005,
-          "mean_act_ms": 0.005625,
+          "prepare_seconds": 6.3316,
+          "mean_act_ms": 0.00705,
           "trajectory": []
         },
         {
@@ -16793,8 +16760,8 @@
           "success": false,
           "steps": 100,
           "total_reward": -24.3,
-          "prepare_seconds": 6.950067,
-          "mean_act_ms": 0.004361,
+          "prepare_seconds": 6.621914,
+          "mean_act_ms": 0.006617,
           "trajectory": []
         },
         {
@@ -16804,8 +16771,8 @@
           "success": false,
           "steps": 100,
           "total_reward": -19.05,
-          "prepare_seconds": 6.797466,
-          "mean_act_ms": 0.005966,
+          "prepare_seconds": 6.969749,
+          "mean_act_ms": 0.009488,
           "trajectory": []
         },
         {
@@ -16815,8 +16782,8 @@
           "success": false,
           "steps": 100,
           "total_reward": -18.75,
-          "prepare_seconds": 6.718555,
-          "mean_act_ms": 0.003968,
+          "prepare_seconds": 6.844361,
+          "mean_act_ms": 0.008486,
           "trajectory": []
         },
         {
@@ -16826,8 +16793,8 @@
           "success": false,
           "steps": 100,
           "total_reward": -18.4,
-          "prepare_seconds": 6.682672,
-          "mean_act_ms": 0.008471,
+          "prepare_seconds": 6.960979,
+          "mean_act_ms": 0.007616,
           "trajectory": []
         }
       ]
@@ -16840,7 +16807,7 @@
       "mean_reward": 8.15,
       "mean_steps": 82,
       "mean_steps_successful": 82,
-      "mean_prepare_seconds": 4.681917,
+      "mean_prepare_seconds": 5.805435,
       "results": [
         {
           "map": "09_extreme_maze",
@@ -16849,8 +16816,8 @@
           "success": true,
           "steps": 82,
           "total_reward": 8.15,
-          "prepare_seconds": 4.701556,
-          "mean_act_ms": 0.007027,
+          "prepare_seconds": 5.779627,
+          "mean_act_ms": 0.0065,
           "trajectory": [
             {
               "position": [
@@ -17774,8 +17741,8 @@
           "success": true,
           "steps": 82,
           "total_reward": 8.15,
-          "prepare_seconds": 4.742668,
-          "mean_act_ms": 0.003738,
+          "prepare_seconds": 5.704198,
+          "mean_act_ms": 0.008115,
           "trajectory": []
         },
         {
@@ -17785,8 +17752,8 @@
           "success": true,
           "steps": 82,
           "total_reward": 8.15,
-          "prepare_seconds": 4.695225,
-          "mean_act_ms": 0.006248,
+          "prepare_seconds": 6.010538,
+          "mean_act_ms": 0.00795,
           "trajectory": []
         },
         {
@@ -17796,8 +17763,8 @@
           "success": true,
           "steps": 82,
           "total_reward": 8.15,
-          "prepare_seconds": 4.702159,
-          "mean_act_ms": 0.006489,
+          "prepare_seconds": 5.953908,
+          "mean_act_ms": 0.008224,
           "trajectory": []
         },
         {
@@ -17807,8 +17774,8 @@
           "success": true,
           "steps": 82,
           "total_reward": 8.15,
-          "prepare_seconds": 4.603293,
-          "mean_act_ms": 0.008897,
+          "prepare_seconds": 6.030955,
+          "mean_act_ms": 0.009324,
           "trajectory": []
         },
         {
@@ -17818,8 +17785,8 @@
           "success": true,
           "steps": 82,
           "total_reward": 8.15,
-          "prepare_seconds": 4.709475,
-          "mean_act_ms": 0.003936,
+          "prepare_seconds": 5.878748,
+          "mean_act_ms": 0.003866,
           "trajectory": []
         },
         {
@@ -17829,8 +17796,8 @@
           "success": true,
           "steps": 82,
           "total_reward": 8.15,
-          "prepare_seconds": 4.729684,
-          "mean_act_ms": 0.004145,
+          "prepare_seconds": 5.660656,
+          "mean_act_ms": 0.003968,
           "trajectory": []
         },
         {
@@ -17840,8 +17807,8 @@
           "success": true,
           "steps": 82,
           "total_reward": 8.15,
-          "prepare_seconds": 4.619235,
-          "mean_act_ms": 0.008801,
+          "prepare_seconds": 5.617226,
+          "mean_act_ms": 0.007438,
           "trajectory": []
         },
         {
@@ -17851,8 +17818,8 @@
           "success": true,
           "steps": 82,
           "total_reward": 8.15,
-          "prepare_seconds": 4.594508,
-          "mean_act_ms": 0.008143,
+          "prepare_seconds": 5.70353,
+          "mean_act_ms": 0.004035,
           "trajectory": []
         },
         {
@@ -17862,8 +17829,8 @@
           "success": true,
           "steps": 82,
           "total_reward": 8.15,
-          "prepare_seconds": 4.721365,
-          "mean_act_ms": 0.008361,
+          "prepare_seconds": 5.714961,
+          "mean_act_ms": 0.007872,
           "trajectory": []
         }
       ]
@@ -17876,7 +17843,7 @@
       "mean_reward": -12.545,
       "mean_steps": 99.7,
       "mean_steps_successful": 97,
-      "mean_prepare_seconds": 4.840407,
+      "mean_prepare_seconds": 7.344851,
       "results": [
         {
           "map": "09_extreme_maze",
@@ -17885,8 +17852,8 @@
           "success": false,
           "steps": 100,
           "total_reward": -18.2,
-          "prepare_seconds": 4.820759,
-          "mean_act_ms": 0.006914,
+          "prepare_seconds": 6.164356,
+          "mean_act_ms": 0.007919,
           "trajectory": [
             {
               "position": [
@@ -19008,8 +18975,8 @@
           "success": false,
           "steps": 100,
           "total_reward": -13.25,
-          "prepare_seconds": 4.922435,
-          "mean_act_ms": 0.006138,
+          "prepare_seconds": 6.484567,
+          "mean_act_ms": 0.007962,
           "trajectory": []
         },
         {
@@ -19019,8 +18986,8 @@
           "success": false,
           "steps": 100,
           "total_reward": -14.95,
-          "prepare_seconds": 5.113031,
-          "mean_act_ms": 0.003609,
+          "prepare_seconds": 7.462575,
+          "mean_act_ms": 0.008829,
           "trajectory": []
         },
         {
@@ -19030,8 +18997,8 @@
           "success": false,
           "steps": 100,
           "total_reward": -16.85,
-          "prepare_seconds": 5.066581,
-          "mean_act_ms": 0.004707,
+          "prepare_seconds": 7.42219,
+          "mean_act_ms": 0.00732,
           "trajectory": []
         },
         {
@@ -19041,8 +19008,8 @@
           "success": false,
           "steps": 100,
           "total_reward": -12.95,
-          "prepare_seconds": 5.073985,
-          "mean_act_ms": 0.003789,
+          "prepare_seconds": 7.607523,
+          "mean_act_ms": 0.004749,
           "trajectory": []
         },
         {
@@ -19052,8 +19019,8 @@
           "success": false,
           "steps": 100,
           "total_reward": -12.6,
-          "prepare_seconds": 4.924378,
-          "mean_act_ms": 0.004188,
+          "prepare_seconds": 7.843108,
+          "mean_act_ms": 0.006725,
           "trajectory": []
         },
         {
@@ -19063,8 +19030,8 @@
           "success": false,
           "steps": 100,
           "total_reward": -12.6,
-          "prepare_seconds": 4.625356,
-          "mean_act_ms": 0.008395,
+          "prepare_seconds": 7.965919,
+          "mean_act_ms": 0.008468,
           "trajectory": []
         },
         {
@@ -19074,8 +19041,8 @@
           "success": false,
           "steps": 100,
           "total_reward": -11.95,
-          "prepare_seconds": 4.606846,
-          "mean_act_ms": 0.003626,
+          "prepare_seconds": 7.543297,
+          "mean_act_ms": 0.010298,
           "trajectory": []
         },
         {
@@ -19085,8 +19052,8 @@
           "success": false,
           "steps": 100,
           "total_reward": -11.25,
-          "prepare_seconds": 4.595602,
-          "mean_act_ms": 0.006144,
+          "prepare_seconds": 7.514586,
+          "mean_act_ms": 0.007835,
           "trajectory": []
         },
         {
@@ -19096,8 +19063,8 @@
           "success": true,
           "steps": 97,
           "total_reward": -0.85,
-          "prepare_seconds": 4.655095,
-          "mean_act_ms": 0.004155,
+          "prepare_seconds": 7.44039,
+          "mean_act_ms": 0.007936,
           "trajectory": []
         }
       ]
@@ -19110,7 +19077,7 @@
       "mean_reward": -22.365,
       "mean_steps": 100,
       "mean_steps_successful": null,
-      "mean_prepare_seconds": 5.710151,
+      "mean_prepare_seconds": 6.918928,
       "results": [
         {
           "map": "09_extreme_maze",
@@ -19119,8 +19086,8 @@
           "success": false,
           "steps": 100,
           "total_reward": -27.6,
-          "prepare_seconds": 5.820808,
-          "mean_act_ms": 0.004623,
+          "prepare_seconds": 7.603545,
+          "mean_act_ms": 0.00992,
           "trajectory": [
             {
               "position": [
@@ -20242,8 +20209,8 @@
           "success": false,
           "steps": 100,
           "total_reward": -20.85,
-          "prepare_seconds": 5.980357,
-          "mean_act_ms": 0.005121,
+          "prepare_seconds": 7.409875,
+          "mean_act_ms": 0.003752,
           "trajectory": []
         },
         {
@@ -20253,8 +20220,8 @@
           "success": false,
           "steps": 100,
           "total_reward": -25.15,
-          "prepare_seconds": 5.769985,
-          "mean_act_ms": 0.007117,
+          "prepare_seconds": 7.226128,
+          "mean_act_ms": 0.007384,
           "trajectory": []
         },
         {
@@ -20264,8 +20231,8 @@
           "success": false,
           "steps": 100,
           "total_reward": -25.6,
-          "prepare_seconds": 5.871594,
-          "mean_act_ms": 0.005713,
+          "prepare_seconds": 7.251517,
+          "mean_act_ms": 0.007889,
           "trajectory": []
         },
         {
@@ -20275,8 +20242,8 @@
           "success": false,
           "steps": 100,
           "total_reward": -22.5,
-          "prepare_seconds": 5.777994,
-          "mean_act_ms": 0.00744,
+          "prepare_seconds": 7.115894,
+          "mean_act_ms": 0.005903,
           "trajectory": []
         },
         {
@@ -20286,8 +20253,8 @@
           "success": false,
           "steps": 100,
           "total_reward": -24.2,
-          "prepare_seconds": 5.616008,
-          "mean_act_ms": 0.005554,
+          "prepare_seconds": 6.818949,
+          "mean_act_ms": 0.006783,
           "trajectory": []
         },
         {
@@ -20297,8 +20264,8 @@
           "success": false,
           "steps": 100,
           "total_reward": -23.2,
-          "prepare_seconds": 5.616334,
-          "mean_act_ms": 0.00796,
+          "prepare_seconds": 6.688333,
+          "mean_act_ms": 0.006231,
           "trajectory": []
         },
         {
@@ -20308,8 +20275,8 @@
           "success": false,
           "steps": 100,
           "total_reward": -17.85,
-          "prepare_seconds": 5.596072,
-          "mean_act_ms": 0.006914,
+          "prepare_seconds": 6.336517,
+          "mean_act_ms": 0.008535,
           "trajectory": []
         },
         {
@@ -20319,8 +20286,8 @@
           "success": false,
           "steps": 100,
           "total_reward": -16.85,
-          "prepare_seconds": 5.553956,
-          "mean_act_ms": 0.004133,
+          "prepare_seconds": 6.323601,
+          "mean_act_ms": 0.006259,
           "trajectory": []
         },
         {
@@ -20330,8 +20297,8 @@
           "success": false,
           "steps": 100,
           "total_reward": -19.85,
-          "prepare_seconds": 5.498403,
-          "mean_act_ms": 0.004704,
+          "prepare_seconds": 6.41492,
+          "mean_act_ms": 0.008683,
           "trajectory": []
         }
       ]
@@ -20344,7 +20311,7 @@
       "mean_reward": 6.95,
       "mean_steps": 94,
       "mean_steps_successful": 94,
-      "mean_prepare_seconds": 5.132494,
+      "mean_prepare_seconds": 5.656468,
       "results": [
         {
           "map": "10_near_timeout",
@@ -20353,8 +20320,8 @@
           "success": true,
           "steps": 94,
           "total_reward": 6.95,
-          "prepare_seconds": 4.894472,
-          "mean_act_ms": 0.003818,
+          "prepare_seconds": 5.673443,
+          "mean_act_ms": 0.006344,
           "trajectory": [
             {
               "position": [
@@ -21410,8 +21377,8 @@
           "success": true,
           "steps": 94,
           "total_reward": 6.95,
-          "prepare_seconds": 5.013184,
-          "mean_act_ms": 0.008666,
+          "prepare_seconds": 5.553859,
+          "mean_act_ms": 0.004359,
           "trajectory": []
         },
         {
@@ -21421,8 +21388,8 @@
           "success": true,
           "steps": 94,
           "total_reward": 6.95,
-          "prepare_seconds": 4.998694,
-          "mean_act_ms": 0.003899,
+          "prepare_seconds": 5.744768,
+          "mean_act_ms": 0.007552,
           "trajectory": []
         },
         {
@@ -21432,8 +21399,8 @@
           "success": true,
           "steps": 94,
           "total_reward": 6.95,
-          "prepare_seconds": 4.889525,
-          "mean_act_ms": 0.008696,
+          "prepare_seconds": 5.665389,
+          "mean_act_ms": 0.007897,
           "trajectory": []
         },
         {
@@ -21443,8 +21410,8 @@
           "success": true,
           "steps": 94,
           "total_reward": 6.95,
-          "prepare_seconds": 4.986261,
-          "mean_act_ms": 0.007494,
+          "prepare_seconds": 5.700151,
+          "mean_act_ms": 0.007544,
           "trajectory": []
         },
         {
@@ -21454,8 +21421,8 @@
           "success": true,
           "steps": 94,
           "total_reward": 6.95,
-          "prepare_seconds": 5.329982,
-          "mean_act_ms": 0.010079,
+          "prepare_seconds": 5.600172,
+          "mean_act_ms": 0.007699,
           "trajectory": []
         },
         {
@@ -21465,8 +21432,8 @@
           "success": true,
           "steps": 94,
           "total_reward": 6.95,
-          "prepare_seconds": 5.385913,
-          "mean_act_ms": 0.005683,
+          "prepare_seconds": 5.595088,
+          "mean_act_ms": 0.008065,
           "trajectory": []
         },
         {
@@ -21476,8 +21443,8 @@
           "success": true,
           "steps": 94,
           "total_reward": 6.95,
-          "prepare_seconds": 5.333283,
-          "mean_act_ms": 0.003477,
+          "prepare_seconds": 5.666934,
+          "mean_act_ms": 0.007936,
           "trajectory": []
         },
         {
@@ -21487,8 +21454,8 @@
           "success": true,
           "steps": 94,
           "total_reward": 6.95,
-          "prepare_seconds": 5.309372,
-          "mean_act_ms": 0.003786,
+          "prepare_seconds": 5.624186,
+          "mean_act_ms": 0.008808,
           "trajectory": []
         },
         {
@@ -21498,8 +21465,8 @@
           "success": true,
           "steps": 94,
           "total_reward": 6.95,
-          "prepare_seconds": 5.184255,
-          "mean_act_ms": 0.003202,
+          "prepare_seconds": 5.74069,
+          "mean_act_ms": 0.004282,
           "trajectory": []
         }
       ]
@@ -21509,10 +21476,10 @@
       "slip_probability": 0.2,
       "episodes": 10,
       "success_rate": 0.0,
-      "mean_reward": -15.21,
+      "mean_reward": -14.26,
       "mean_steps": 100,
       "mean_steps_successful": null,
-      "mean_prepare_seconds": 4.921269,
+      "mean_prepare_seconds": 6.497536,
       "results": [
         {
           "map": "10_near_timeout",
@@ -21521,8 +21488,8 @@
           "success": false,
           "steps": 100,
           "total_reward": -18.8,
-          "prepare_seconds": 4.946537,
-          "mean_act_ms": 0.004436,
+          "prepare_seconds": 6.059033,
+          "mean_act_ms": 0.009289,
           "trajectory": [
             {
               "position": [
@@ -22644,8 +22611,8 @@
           "success": false,
           "steps": 100,
           "total_reward": -14.45,
-          "prepare_seconds": 4.921598,
-          "mean_act_ms": 0.004071,
+          "prepare_seconds": 6.031968,
+          "mean_act_ms": 0.004442,
           "trajectory": []
         },
         {
@@ -22655,8 +22622,8 @@
           "success": false,
           "steps": 100,
           "total_reward": -15.2,
-          "prepare_seconds": 4.907086,
-          "mean_act_ms": 0.00389,
+          "prepare_seconds": 6.129269,
+          "mean_act_ms": 0.004306,
           "trajectory": []
         },
         {
@@ -22666,8 +22633,8 @@
           "success": false,
           "steps": 100,
           "total_reward": -18.15,
-          "prepare_seconds": 4.937143,
-          "mean_act_ms": 0.004215,
+          "prepare_seconds": 6.073858,
+          "mean_act_ms": 0.007213,
           "trajectory": []
         },
         {
@@ -22677,8 +22644,8 @@
           "success": false,
           "steps": 100,
           "total_reward": -13.2,
-          "prepare_seconds": 4.902847,
-          "mean_act_ms": 0.005601,
+          "prepare_seconds": 6.102418,
+          "mean_act_ms": 0.003977,
           "trajectory": []
         },
         {
@@ -22687,9 +22654,9 @@
           "slip_probability": 0.2,
           "success": false,
           "steps": 100,
-          "total_reward": -16.75,
-          "prepare_seconds": 4.91336,
-          "mean_act_ms": 0.005104,
+          "total_reward": -12.85,
+          "prepare_seconds": 6.379424,
+          "mean_act_ms": 0.010591,
           "trajectory": []
         },
         {
@@ -22699,8 +22666,8 @@
           "success": false,
           "steps": 100,
           "total_reward": -12.2,
-          "prepare_seconds": 4.845338,
-          "mean_act_ms": 0.004541,
+          "prepare_seconds": 6.96993,
+          "mean_act_ms": 0.011279,
           "trajectory": []
         },
         {
@@ -22709,9 +22676,9 @@
           "slip_probability": 0.2,
           "success": false,
           "steps": 100,
-          "total_reward": -18.75,
-          "prepare_seconds": 4.990761,
-          "mean_act_ms": 0.003504,
+          "total_reward": -13.15,
+          "prepare_seconds": 7.085977,
+          "mean_act_ms": 0.003857,
           "trajectory": []
         },
         {
@@ -22721,8 +22688,8 @@
           "success": false,
           "steps": 100,
           "total_reward": -12.45,
-          "prepare_seconds": 4.911015,
-          "mean_act_ms": 0.003902,
+          "prepare_seconds": 7.048995,
+          "mean_act_ms": 0.007447,
           "trajectory": []
         },
         {
@@ -22732,8 +22699,8 @@
           "success": false,
           "steps": 100,
           "total_reward": -12.15,
-          "prepare_seconds": 4.937004,
-          "mean_act_ms": 0.003892,
+          "prepare_seconds": 7.094488,
+          "mean_act_ms": 0.009231,
           "trajectory": []
         }
       ]
@@ -22746,7 +22713,7 @@
       "mean_reward": -24.36,
       "mean_steps": 100,
       "mean_steps_successful": null,
-      "mean_prepare_seconds": 5.835948,
+      "mean_prepare_seconds": 6.327158,
       "results": [
         {
           "map": "10_near_timeout",
@@ -22755,8 +22722,8 @@
           "success": false,
           "steps": 100,
           "total_reward": -29.15,
-          "prepare_seconds": 5.928978,
-          "mean_act_ms": 0.004704,
+          "prepare_seconds": 6.963782,
+          "mean_act_ms": 0.008645,
           "trajectory": [
             {
               "position": [
@@ -23878,8 +23845,8 @@
           "success": false,
           "steps": 100,
           "total_reward": -23.0,
-          "prepare_seconds": 5.837612,
-          "mean_act_ms": 0.003989,
+          "prepare_seconds": 6.551804,
+          "mean_act_ms": 0.007576,
           "trajectory": []
         },
         {
@@ -23889,8 +23856,8 @@
           "success": false,
           "steps": 100,
           "total_reward": -28.2,
-          "prepare_seconds": 5.836329,
-          "mean_act_ms": 0.007666,
+          "prepare_seconds": 6.512168,
+          "mean_act_ms": 0.008431,
           "trajectory": []
         },
         {
@@ -23900,8 +23867,8 @@
           "success": false,
           "steps": 100,
           "total_reward": -26.8,
-          "prepare_seconds": 5.816123,
-          "mean_act_ms": 0.008939,
+          "prepare_seconds": 6.539767,
+          "mean_act_ms": 0.007564,
           "trajectory": []
         },
         {
@@ -23911,8 +23878,8 @@
           "success": false,
           "steps": 100,
           "total_reward": -23.65,
-          "prepare_seconds": 5.840437,
-          "mean_act_ms": 0.006231,
+          "prepare_seconds": 6.768144,
+          "mean_act_ms": 0.015679,
           "trajectory": []
         },
         {
@@ -23922,8 +23889,8 @@
           "success": false,
           "steps": 100,
           "total_reward": -27.25,
-          "prepare_seconds": 5.701082,
-          "mean_act_ms": 0.004652,
+          "prepare_seconds": 6.661432,
+          "mean_act_ms": 0.011479,
           "trajectory": []
         },
         {
@@ -23933,8 +23900,8 @@
           "success": false,
           "steps": 100,
           "total_reward": -25.4,
-          "prepare_seconds": 5.87596,
-          "mean_act_ms": 0.006212,
+          "prepare_seconds": 6.745168,
+          "mean_act_ms": 0.007753,
           "trajectory": []
         },
         {
@@ -23944,8 +23911,8 @@
           "success": false,
           "steps": 100,
           "total_reward": -20.35,
-          "prepare_seconds": 5.766341,
-          "mean_act_ms": 0.004329,
+          "prepare_seconds": 5.751207,
+          "mean_act_ms": 0.004084,
           "trajectory": []
         },
         {
@@ -23955,8 +23922,8 @@
           "success": false,
           "steps": 100,
           "total_reward": -19.35,
-          "prepare_seconds": 5.820144,
-          "mean_act_ms": 0.007309,
+          "prepare_seconds": 5.612469,
+          "mean_act_ms": 0.003743,
           "trajectory": []
         },
         {
@@ -23966,8 +23933,8 @@
           "success": false,
           "steps": 100,
           "total_reward": -20.45,
-          "prepare_seconds": 5.936477,
-          "mean_act_ms": 0.004618,
+          "prepare_seconds": 5.165641,
+          "mean_act_ms": 0.002922,
           "trajectory": []
         }
       ]

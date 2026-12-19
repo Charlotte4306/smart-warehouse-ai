@@ -1,0 +1,51 @@
+test_exploring_starts_and_engine_rewards (test_agent3.Agent3Tests) ... ok
+test_loads_through_official_protocol_and_completes_without_slip (test_agent3.Agent3Tests) ... ok
+test_nonterminal_update_uses_next_state_value (test_agent3.Agent3Tests) ... ok
+test_reset_reproducible_and_does_not_mutate_observation_or_rng (test_agent3.Agent3Tests) ... ok
+test_simulated_moves_match_engine_exhaustively (test_agent3.Agent3Tests) ... ok
+test_slip_distribution_matches_engine_including_merged_collisions (test_agent3.Agent3Tests) ... ok
+test_terminal_update_does_not_bootstrap (test_agent3.Agent3Tests) ... ok
+test_unseen_rectangular_map_and_actual_position_used (test_agent3.Agent3Tests) ... ok
+test_default_submission_delivers (test_agent_protocol.SubmissionTests) ... ok
+test_integrated_models_match_individual_agents (test_agent_protocol.SubmissionTests) ... ok
+test_delivery_on_reference_seeds (test_astar_by_member3.AStarPeerReviewTests) ... ok
+test_goal_before_pickup_and_delivery_on_last_step (test_astar_by_member3.AStarPeerReviewTests) ... ok
+test_optimal_delivery_without_slip (test_astar_by_member3.AStarPeerReviewTests) ... ok
+test_recover_after_sideways_slip (test_astar_by_member3.AStarPeerReviewTests) ... ok
+test_retry_after_slip_into_boundary (test_astar_by_member3.AStarPeerReviewTests) ... ok
+test_shortest_valid_paths_to_both_targets (test_astar_by_member3.AStarPeerReviewTests) ... ok
+test_unreachable_pickup (test_astar_by_member3.AStarPeerReviewTests) ... ok
+test_custom_pickup_delivery_and_capture (test_custom_runner.CustomRunnerTests) ... ok
+test_custom_web_config_html_run_and_validation (test_custom_runner.CustomRunnerTests) ... ok
+test_map_reader_skips_non_map_files_and_rejects_bad_symbols (test_custom_runner.CustomRunnerTests) ... ok
+test_slip_is_applied_and_timeout_uses_100_steps (test_custom_runner.CustomRunnerTests) ... ok
+test_connected_and_solvable_in_budget (test_maps.MapTests) ... ok
+test_act_preserves_q_and_training_rng (test_pi_by_member2.Agent3PeerReviewTests) ... ok
+test_near_timeout_board_is_solvable_without_slip (test_pi_by_member2.Agent3PeerReviewTests) ... ok
+test_official_runner_repeats_stochastic_trace (test_pi_by_member2.Agent3PeerReviewTests) ... ok
+test_passing_goal_without_cargo_does_not_end_episode (test_pi_by_member2.Agent3PeerReviewTests) ... ok
+test_reset_discards_states_from_previous_board (test_pi_by_member2.Agent3PeerReviewTests) ... ok
+test_training_rollouts_respect_one_step_budget (test_pi_by_member2.Agent3PeerReviewTests) ... ok
+test_act_preserves_policy_and_indices (test_vi_by_member1.Agent2PeerReviewTests)
+Gọi act() trong quá trình đánh giá không được làm thay đổi bảng chính sách đã tính. ... ok
+test_chooses_perpendicular_direction_when_slip_is_one (test_vi_by_member1.Agent2PeerReviewTests)
+Khi slip=1.0, robot không thể đi thẳng nên phải chọn hướng vuông góc (RIGHT hoặc LEFT). ... ok
+test_delivers_on_final_step (test_vi_by_member1.Agent2PeerReviewTests)
+Đang mang hàng cạnh đích G=(7,6) và chỉ còn 1 bước thì phải chọn DOWN để giao hàng. ... ok
+test_generalizes_to_custom_obstacle_board (test_vi_by_member1.Agent2PeerReviewTests)
+Kiểm tra tổng quát hóa trên bản đồ vật cản 5x5 tự tạo khi slip=0. ... ok
+test_model_consistent_with_engine_one_step (test_vi_by_member1.Agent2PeerReviewTests)
+Tập trạng thái và quyết định bước cuối của Agent 2 phải khớp kỳ vọng từ engine. ... ok
+test_near_timeout_board_is_solvable_without_slip (test_vi_by_member1.Agent2PeerReviewTests)
+Nếu nhánh đã có bản đồ 10_near_timeout.txt thì Agent 2 phải giải được trong <= 100 bước. ... ok
+test_official_runner_repeats_stochastic_trace (test_vi_by_member1.Agent2PeerReviewTests)
+Chạy qua runner chính thức trên cả 3 bản đồ gốc với slip=0.2 phải tái lập giống hệt nhau. ... ok
+test_passing_goal_without_cargo_does_not_end_episode (test_vi_by_member1.Agent2PeerReviewTests)
+Hành lang S -> G -> P -> G: đi qua G lúc chưa có hàng không được dừng sớm. ... ok
+test_reset_discards_states_from_previous_board (test_vi_by_member1.Agent2PeerReviewTests)
+Gọi reset() trên bản đồ mới phải loại bỏ hoàn toàn trạng thái từ bản đồ cũ. ... ok
+
+----------------------------------------------------------------------
+Ran 37 tests in 11.775s
+
+OK

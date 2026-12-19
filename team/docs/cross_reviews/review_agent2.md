@@ -5,7 +5,7 @@
 | Mục | Nội dung |
 |---|---|
 | Người kiểm thử chéo | Member 1 · [Họ tên: Tôn Anh Thư, MSSV: 24023071] |
-| Phiên bản kiểm tra | `team/agents/agent2.py` (SHA-256: `a40fd19afe8dce39bc379d6bdb18b65179701a09559677cfc04e6565fc1efbac`) |
+| Phiên bản kiểm tra | `team/agents/agent2.py` (SHA-256: `87635aac479cd613d8e454fe16a70911a0675b3efd9544497b4527b9e02d8d9b`) |
 | File kiểm thử chéo | `team/tests/test_vi_by_member1.py` |
 
 ## 2. Mục tiêu và phạm vi
@@ -46,11 +46,11 @@ Chạy lại Agent 2 trên `warehouse_a`, `warehouse_b` và `warehouse_c` với 
 Chi tiết trung bình theo từng bản đồ (`10` seeds/bản đồ): `warehouse_a` đạt reward `11,680` (`17,20` bước), `warehouse_b` đạt `11,020` (`20,30` bước) và `warehouse_c` đạt `11,250` (`17,50` bước).
 
 - **Kết quả có sẵn của Agent 2** nằm tại `team/results/agent2/eval_slip02.json`.
-- **Kết quả chạy lại của Member 1** được lưu tại `team/results/agent2/member1_eval_slip02.json` sau khi chạy lệnh đánh giá ở Mục 6, khớp hoàn toàn với số liệu do Member 2 báo cáo.
+- **Kết quả chạy lại trên phiên bản hiện tại** được lưu tại `team/results/agent2/recheck_eval_slip02.json` sau khi chạy lệnh đánh giá ở Mục 6, khớp hoàn toàn với số liệu do Member 2 báo cáo.
 
 ### Bản đồ sát thời hạn `10_near_timeout`
 
-Chạy lại cùng seed `0` ở ba mức slip (lưu tại `team/results/agent2/member1_near_timeout.json`).
+Chạy lại cùng seed `0` ở ba mức slip (lưu tại `team/results/agent2/recheck_near_timeout.json`).
 
 | Slip | Kết quả | Tổng số bước | Bước nhận hàng | Số bước đứng yên | Tổng reward |
 |---|---|---:|---:|---:|---:|
@@ -60,12 +60,12 @@ Chạy lại cùng seed `0` ở ba mức slip (lưu tại `team/results/agent2/m
 
 Đường ngắn nhất từ `S` qua `P` đến `G` cần **94 bước di chuyển** (`52` bước tới `P` và `42` bước về `G`).
 - Ở lượt `slip = 0.2`, robot đứng yên `27` lần (va tường khi trượt), chỉ còn `73` bước di chuyển thực tế trong ngân sách `100` bước — thấp hơn mức tối thiểu `94` bước nên dừng tại `(6, 9)` khi đang mang hàng.
-- Ở lượt `slip = 0.4`, robot đứng yên `40` lần và hết hạn tại `(11, 5)` khi chưa nhận được hàng. Đáng chú ý là từ bước `39` đến bước `89`, sau khi số bước còn lại không đủ để hoàn thành quãng đường tối thiểu tới `P` và quay về `G`, thuật toán Value Iteration hữu hạn chủ động dao động quanh góc `(9, 1)`–`(9, 2)`–`(10, 1)` (nơi xác suất va tường thấp hơn hành lang hẹp 1 ô) nhằm giảm thiểu phạt va chạm thay vì đi tiếp vào hành lang khi mục tiêu giao hàng đã không còn khả thi.
+- Ở lượt `slip = 0.4`, robot đứng yên `40` lần và hết hạn tại `(11, 5)` khi chưa nhận được hàng.
 
 ## 5. Phát hiện và kết luận
 
 - **Giao diện và tính đúng đắn của mô hình.** Agent 2 tuân thủ đúng giao diện `Agent()`, `reset(obs)`, `act(obs)`, dùng thuần thư viện chuẩn Python và giữ nguyên bảng chính sách `policy` cùng bảng chỉ mục `indices` trong suốt quá trình đánh giá. Mô hình chuyển trạng thái và hàm thưởng khớp với `core/environment.py`.
-- **Tái lập.** Trên từng bản đồ gốc, chạy lại cùng bản đồ, slip và seed cho cùng kết quả và replay; kết quả chạy lại tại `member1_eval_slip02.json` khớp tuyệt đối với báo cáo của Member 2.
+- **Tái lập.** Trên từng bản đồ gốc, chạy lại cùng bản đồ, slip và seed cho cùng kết quả và replay; kết quả chạy lại tại `recheck_eval_slip02.json` khớp tuyệt đối với báo cáo của Member 2.
 - **Giới hạn và lưu ý biên quan sát được.**
   - Bản đồ `10_near_timeout` chỉ dư `6` bước so với đường ngắn nhất khi không trượt nên các bước va tường đứng yên ở `slip = 0.2` và `0.4` khiến tác tử không kịp giao hàng trong giới hạn `100` bước.
   - Trong `act(obs)`, hàm tra trực tiếp `self.policy[remaining][index]` nên giả định `obs['steps_remaining']` không vượt quá giá trị khởi tạo lúc `reset(obs)`. Điều này luôn đúng khi chạy qua engine gốc, nhưng có thể bọc thêm `min(remaining, len(self.policy) - 1)` để tránh `IndexError` nếu có ca kiểm thử gọi `act()` với số bước lớn hơn.
@@ -83,11 +83,11 @@ python -m unittest discover -s team/tests -v
 Đánh giá trên ba bản đồ gốc và lưu kết quả chạy lại của Member 1:
 
 ```powershell
-python evaluate.py --agent team/agents/agent2.py --seeds 10 --slip 0.2 --output team/results/agent2/member1_eval_slip02.json
+python evaluate.py --agent team/agents/agent2.py --seeds 10 --slip 0.2 --output team/results/agent2/recheck_eval_slip02.json
 ```
 
 Chạy lại bản đồ `10_near_timeout` ở ba mức slip:
 
 ```powershell
-python -m team.scripts.evaluate_custom --agent team/agents/agent2.py --maps 10_near_timeout --slips 0 0.2 0.4 --seeds 1 --output team/results/agent2/member1_near_timeout.json
+python -m team.scripts.evaluate_custom --agent team/agents/agent2.py --maps 10_near_timeout --slips 0 0.2 0.4 --seeds 1 --output team/results/agent2/recheck_near_timeout.json
 ```

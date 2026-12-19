@@ -1,4 +1,4 @@
-3.9.6
+Python 3.9.6
 python3 -B -m unittest team.tests.test_astar_by_member3 team.tests.test_vi_by_member1 team.tests.test_pi_by_member2 -v
 test_delivery_on_reference_seeds (team.tests.test_astar_by_member3.AStarPeerReviewTests) ... ok
 test_goal_before_pickup_and_delivery_on_last_step (team.tests.test_astar_by_member3.AStarPeerReviewTests) ... ok
@@ -33,6 +33,6 @@ test_reset_discards_states_from_previous_board (team.tests.test_pi_by_member2.Ag
 test_training_rollouts_respect_one_step_budget (team.tests.test_pi_by_member2.Agent3PeerReviewTests) ... ok
 
 ----------------------------------------------------------------------
-Ran 22 tests in 13.410s
+Ran 22 tests in 9.587s
 
 OK

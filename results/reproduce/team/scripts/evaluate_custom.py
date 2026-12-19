@@ -88,7 +88,7 @@ def main():
     if any(name not in maps for name in selected):
         parser.error('Unknown map; use a filename without .txt')
     cls = load_agent(args.agent)
-    report = dict(agent=str(Path(args.agent).resolve()),
+    report = dict(agent=Path(args.agent).as_posix(),
                   agent_sha256=hashlib.sha256(Path(args.agent).read_bytes()).hexdigest(),
                   max_steps=100, seeds=list(range(args.seeds)),
                   maps={name: maps[name] for name in selected}, groups=[])

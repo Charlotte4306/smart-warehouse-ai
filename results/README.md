@@ -1,6 +1,6 @@
 # Smart Warehouse AI — Kết quả và cách tái lập
 
-A* và MDP giữ nguyên từ bản gốc ở commit `b7272cd8d3c421f7bcf4ba4b9a15e4d791636802`. [Bảng CSV](summary.csv) tổng hợp 1.170 lượt đã lưu, gồm 270 lượt trên ba bản đồ gốc và 900 lượt trên mười bản đồ bổ sung. Mỗi agent chạy riêng với seed môi trường 0–9 trên từng bản đồ, slip 0, 0,2 và 0,4, giới hạn 100 bước. Mỗi lượt tạo agent mới, giữ nguyên luật và reward của engine.
+[Bảng CSV](summary.csv) tổng hợp 1.170 lượt đã lưu, gồm 270 lượt trên ba bản đồ gốc và 900 lượt trên mười bản đồ bổ sung. Mỗi agent chạy riêng với seed môi trường 0–9 trên từng bản đồ, slip 0, 0,2 và 0,4, giới hạn 100 bước. Mỗi lượt tạo agent mới, giữ nguyên luật và reward của engine.
 
 ## Ba bản đồ gốc ở slip 0,2
 
@@ -10,45 +10,46 @@ A* và MDP giữ nguyên từ bản gốc ở commit `b7272cd8d3c421f7bcf4ba4b9a
 | MDP | 30/30 | 11,317 | 18,33 | 18,33 | [Agent 2](logs/agent2_slip02.txt) |
 | Q-learning | 30/30 | 11,317 | 18,33 | 18,33 | [Agent 3](logs/agent3_slip02.txt) |
 
-Agent 3 dùng Q-learning cải tiến. Cả ba chế độ trong `agent.py` đã được kiểm tra với các JSON tương ứng ở slip 0,2. [Log kiểm thử chéo](logs/peer_tests.txt) ghi nhận 22 test đạt. Các cấu hình còn lại được tổng hợp từ kết quả đã lưu. Không cộng lại các lượt kiểm thử chéo vào bảng CSV.
+Các log trên ghi kết quả chạy lại từ [gói tái lập](reproduce/). [Bộ kiểm thử chéo](logs/peer_tests.txt) gồm 22 ca trong tổng số [37 ca kiểm thử](logs/all_tests.txt). Các lượt chạy kiểm tra lại không được tính thêm vào bảng CSV.
 
 ![Reward trung bình trên ba bản đồ gốc và số lượt thành công](figures/official.svg)
 
 ## Mười bản đồ bổ sung
 
-Ở slip 0,2, cả ba cùng hoàn thành 79/100 lượt. Ở slip 0,4, cả ba cùng đạt 62/100. Khi tỷ lệ thành công bằng nhau, reward và số bước giúp phân biệt chất lượng đường đi. MDP có reward trung bình cao nhất trên bộ này ở cả hai mức trượt.
+Ở slip 0,2, cả ba cùng hoàn thành 79/100 lượt. Ở slip 0,4, A* và MDP đạt 62/100, Q-learning đạt 60/100. MDP có reward trung bình cao nhất trên bộ này ở cả hai mức trượt.
 
 ![Reward trung bình trên mười bản đồ bổ sung và số lượt thành công](figures/custom.svg)
 
-Mỗi thư mục `agent1/`, `agent2/`, `agent3/` chứa các tệp `eval_slip00.json`, `eval_slip02.json`, `eval_slip04.json` và `custom_slip_comparison.json`. Đường dẫn máy cá nhân trong trường `agent` đã được đổi sang đường dẫn tương đối. Các tệp `member*` là phép đo kiểm tra lại. [Biên bản từng người](reviews/) dùng đường dẫn từ gốc dự án. Mã agent, bản đồ và test tương ứng đặt tại [reproduce/team](reproduce/team/).
+Mỗi thư mục `agent1/`, `agent2/`, `agent3/` chứa các tệp `eval_slip00.json`, `eval_slip02.json`, `eval_slip04.json` và `custom_slip_comparison.json`. Đường dẫn máy cá nhân trong trường `agent` đã được đổi sang đường dẫn tương đối. Các tệp `recheck_*.json` lưu lần chạy kiểm tra riêng. [Biên bản từng người](reviews/) giữ đường dẫn trong repo nhóm. Khi đọc gói này, đối chiếu `team/results/` với `results/` và các thư mục mã, bản đồ, kiểm thử với [reproduce/team](reproduce/team/).
 
 CSV tính trực tiếp từ từng episode. `success_rate` nằm trong [0, 1]. Reward và số bước trung bình tính cả lượt thất bại. `mean_steps_successful` chỉ tính lượt giao thành công. Trong JSON, giá trị này là `null` khi không có lượt thành công. Không dùng thời gian đo trên các máy khác nhau để xếp hạng tốc độ.
 
 ## Chạy lại bằng bộ khung của giảng viên
 
-Đặt thư mục `results/` cạnh `core/` và `evaluate.py` trong bản giải nén bộ khung. Mở PowerShell ở thư mục chứa `evaluate.py`. Các lệnh dùng Python và thư viện chuẩn. Log A* và MDP dùng Python 3.14.2. Q-learning cải tiến dùng Python 3.9.6. Bản Python khác có thể làm thay đổi quyết định khi các giá trị kỳ vọng rất gần nhau.
-
-Chạy kiểm thử chéo và đánh giá ba bản đồ gốc. Dùng thư mục mới cho đầu ra để giữ nguyên dữ liệu gốc.
+Đặt `results/` cạnh `core/`, `web/` và `evaluate.py` trong bộ khung. Mở PowerShell tại thư mục chứa `evaluate.py`. Dùng Python 3.9 trở lên và thư viện chuẩn. Các log đi kèm được chạy bằng Python 3.9.6. Kiểm thử giao diện web cần mở cổng HTTP tạm thời trên localhost.
 
 ```powershell
 $env:PYTHONPATH = (Get-Location).Path
 Set-Location results/reproduce
-python -m unittest team.tests.test_astar_by_member3 team.tests.test_vi_by_member1 team.tests.test_pi_by_member2 -v
-foreach ($id in 1,2,3) {
-    foreach ($slip in '0','0.2','0.4') {
-        python -m evaluate --agent "team/agents/agent$id.py" --seeds 10 --slip $slip --output "../rerun/agent$id/official_$slip.json"
-    }
-}
+python -B -m unittest discover -s team/tests -v
+python -B -m evaluate --agent team/agents/agent2.py --seeds 10 --slip 0.2
 ```
 
-Từ cùng thư mục `results/reproduce/`, chạy bộ mười bản đồ bổ sung.
+Để chạy lại toàn bộ 1.170 lượt, tiếp tục tại `results/reproduce/`. Lệnh sao chép đưa dữ liệu Q-learning gốc vào thư mục thực nghiệm để tạo bảng so sánh hai phiên bản.
 
 ```powershell
-foreach ($id in 1,2,3) {
-    python -m team.scripts.evaluate_custom --agent "team/agents/agent$id.py" --slips 0 0.2 0.4 --seeds 10 --output "../rerun/agent$id/custom.json"
-}
+New-Item -ItemType Directory -Force team/results/agent3_original | Out-Null
+Copy-Item ../agent3_original/custom_slip_comparison.json team/results/agent3_original/
+python -B -m team.scripts.compare_agents --workers 5
+python -B -m team.scripts.plot_results
 ```
+
+Kết quả mới nằm trong `reproduce/team/results/` và `reproduce/team/figures/`. Để chỉ tổng hợp lại CSV từ JSON đã chạy, thêm `--tables-only` vào lệnh so sánh.
 
 ## Cấu hình bản nộp
 
-Tệp `agent.py` chạy MDP theo mặc định. Để thử từng phương pháp, đặt `ALGORITHM` thành `"ASTAR"`, `"MDP"` hoặc `"QLEARNING"` trước khi chạy. Chỉ phương pháp đã chọn được khởi tạo. Q-learning dùng 6.000 lượt huấn luyện, seed 42, γ = 0,999 và α ban đầu 0,30. Một nửa số lượt học bắt đầu ở trạng thái ngẫu nhiên hợp lệ. Khi giao thành công, agent cộng 100 điểm chỉ trong huấn luyện. [So sánh trước và sau](agent3/comparison.csv) trên mười bản đồ dùng reward gốc. Các tệp trong `agent3_original/` là minh chứng kiểm thử chéo phiên bản cũ.
+[Bản sao agent.py](reproduce/agent.py) mặc định chạy MDP. Ba giá trị hợp lệ của `ALGORITHM` là `"ASTAR"`, `"MDP"` và `"QLEARNING"`. Các bảng và biểu đồ dùng ba tác tử riêng trong [reproduce/team/agents](reproduce/team/agents/). Cả bản tích hợp và bản riêng đều dùng đúng reward của môi trường khi lập kế hoạch hoặc huấn luyện.
+
+Q-learning huấn luyện 6.000 lượt với seed 42, γ = 0,999 và α ban đầu 0,30. Một nửa lượt học bắt đầu ở trạng thái ngẫu nhiên hợp lệ. Mọi lượt đánh giá đều bắt đầu tại S.
+
+[Bảng đối chiếu Q-learning](agent3/comparison.csv) dùng dữ liệu gốc ở `agent3_original/` và bản cải tiến ở `agent3/`. Các tệp `member*` trong `agent2_original/` và `agent3_original/` lưu minh chứng kiểm thử lịch sử. Chúng không tham gia bảng xếp hạng hiện tại.

@@ -1,6 +1,6 @@
 # Kiểm thử chéo Agent 1 — A* và lập lại đường đi
 
-- Phân công theo nhóm: Người 3 (Nhung) kiểm thử phần của người 1 (Thu).
+- Phân công theo nhóm: Người 3 (Nhung) kiểm thử phần của người 1 (Thư).
 - Mã được kiểm tra: `team/agents/agent1.py` trên `origin/thu` tại `e06ae78`, Git blob `2a0524fc160dbb56e9f22c7c8abd3849242228d3`.
 
 
@@ -34,22 +34,10 @@ Trên bản đồ bổ sung `10_near_timeout`, seed 0, không trượt thì agen
 
 ## Chạy lại từ thư mục gốc
 
-Trước khi merge, dùng shell macOS hoặc Linux để đọc đúng phiên bản của Thu vào thư mục tạm. Dừng nếu lệnh lấy mã thất bại.
-
 ```sh
-review_dir=$(mktemp -d)
-git show e06ae78:team/agents/agent1.py > "$review_dir/agent1.py"
-ASTAR_AGENT_PATH="$review_dir/agent1.py" python3 -m unittest team.tests.test_astar_by_member3 -v
+python3 -B -m unittest team.tests.test_astar_by_member3 -v
 for slip in 0 0.2 0.4; do
-  python3 evaluate.py --agent "$review_dir/agent1.py" --seeds 10 --slip "$slip"
+  python3 -B evaluate.py --agent team/agents/agent1.py --seeds 10 --slip "$slip"
 done
-python3 -m team.scripts.evaluate_custom --agent "$review_dir/agent1.py" --maps 10_near_timeout --slips 0 0.2 0.4 --seeds 1 --output "$review_dir/near_timeout.json"
+python3 -B -m team.scripts.evaluate_custom --agent team/agents/agent1.py --maps 10_near_timeout --slips 0 0.2 0.4 --seeds 1 --output team/results/agent1/recheck_near_timeout.json
 ```
-
-Sau khi tích hợp A* vào `team/agents/agent1.py`, chạy trực tiếp như sau.
-
-```sh
-python3 -m unittest team.tests.test_astar_by_member3 -v
-```
-
-Nếu file local vẫn là bản mẫu giống `agent.py` và chưa đặt `ASTAR_AGENT_PATH`, bộ test báo bỏ qua (skipped). Chỉ ghi nhận đạt khi cả 7 test thực sự chạy.

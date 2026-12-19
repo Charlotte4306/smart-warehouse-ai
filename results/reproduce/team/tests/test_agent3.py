@@ -69,7 +69,7 @@ class Agent3Tests(unittest.TestCase):
                     for outcome in expected:
                         self.assertAlmostEqual(actual[outcome], expected[outcome])
 
-    def test_exploring_starts_and_training_only_bonus(self):
+    def test_exploring_starts_and_engine_rewards(self):
         samples = []
 
         class Probe(Agent):
@@ -92,7 +92,7 @@ class Agent3Tests(unittest.TestCase):
             self.assertNotEqual(state, (*env.pickup, False))
             ns, actual = env.move(state, ACTIONS[action])
             self.assertEqual(delivered, env.terminal(ns))
-            self.assertAlmostEqual(reward, actual + (agent.DELIVERY_BONUS if delivered else 0))
+            self.assertAlmostEqual(reward, actual)
 
     def test_terminal_update_does_not_bootstrap(self):
         env = Warehouse()
